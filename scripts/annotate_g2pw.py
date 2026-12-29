@@ -23,9 +23,7 @@ DEFAULT_OUT_DIR = Path("data/annotated")
 LOCAL_DEFAULT_OUT_DIR = Path("data/annotated_v2")
 
 MIN_CHARS = 24
-MAX_CHARS = (
-    200  # g2pW 底层是 BERT(512)，切到 200 字内既防截断又能大幅提升 GPU Batch 吞吐
-)
+MAX_CHARS = 200  # g2pW 底层是 BERT(512)，切到 200 字内既防截断又能大幅提升 GPU Batch 吞吐
 MIN_CJK = 4  # 短行（字幕台词等）最少汉字数；v1 的 HF 路径仍按 16 过滤
 SHARD_SIZE = 50_000
 INFER_CHUNK = 256
@@ -138,9 +136,7 @@ def run_smoke_test(conv: G2PWConverter) -> None:
 
 def build_converter(force_cpu: bool = False) -> tuple[FastG2PWConverter, bool]:
     providers = ort.get_available_providers()
-    use_cuda = (
-        not force_cpu and "CUDAExecutionProvider" in providers and torch.cuda.is_available()
-    )
+    use_cuda = not force_cpu and "CUDAExecutionProvider" in providers and torch.cuda.is_available()
     print(f"ONNX Runtime Providers: {providers}")
     print(
         f"g2pW 运行设备: {'CUDA (GPU)' if use_cuda else 'CPU (警告: 速度会很慢，请检查 onnxruntime-gpu)'}"
@@ -298,9 +294,7 @@ def main() -> None:
         state = {"next_shard": 0, "done_samples": 0, "skip_docs": 0}
 
     if state["done_samples"] >= args.target:
-        print(
-            f"已有 {state['done_samples']:,} 条，已达到目标 {args.target:,}，无需重跑。"
-        )
+        print(f"已有 {state['done_samples']:,} 条，已达到目标 {args.target:,}，无需重跑。")
         return
 
     valid_hanzi = {tok for tok in vocab.id_to_token if len(tok) == 1 and is_cjk(tok)}

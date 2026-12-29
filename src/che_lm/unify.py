@@ -26,7 +26,7 @@ SENT_SPLIT_RE = re.compile(r"(?<=[。！？；\n])|(?<=[.?!])(?=\s|$)")
 CLAUSE_SPLIT_RE = re.compile(r"(?<=[，、,；：;])")
 CJK_RE = re.compile(r"[\u4e00-\u9fff]")
 NORM_STRIP_RE = re.compile(r"[^\u4e00-\u9fffA-Za-z0-9]")
-SENTENCE_FINAL = frozenset("。！？；…”\"』」）)?!.")
+SENTENCE_FINAL = frozenset('。！？；…”"』」）)?!.')
 
 LEN_BUCKETS: tuple[tuple[int, int], ...] = (
     (0, 7),
@@ -55,9 +55,7 @@ def norm_hash(text: str) -> int:
 def doc_id_of(text: str) -> int:
     """原始行归一化哈希，落在 int64 范围内，可直接存 parquet int64 列。"""
     key = norm_key(text).encode("utf-8")
-    return int.from_bytes(
-        hashlib.blake2b(key, digest_size=8).digest(), "big", signed=True
-    )
+    return int.from_bytes(hashlib.blake2b(key, digest_size=8).digest(), "big", signed=True)
 
 
 def ends_with_sentence_punct(text: str) -> bool:

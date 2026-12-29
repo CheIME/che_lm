@@ -80,9 +80,7 @@ class TrainLogger:
         self.log_path = self.out_dir / "train.log"
         self.metrics_path = self.out_dir / "metrics.jsonl"
         self.config_path = self.out_dir / "config.json"
-        self.tb_dir = (
-            Path(tb_dir) if tb_dir is not None else self.out_dir / "tensorboard"
-        )
+        self.tb_dir = Path(tb_dir) if tb_dir is not None else self.out_dir / "tensorboard"
         self.tb_dir.mkdir(parents=True, exist_ok=True)
 
         self._logger = setup_logging(self.log_path, logger_name=logger_name)
@@ -176,12 +174,8 @@ class TrainLogger:
             ]
             if diffs:
                 self.info("续训参数与检查点不同: %s", "; ".join(diffs))
-            if saved_args.get("lr") is not None and saved_args[
-                "lr"
-            ] != current_args.get("lr"):
-                self.warning(
-                    "续训时 --lr 变更不会自动生效：优化器/调度器状态已恢复为原学习率"
-                )
+            if saved_args.get("lr") is not None and saved_args["lr"] != current_args.get("lr"):
+                self.warning("续训时 --lr 变更不会自动生效：优化器/调度器状态已恢复为原学习率")
 
         best_display = f"{best_sent_acc * 100:.2f}%" if best_sent_acc >= 0 else "N/A"
         self.info(
@@ -265,7 +259,7 @@ class TrainLogger:
         total_epochs: int,
         global_step: int,
         train_metrics: dict[str, float],
-        val_metrics: dict[str, float],
+        val_metrics: dict[str, Any],
         train_sec: float,
         val_sec: float,
         probe_lines: list[str],
@@ -276,6 +270,7 @@ class TrainLogger:
         epoch_path: Path,
         last_path: Path,
         best_path: Path | None,
+        extra_lines: list[str] | None = None,
     ) -> None:
         self.info(
             "Epoch %02d/%02d (train %.1fs, val %.1fs) "
@@ -305,6 +300,8 @@ class TrainLogger:
             val_metrics["char_acc_zero_ctx"] * 100,
             val_metrics["sent_acc_zero_ctx"] * 100,
         )
+        if extra_lines:
+            self.info("%s", "\n".join(extra_lines))
         self.info("%s", "\n".join(probe_lines))
 
         if is_best and best_path is not None:
@@ -336,6 +333,10 @@ class TrainLogger:
                 "val/seconds": val_sec,
                 "val/best_sent_acc": best_sent_acc,
             }
+            # 分长度 / 分来源等新增指标自动进 TensorBoard（已写过的键不重复）
+            for key, value in val_metrics.items():
+                if isinstance(value, float) and f"val/{key}" not in epoch_scalars:
+                    epoch_scalars[f"val/{key}"] = value
             for tag, value in epoch_scalars.items():
                 self._writer.add_scalar(tag, value, global_step)
             self._writer.add_text(

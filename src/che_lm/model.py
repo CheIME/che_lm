@@ -1,4 +1,5 @@
 import math
+
 import torch
 import torch.nn as nn
 
@@ -24,21 +25,9 @@ class MultiHeadSelfAttention(nn.Module):
         bsz, seq_len, hidden = x.shape  # [B, 64, 256]
 
         # 1. 线性投影并拆成多头: [B, 64, 256] -> [B, 64, 4, 64] -> [B, 4, 64, 64]
-        q = (
-            self.q_proj(x)
-            .view(bsz, seq_len, self.num_heads, self.head_dim)
-            .transpose(1, 2)
-        )
-        k = (
-            self.k_proj(x)
-            .view(bsz, seq_len, self.num_heads, self.head_dim)
-            .transpose(1, 2)
-        )
-        v = (
-            self.v_proj(x)
-            .view(bsz, seq_len, self.num_heads, self.head_dim)
-            .transpose(1, 2)
-        )
+        q = self.q_proj(x).view(bsz, seq_len, self.num_heads, self.head_dim).transpose(1, 2)
+        k = self.k_proj(x).view(bsz, seq_len, self.num_heads, self.head_dim).transpose(1, 2)
+        v = self.v_proj(x).view(bsz, seq_len, self.num_heads, self.head_dim).transpose(1, 2)
 
         # 2. 两两算内积并缩放: [B, 4, 64, 64] @ [B, 4, 64, 64] -> [B, 4, 64, 64]
         # scores[b, h, i, j] 表示第 i 个槽位对第 j 个槽位的关注原始分
@@ -99,9 +88,7 @@ class EncoderBackbone(nn.Module):
         self.layers = nn.ModuleList([EncoderLayer(cfg) for _ in range(cfg.num_layers)])
         self.final_norm = nn.LayerNorm(cfg.hidden_size)
 
-    def forward(
-        self, inputs_embeds: torch.Tensor, attn_mask: torch.Tensor
-    ) -> torch.Tensor:
+    def forward(self, inputs_embeds: torch.Tensor, attn_mask: torch.Tensor) -> torch.Tensor:
         x = inputs_embeds  # [B, 64, 256]
         for layer in self.layers:
             x = layer(x, attn_mask)
@@ -130,6 +117,11 @@ class CheLM(nn.Module):
         embeds = self.embedder(input_ids)  # [B, 64, 256]
         py_hidden = self.backbone(embeds, attn_mask)  # [B, 16, 256]
         return self.lm_head(py_hidden)  # [B, 16, V]
+
+    def forward_hidden(self, input_ids: torch.Tensor, attn_mask: torch.Tensor) -> torch.Tensor:
+        """只到主干输出 [B, max_py_len, H]；训练时配合 CheLMLoss.forward_hidden 只对有效拼音槽位
+        过 lm_head，避免对整段 PAD 槽位算 [B, py, V] 大矩阵。"""
+        return self.backbone(self.embedder(input_ids), attn_mask)
 
 
 if __name__ == "__main__":

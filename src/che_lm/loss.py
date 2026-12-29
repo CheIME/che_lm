@@ -34,18 +34,14 @@ class CheLMLoss(nn.Module):
         syl_to_row = torch.zeros(vocab_size, dtype=torch.long)
         homo_allowed = torch.zeros((num_syls + 1, vocab_size), dtype=torch.bool)
 
-        for row_idx, (syl_id, char_ids) in enumerate(
-            vocab.syl_to_char_ids.items(), start=1
-        ):
+        for row_idx, (syl_id, char_ids) in enumerate(vocab.syl_to_char_ids.items(), start=1):
             syl_to_row[syl_id] = row_idx
             homo_allowed[row_idx, char_ids] = True
 
         self.register_buffer("syl_to_row", syl_to_row, persistent=False)
         self.register_buffer("homo_allowed", homo_allowed, persistent=False)
 
-    def apply_homophone_mask(
-        self, logits: torch.Tensor, py_ids: torch.Tensor
-    ) -> torch.Tensor:
+    def apply_homophone_mask(self, logits: torch.Tensor, py_ids: torch.Tensor) -> torch.Tensor:
         """
         支持 [N, V] + [N]（训练有效槽位）或 [B, 16, V] + [B, 16]（推理/验证）。
         把非同音字位置打分压为 -10000.0，数学上 100% 屏蔽非同音字。
@@ -75,4 +71,28 @@ class CheLMLoss(nn.Module):
         total_loss = loss_homo + self.aux_weight * loss_full
 
         # 返回 detach 张量而非 .item()，避免每步强制同步 GPU 拖慢吞吐
+        return total_loss, loss_homo.detach(), loss_full.detach()
+
+    def forward_hidden(
+        self,
+        py_hidden: torch.Tensor,
+        py_ids: torch.Tensor,
+        labels: torch.Tensor,
+        lm_head: nn.Linear,
+    ) -> tuple[torch.Tensor, torch.Tensor, torch.Tensor]:
+        """与 forward 数学等价，但先按有效槽位 gather 主干输出再过 lm_head。
+
+        py_hidden: [B, py, H]；平均只有少数槽位有效，这样 logits 从 [B, py, V] 缩到 [N_valid, V]，
+        算量和 fp32 转换都省下来。lm_head 必须是模型自己的输出头（weight tying 下梯度照常回传）。"""
+        valid = labels != self.ignore_index
+        v_hidden = py_hidden[valid]  # [N_valid, H]
+        v_py = py_ids[valid]
+        v_labels = labels[valid]
+
+        v_logits = lm_head(v_hidden).float()  # [N_valid, V]
+        homo_logits = self.apply_homophone_mask(v_logits, v_py)
+
+        loss_homo = F.cross_entropy(homo_logits, v_labels)
+        loss_full = F.cross_entropy(v_logits, v_labels)
+        total_loss = loss_homo + self.aux_weight * loss_full
         return total_loss, loss_homo.detach(), loss_full.detach()

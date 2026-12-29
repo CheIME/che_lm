@@ -172,7 +172,7 @@ def main() -> None:
     sample_cases: dict[str, list[str]] = defaultdict(list)
 
     seen = 0
-    for input_ids, attn_mask, labels in val_loader:
+    for input_ids, attn_mask, labels, _src in val_loader:
         input_ids = input_ids.to(device, non_blocking=True)
         attn_mask = attn_mask.to(device, non_blocking=True)
         labels = labels.to(device, non_blocking=True)

@@ -7,16 +7,14 @@ import re
 import warnings
 from array import array
 from collections import Counter
+from collections.abc import Iterable
 from concurrent.futures import ProcessPoolExecutor
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Iterable
 
 with warnings.catch_warnings():
     # jieba 0.42.1 导入时会触发 pkg_resources 弃用警告；默认 16 个 worker 会重复 16 遍
-    warnings.filterwarnings(
-        "ignore", message="pkg_resources is deprecated.*", category=UserWarning
-    )
+    warnings.filterwarnings("ignore", message="pkg_resources is deprecated.*", category=UserWarning)
 import jieba
 import numpy as np
 import pyarrow.parquet as pq
@@ -285,15 +283,9 @@ def encode_pair(
                     cid = char_id_table[ord(ch)]
                     sid = token_to_id.get(pys[pos], 0)
                     homophones = homophone_sets.get(sid)
-                    valid_syl = (
-                        cid != unk_id
-                        and homophones is not None
-                        and cid in homophones
-                    )
+                    valid_syl = cid != unk_id and homophones is not None and cid in homophones
 
-                    is_converted_pos = (
-                        bool(changed_positions) and pos in changed_positions
-                    )
+                    is_converted_pos = bool(changed_positions) and pos in changed_positions
                     if cid == unk_id:
                         unk_cnt += 1
                         if is_converted_pos:
@@ -339,11 +331,7 @@ def encode_pair(
 
         else:
             code = ord(seg)
-            cid = (
-                char_id_table[code]
-                if code < len(char_id_table)
-                else token_to_id.get(seg, unk_id)
-            )
+            cid = char_id_table[code] if code < len(char_id_table) else token_to_id.get(seg, unk_id)
             if cid == unk_id:
                 unk_cnt += 1
             char_ids.append(cid)
@@ -408,9 +396,7 @@ def build_context(
         cfg=cfg,
         vocab=vocab,
         cc=OpenCC("t2s"),
-        homophone_sets={
-            sid: set(cids) for sid, cids in vocab.syl_to_char_ids.items()
-        },
+        homophone_sets={sid: set(cids) for sid, cids in vocab.syl_to_char_ids.items()},
         char_id_table=_build_char_id_table(vocab, cfg.unk_id),
         min_cjk=min_cjk,
         source_to_id={name: i for i, name in enumerate(names)},
@@ -432,9 +418,7 @@ def collect_source_names(shards: list[Path]) -> list[str]:
 def encode_chunk(task: tuple[str, int, int], ctx: EncodeContext) -> ChunkResult:
     shard_path, start, stop = task
     pf = pq.ParquetFile(shard_path)
-    columns = ["text", "pinyins"] + [
-        c for c in ("source", "doc_id") if c in pf.schema_arrow.names
-    ]
+    columns = ["text", "pinyins"] + [c for c in ("source", "doc_id") if c in pf.schema_arrow.names]
     table = pq.read_table(shard_path, columns=columns)
     row_count = table.num_rows
     stop = min(stop, row_count)
@@ -708,8 +692,7 @@ def main() -> None:
     total_raw = dataset.total_raw
     kept = dataset.kept
     print(
-        f"\n清洗统计: 原始 {total_raw:,} -> 保留 {kept:,} "
-        f"({kept / max(1, total_raw) * 100:.1f}%)"
+        f"\n清洗统计: 原始 {total_raw:,} -> 保留 {kept:,} ({kept / max(1, total_raw) * 100:.1f}%)"
     )
     conv = dataset.conv_stats
     print(
@@ -717,9 +700,7 @@ def main() -> None:
         f"{conv['converted_chars']:,} 字（其中 著→着 {conv['converted_zhe']:,} 处）"
     )
     for k, v in dataset.drop_stats.most_common():
-        print(
-            f"  淘汰 [{k:<24}]: {v:7,d} ({v / max(1, total_raw) * 100:5.2f}%)"
-        )
+        print(f"  淘汰 [{k:<24}]: {v:7,d} ({v / max(1, total_raw) * 100:5.2f}%)")
 
     if kept == 0:
         raise RuntimeError("没有保留任何样本，无法切分 train/val")
@@ -746,8 +727,7 @@ def main() -> None:
     vocab = Vocab.load(args.vocab)
     preview_end = min(len(val.chars), 32)
     preview = "".join(
-        ("|" if (int(val.flags[pos]) & FLAG_WORD_START) else "")
-        + vocab.decode(int(val.chars[pos]))
+        ("|" if (int(val.flags[pos]) & FLAG_WORD_START) else "") + vocab.decode(int(val.chars[pos]))
         for pos in range(preview_end)
     )
     print(f"\n验证集分词抽检: {preview}")

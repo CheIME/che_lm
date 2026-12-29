@@ -255,7 +255,7 @@ def main() -> None:
                 chosen = last_cands[idx].text
                 context += chosen
                 last_cands = []
-                print(f"  上屏: {chosen}  (当前句: {context[-47:]})")
+                print(f"  上屏: {chosen}  (当前句: {context[-cfg.max_ctx_len:]})")
             else:
                 print(f"  编号超出范围 (1..{len(last_cands)})。")
             continue

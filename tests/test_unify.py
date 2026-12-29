@@ -54,7 +54,7 @@ def test_unifier_passthrough_and_long_split_share_doc_id() -> None:
     mid = "中" * 100 + "。"
     assert [t for t, _ in u.process(mid, "s")] == [mid]
 
-    long_text = ("这是一个完整句子。" * 40)  # 360 字
+    long_text = "这是一个完整句子。" * 40  # 360 字
     kept = u.process(long_text, "s")
     assert len(kept) > 1
     assert len({d for _, d in kept}) == 1, "同一原始行切出的段共享 doc_id"

@@ -63,6 +63,9 @@ EVAL_COUNTERS: tuple[str, ...] = (
     "sent_total_ctx",
 )
 
+# 验证集按拼音长度分桶（含），桶上界取 cfg.max_py_len 以内的部分
+LEN_BUCKETS: tuple[tuple[int, int], ...] = ((1, 4), (5, 8), (9, 16), (17, 32))
+
 
 def set_seed(seed: int) -> None:
     random.seed(seed)
@@ -79,9 +82,7 @@ def seed_worker(_worker_id: int) -> None:
     random.seed(torch.initial_seed())
 
 
-def get_lr_scale(
-    step: int, total_steps: int, warmup_steps: int, min_ratio: float = 0.01
-) -> float:
+def get_lr_scale(step: int, total_steps: int, warmup_steps: int, min_ratio: float = 0.01) -> float:
     """线性 Warmup + 余弦退火倍率"""
     if step < warmup_steps:
         return (step + 1) / max(1, warmup_steps)
@@ -90,7 +91,9 @@ def get_lr_scale(
     return min_ratio + (1.0 - min_ratio) * cosine
 
 
-def build_optimizer(model: CheLM, lr: float, weight_decay: float) -> torch.optim.AdamW:
+def build_optimizer(
+    model: CheLM, lr: float, weight_decay: float, fused: bool = False
+) -> torch.optim.AdamW:
     decay_params = [p for p in model.parameters() if p.requires_grad and p.ndim >= 2]
     no_decay_params = [p for p in model.parameters() if p.requires_grad and p.ndim < 2]
     return torch.optim.AdamW(
@@ -101,6 +104,7 @@ def build_optimizer(model: CheLM, lr: float, weight_decay: float) -> torch.optim
         lr=lr,
         betas=(0.9, 0.98),
         eps=1e-8,
+        fused=fused,
     )
 
 
@@ -112,27 +116,35 @@ def evaluate(
     cfg: CheLMConfig,
     device: torch.device,
     use_bf16: bool,
-) -> dict[str, float]:
+    source_names: list[str],
+) -> dict[str, Any]:
     model.eval()
     py_start = cfg.sep_pos + 1
+    n_src = max(1, len(source_names))
 
     # 累加器全部留在 GPU 上，只在函数结束时同步一次，避免每个 batch 都强制同步
     loss_sum = torch.zeros((), device=device, dtype=torch.float32)
     homo_sum = torch.zeros((), device=device, dtype=torch.float32)
     full_sum = torch.zeros((), device=device, dtype=torch.float32)
-    acc = {
-        name: torch.zeros((), device=device, dtype=torch.long) for name in EVAL_COUNTERS
+    acc = {name: torch.zeros((), device=device, dtype=torch.long) for name in EVAL_COUNTERS}
+    n_buckets = len(LEN_BUCKETS)
+    len_acc = {
+        name: torch.zeros(n_buckets, device=device, dtype=torch.long)
+        for name in ("char_correct", "char_total", "sent_ok", "sent_total")
+    }
+    src_acc = {
+        name: torch.zeros(n_src, device=device, dtype=torch.long)
+        for name in ("char_correct", "char_total", "sent_ok", "sent_total")
     }
 
-    for input_ids, attn_mask, labels in loader:
+    for input_ids, attn_mask, labels, src in loader:
         input_ids = input_ids.to(device, non_blocking=True)
         attn_mask = attn_mask.to(device, non_blocking=True)
         labels = labels.to(device, non_blocking=True)
+        src = src.to(device, non_blocking=True)
         py_ids = input_ids[:, py_start:]
 
-        with torch.autocast(
-            device_type=device.type, dtype=torch.bfloat16, enabled=use_bf16
-        ):
+        with torch.autocast(device_type=device.type, dtype=torch.bfloat16, enabled=use_bf16):
             logits = model(input_ids, attn_mask)
             loss, loss_homo, loss_full = criterion(logits, py_ids, labels)
 
@@ -165,19 +177,39 @@ def evaluate(
         acc["sent_correct_ctx"] += (sent_ok & has_ctx).sum()
         acc["sent_total_ctx"] += has_ctx.sum()
 
+        # 按拼音长度分桶（整句能力要看 17 字以上的桶）
+        m = valid.sum(dim=1)  # [B]
+        char_ok = correct.sum(dim=1)
+        char_n = valid.sum(dim=1)
+        for bi, (lo, hi) in enumerate(LEN_BUCKETS):
+            if lo > cfg.max_py_len:
+                break
+            in_b = (m >= lo) & (m <= hi)
+            len_acc["char_correct"][bi] += (char_ok * in_b).sum()
+            len_acc["char_total"][bi] += (char_n * in_b).sum()
+            len_acc["sent_ok"][bi] += (sent_ok & in_b).sum()
+            len_acc["sent_total"][bi] += in_b.sum()
+
+        # 按来源
+        src_acc["char_correct"].index_add_(0, src, char_ok)
+        src_acc["char_total"].index_add_(0, src, char_n)
+        src_acc["sent_ok"].index_add_(0, src, sent_ok.long())
+        src_acc["sent_total"].index_add_(0, src, torch.ones_like(src))
+
     loss_values = torch.stack((loss_sum, homo_sum, full_sum)).cpu().tolist()
     acc_values = dict(
         zip(
             EVAL_COUNTERS,
             torch.stack([acc[name] for name in EVAL_COUNTERS]).cpu().tolist(),
+            strict=True,
         )
     )
     total_tokens = max(1, int(acc_values["char_total"]))
 
-    def safe_ratio(numerator: int, denominator: int) -> float:
+    def safe_ratio(numerator: float, denominator: float) -> float:
         return float(numerator) / float(denominator) if denominator > 0 else 0.0
 
-    return {
+    metrics: dict[str, Any] = {
         "loss": loss_values[0] / total_tokens,
         "homo_loss": loss_values[1] / total_tokens,
         "full_loss": loss_values[2] / total_tokens,
@@ -196,6 +228,55 @@ def evaluate(
             acc_values["sent_correct_ctx"], acc_values["sent_total_ctx"]
         ),
     }
+    len_values = {k: v.cpu().tolist() for k, v in len_acc.items()}
+    for bi, (lo, hi) in enumerate(LEN_BUCKETS):
+        if lo > cfg.max_py_len:
+            break
+        key = f"len_{lo}_{min(hi, cfg.max_py_len)}"
+        metrics[f"sent_acc_{key}"] = safe_ratio(
+            len_values["sent_ok"][bi], len_values["sent_total"][bi]
+        )
+        metrics[f"char_acc_{key}"] = safe_ratio(
+            len_values["char_correct"][bi], len_values["char_total"][bi]
+        )
+        metrics[f"samples_{key}"] = float(len_values["sent_total"][bi])
+    src_values = {k: v.cpu().tolist() for k, v in src_acc.items()}
+    metrics["per_source"] = [
+        {
+            "name": source_names[i] if i < len(source_names) else f"src{i}",
+            "samples": src_values["sent_total"][i],
+            "char_acc": safe_ratio(src_values["char_correct"][i], src_values["char_total"][i]),
+            "sent_acc": safe_ratio(src_values["sent_ok"][i], src_values["sent_total"][i]),
+        }
+        for i in range(n_src)
+        if src_values["sent_total"][i] > 0
+    ]
+    return metrics
+
+
+def format_extra_lines(val_metrics: dict[str, Any], cfg: CheLMConfig) -> list[str]:
+    """分长度 / 分来源两行，给肉眼检查用；数值同时进了 metrics.jsonl。"""
+    parts = []
+    for lo, hi in LEN_BUCKETS:
+        if lo > cfg.max_py_len:
+            break
+        hi = min(hi, cfg.max_py_len)
+        key = f"len_{lo}_{hi}"
+        if val_metrics[f"samples_{key}"] > 0:
+            parts.append(
+                f"{lo}-{hi}字: SentAcc={val_metrics[f'sent_acc_{key}'] * 100:.2f}% "
+                f"(n={int(val_metrics[f'samples_{key}']):,})"
+            )
+    lines = ["  分长度 | " + " | ".join(parts)] if parts else []
+    per_src = val_metrics.get("per_source") or []
+    if len(per_src) > 1:
+        lines.append(
+            "  分来源 | "
+            + ", ".join(
+                f"{s['name']} {s['sent_acc'] * 100:.1f}%(n={int(s['samples']):,})" for s in per_src
+            )
+        )
+    return lines
 
 
 @torch.inference_mode()
@@ -299,6 +380,27 @@ def main() -> None:
     parser.add_argument("--num-workers", type=int, default=2)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--log-interval", type=int, default=200)
+    parser.add_argument("--num-layers", type=int, default=None, help="覆盖 config 的层数")
+    parser.add_argument("--hidden-size", type=int, default=None, help="覆盖 config 的隐藏维度")
+    parser.add_argument("--num-heads", type=int, default=None, help="覆盖 config 的注意力头数")
+    parser.add_argument("--ffn-size", type=int, default=None, help="覆盖 config 的 FFN 维度")
+    parser.add_argument(
+        "--long-end-prob",
+        type=float,
+        default=0.15,
+        help="训练集选 13 字以上整句完整词尾的概率（0 关闭；验证集不受影响）",
+    )
+    parser.add_argument(
+        "--no-fused-adam",
+        action="store_true",
+        help="关闭 fused AdamW（CUDA 上默认开启，减少每步 kernel 数）",
+    )
+    parser.add_argument(
+        "--device",
+        choices=["auto", "cpu", "cuda"],
+        default="auto",
+        help="auto=有 CUDA 就用；cpu=强制不开独显（本地冒烟用）",
+    )
     parser.add_argument(
         "--resume",
         nargs="?",
@@ -329,20 +431,35 @@ def main() -> None:
         parser.error("--num-workers 必须 >= 0")
     if args.keep_epochs < 0:
         parser.error("--keep-epochs 必须 >= 0")
+    if not 0.0 <= args.long_end_prob <= 1.0:
+        parser.error("--long-end-prob 必须在 [0, 1] 之间")
 
     set_seed(args.seed)
-    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    want_cuda = torch.cuda.is_available() and args.device != "cpu"
+    device = torch.device("cuda" if want_cuda or args.device == "cuda" else "cpu")
     use_bf16 = device.type == "cuda" and torch.cuda.is_bf16_supported()
     if device.type == "cuda":
         torch.set_float32_matmul_precision("high")
 
     vocab_path = Path(args.vocab)
     vocab = Vocab.load(vocab_path)
-    cfg = CheLMConfig(vocab_size=len(vocab))
+    overrides = {
+        k: v
+        for k, v in (
+            ("num_layers", args.num_layers),
+            ("hidden_size", args.hidden_size),
+            ("num_heads", args.num_heads),
+            ("ffn_size", args.ffn_size),
+        )
+        if v is not None
+    }
+    cfg = CheLMConfig(vocab_size=len(vocab), **overrides)
     packer = FixedAnchorPacker(cfg, vocab.token_to_id)
     vocab_sha256 = hashlib.sha256(vocab_path.read_bytes()).hexdigest()
 
-    train_ds = PinyinDataset(args.train_pt, cfg, vocab, is_train=True)
+    train_ds = PinyinDataset(
+        args.train_pt, cfg, vocab, is_train=True, long_end_prob=args.long_end_prob
+    )
     val_ds = PinyinDataset(args.val_pt, cfg, vocab, is_train=False)
 
     out_dir = Path(args.out_dir)
@@ -386,7 +503,12 @@ def main() -> None:
 
         model = CheLM(cfg).to(device)
         criterion = CheLMLoss(vocab, aux_weight=args.aux_weight).to(device)
-        optimizer = build_optimizer(model, lr=args.lr, weight_decay=args.weight_decay)
+        optimizer = build_optimizer(
+            model,
+            lr=args.lr,
+            weight_decay=args.weight_decay,
+            fused=device.type == "cuda" and not args.no_fused_adam,
+        )
 
         epoch_steps = len(train_loader)
         total_steps = args.epochs * epoch_steps
@@ -479,6 +601,8 @@ def main() -> None:
                 "resumed_from": str(resume_path) if resume_path else None,
                 "args": vars(args),
                 "model_config": dataclasses.asdict(cfg),
+                "source_names": val_ds.source_names,
+                "long_end_prob": args.long_end_prob,
             }
         )
         tracker.log_startup(
@@ -521,7 +645,7 @@ def main() -> None:
             ep_tokens = 0
             ep_steps = 0
 
-            for step_in_epoch, (input_ids, attn_mask, labels) in enumerate(
+            for step_in_epoch, (input_ids, attn_mask, labels, _src) in enumerate(
                 train_loader, start=1
             ):
                 input_ids = input_ids.to(device, non_blocking=True)
@@ -532,13 +656,14 @@ def main() -> None:
                 with torch.autocast(
                     device_type=device.type, dtype=torch.bfloat16, enabled=use_bf16
                 ):
-                    logits = model(input_ids, attn_mask)
-                    loss, loss_homo, loss_full = criterion(logits, py_ids, labels)
+                    # 只对有效拼音槽位过 lm_head（数学上与全量 logits 等价，见 CheLMLoss.forward_hidden）
+                    py_hidden = model.forward_hidden(input_ids, attn_mask)
+                    loss, loss_homo, loss_full = criterion.forward_hidden(
+                        py_hidden, py_ids, labels, model.lm_head
+                    )
 
                 loss.backward()
-                grad_norm = torch.nn.utils.clip_grad_norm_(
-                    model.parameters(), max_norm=1.0
-                )
+                grad_norm = torch.nn.utils.clip_grad_norm_(model.parameters(), max_norm=1.0)
                 optimizer.step()
                 scheduler.step()
                 global_step += 1
@@ -552,14 +677,9 @@ def main() -> None:
                 win_steps += 1
                 win_samples += labels.size(0)
 
-                if (
-                    step_in_epoch % args.log_interval == 0
-                    or step_in_epoch == epoch_steps
-                ):
+                if step_in_epoch % args.log_interval == 0 or step_in_epoch == epoch_steps:
                     win_loss_v, win_homo_v, win_full_v, win_grad_v = (
-                        torch.stack((win_loss, win_homo, win_full, win_grad))
-                        .cpu()
-                        .tolist()
+                        torch.stack((win_loss, win_homo, win_full, win_grad)).cpu().tolist()
                     )
                     win_tokens_count = int(win_tokens.item())
                     token_den = max(1, win_tokens_count)
@@ -608,9 +728,12 @@ def main() -> None:
             }
 
             val_t0 = time.perf_counter()
-            val_metrics = evaluate(model, criterion, val_loader, cfg, device, use_bf16)
+            val_metrics = evaluate(
+                model, criterion, val_loader, cfg, device, use_bf16, val_ds.source_names
+            )
             val_sec = time.perf_counter() - val_t0
             probe_lines = run_probes(model, criterion, packer, vocab, cfg, device)
+            extra_lines = format_extra_lines(val_metrics, cfg)
 
             is_best = val_metrics["sent_acc"] > best_sent_acc
             if is_best:
@@ -660,6 +783,7 @@ def main() -> None:
                 epoch_path=epoch_path,
                 last_path=last_path,
                 best_path=best_path if is_best else None,
+                extra_lines=extra_lines,
             )
 
 

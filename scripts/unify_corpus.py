@@ -33,11 +33,12 @@ def iter_rows(in_dirs: list[str], sources: set[str] | None):
                 data = batch.to_pydict()
                 texts = data["text"]
                 srcs = data.get("source") or ["unknown"] * len(texts)
-                for text, source in zip(texts, srcs, strict=True):
-                    yield text, source
+                yield from zip(texts, srcs, strict=True)
 
 
-def flush_shard(out_dir: Path, shard_idx: int, texts: list[str], sources: list[str], doc_ids: list[int]) -> Path:
+def flush_shard(
+    out_dir: Path, shard_idx: int, texts: list[str], sources: list[str], doc_ids: list[int]
+) -> Path:
     out_dir.mkdir(parents=True, exist_ok=True)
     table = pa.table(
         {
@@ -64,7 +65,10 @@ def print_summary(unifier: Unifier) -> None:
     dup_chars = sum(s.dup_chars for s in stats.sources.values())
     print(f"  去重删除 {dup_rows:,} 行 / {dup_chars:,} 字")
     if stats.cross_dup:
-        print("  跨源重复 Top 5: " + ", ".join(f"{a}<->{b} {n:,}" for (a, b), n in stats.cross_dup.most_common(5)))
+        print(
+            "  跨源重复 Top 5: "
+            + ", ".join(f"{a}<->{b} {n:,}" for (a, b), n in stats.cross_dup.most_common(5))
+        )
     header = (
         f"{'source':16s} {'in_rows':>9s} {'out_rows':>9s} {'out_chars':>12s} {'rows%':>6s} {'chars%':>7s}"
         f" | {'shortK':>7s} {'shortD':>7s} {'long':>7s} {'dup':>7s} {'endPunct':>8s}"
@@ -82,17 +86,26 @@ def print_summary(unifier: Unifier) -> None:
     for s in stats.sources.values():
         for i, v in enumerate(s.len_hist):
             hist[i] += v
-    print("长度分布（全部输出行）: " + ", ".join(f"{lab} {v / total_rows * 100:.1f}%" for lab, v in zip(labels, hist, strict=True)))
+    print(
+        "长度分布（全部输出行）: "
+        + ", ".join(
+            f"{lab} {v / total_rows * 100:.1f}%" for lab, v in zip(labels, hist, strict=True)
+        )
+    )
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="统一 clean_v2/clean_v3 到 v2 训练格式")
-    parser.add_argument("--in-dir", action="append", default=None, help="输入目录，可重复；默认 clean_v2 + clean_v3")
+    parser.add_argument(
+        "--in-dir", action="append", default=None, help="输入目录，可重复；默认 clean_v2 + clean_v3"
+    )
     parser.add_argument("--out-dir", default=DEFAULT_OUT_DIR)
     parser.add_argument("--min-cjk", type=int, default=4, help="短行最少汉字数，少于此值丢弃")
     parser.add_argument("--shard-size", type=int, default=50_000)
     parser.add_argument("--sources", nargs="*", default=None, help="只处理这些来源")
-    parser.add_argument("--dry-run", type=int, default=0, metavar="N", help="每源最多读 N 行，不写文件")
+    parser.add_argument(
+        "--dry-run", type=int, default=0, metavar="N", help="每源最多读 N 行，不写文件"
+    )
     args = parser.parse_args()
     if args.shard_size < 1:
         parser.error("--shard-size 必须 >= 1")
