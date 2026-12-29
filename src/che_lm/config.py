@@ -3,7 +3,12 @@ from dataclasses import dataclass
 
 @dataclass
 class CheLMConfig:
-    """che-lm V1 极速基线规格契约（4 层 H=256，定长 64 锚点布局）"""
+    """che-lm V2 规格契约（6 层 H=384，定长 96 锚点布局）
+
+    布局：0..62 上文(63) + 63 [SEP](1) + 64..95 拼音(32)。
+    V1 检查点（4L×256，64 = 47+1+16）由 cli_ime / export_npu / eval 从 ckpt["config"]
+    重建配置，不依赖这里的默认值。
+    """
 
     # 词表与特殊 Token ID
     vocab_size: int = 9000
@@ -13,17 +18,17 @@ class CheLMConfig:
     eng_id: int = 3
     num_id: int = 4
 
-    # 64 位固定锚点布局：0..46 上文(47) + 47 [SEP](1) + 48..63 拼音(16)
-    seq_len: int = 64
-    max_ctx_len: int = 47
-    sep_pos: int = 47
-    max_py_len: int = 16
+    # 96 位固定锚点布局：0..62 上文(63) + 63 [SEP](1) + 64..95 拼音(32)
+    seq_len: int = 96
+    max_ctx_len: int = 63
+    sep_pos: int = 63
+    max_py_len: int = 32
 
-    # Transformer 主干维度 (V1)
-    hidden_size: int = 256
-    num_layers: int = 4
-    num_heads: int = 4
-    ffn_size: int = 1024  # 4 * hidden_size
+    # Transformer 主干维度 (V2)
+    hidden_size: int = 384
+    num_layers: int = 6
+    num_heads: int = 6
+    ffn_size: int = 1536  # 4 * hidden_size
     dropout: float = 0.1
 
     # 加性 Mask 屏蔽值：FP16 上限为 ±65504，-1e4 既不会溢出又能让 exp(x) 归零
