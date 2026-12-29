@@ -258,6 +258,7 @@ class RimeBackend(Backend):
         sep: str = "contiguous",
         max_candidates: int = 5,
         deploy: bool = True,
+        use_context: bool = False,
     ) -> None:
         if input_mode not in {"set_input", "keypress"}:
             raise ValueError(f"input_mode must be set_input|keypress, got {input_mode}")
@@ -271,6 +272,8 @@ class RimeBackend(Backend):
         self.final = final
         self.sep = sep
         self.max_candidates = max_candidates
+        self.use_context = use_context
+        self._ctx_pinyin_cache: dict[str, str] = {}
 
         for p, label in (
             (self.rime_dll, "rime_dll"),
@@ -367,6 +370,7 @@ class RimeBackend(Backend):
                 "input_mode": self.input_mode,
                 "final": self.final,
                 "sep": self.sep,
+                "use_context": self.use_context,
                 "rime_dll": str(self.rime_dll),
                 "shared_dir": str(self.shared_dir),
                 "user_dir": str(self.user_dir),
@@ -374,6 +378,36 @@ class RimeBackend(Backend):
         )
 
     # ---- 单句回放 ----
+
+    def _context_pinyin(self, context: str) -> str:
+        """上文汉字 → 连续全拼。只用于构造 Rime 的 commit_history，不参与评分。"""
+        from pypinyin import Style, lazy_pinyin  # noqa: PLC0415 - 延迟导入，不用时不加载
+
+        cached = self._ctx_pinyin_cache.get(context)
+        if cached is not None:
+            return cached
+        hz = "".join(ch for ch in context if "\u4e00" <= ch <= "\u9fff")
+        py = "".join(lazy_pinyin(hz, style=Style.NORMAL, errors="ignore")).lower() if hz else ""
+        if len(self._ctx_pinyin_cache) < 100_000:
+            self._ctx_pinyin_cache[context] = py
+        return py
+
+    def _commit_context(self, session: int, context: str) -> None:
+        """把上文拼音输进去让 Rime 自己解码并 commit，形成真实的 commit_history。
+
+        Rime 的 contextual_suggestions 读的是 session 里已 commit 的文字，C API 没有直接注入
+        文字的入口；走一遍 输入→commit 是最接近真实使用的做法。提交的是 Rime 解出的字，
+        不是原文，可能有个别偏差，但这是 Rime 在产品里的真实上文。
+        """
+        py = self._context_pinyin(context)
+        if not py:
+            return
+        if self.input_mode == "set_input":
+            self._set_input(session, py.encode("utf-8"))
+        else:
+            for ch in py:
+                self._process_key(session, ord(ch), 0)
+        self._read_commit(session)
 
     def _read_menu_top(self, session: int) -> tuple[str, list[str]]:
         ctx = RimeContext()
@@ -418,6 +452,11 @@ class RimeBackend(Backend):
                 return SentenceResult(
                     case.case_id, case.domain, case.sentence, "", False, "select_schema_failed"
                 )
+
+            # 上文：先提交 context 形成 commit_history，计时从目标句输入开始
+            if self.use_context and case.context:
+                self._commit_context(session, case.context)
+                t0 = time.perf_counter()
 
             if self.input_mode == "set_input":
                 if not self._set_input(session, raw.encode("utf-8")):

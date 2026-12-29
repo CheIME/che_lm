@@ -53,6 +53,58 @@ def _fmt_block(title: str, block: dict) -> list[str]:
     ]
 
 
+def _write_patch(gram_language: str | None, use_context: bool) -> None:
+    """按 (gram, use_context) 组合写 rime_frost.custom.yaml；内容变了就删 build 触发重新部署。
+
+    contextual_suggestions 必须显式开：Rime 默认不读 commit_history，上文臂不开它等于没上文。
+    gram 配置与 rime-schema-compare 的白霜 + 万象 gram 一致（non_collocation/collocation 惩罚）。
+    """
+    import shutil
+
+    lines = [
+        "# 评测补丁（由 scripts/eval/run_eval.py 生成，勿手改）",
+        "# 目的：禁用用户词库，保证逐句确定性；组句参数与 rime-schema-compare 默认一致。",
+        "patch:",
+        "  translator/enable_user_dict: false",
+        "  translator/max_sentences: 3",
+        "  translator/max_homophones: 8",
+    ]
+    if use_context:
+        lines.append("  translator/contextual_suggestions: true")
+    if gram_language:
+        lines += [
+            "  grammar:",
+            f"    language: {gram_language}",
+            "    collocation_max_length: 5",
+            "    collocation_min_length: 2",
+            "    non_collocation_penalty: -4",
+            "    collocation_penalty: -14",
+        ]
+    patch = "\n".join(lines) + "\n"
+    custom = RT / "user" / "rime_frost.custom.yaml"
+    changed = custom.read_text(encoding="utf-8") != patch if custom.is_file() else True
+    if changed:
+        custom.write_text(patch, encoding="utf-8")
+        build = RT / "user" / "build"
+        if build.exists():
+            shutil.rmtree(build)
+        print(f"[patch] gram={gram_language} context={use_context} -> redeploy")
+
+
+def _install_gram(gram_src: Path) -> str:
+    """复制 .gram 进隔离 user 目录，返回 language 名（文件 stem）。"""
+    import shutil
+
+    gram_src = Path(gram_src)
+    if not gram_src.is_file():
+        raise SystemExit(f"gram file not found: {gram_src}")
+    dst = RT / "user" / gram_src.name
+    if not dst.is_file() or dst.stat().st_size != gram_src.stat().st_size:
+        shutil.copy2(gram_src, dst)
+        print(f"[gram] copied {gram_src} -> {dst}")
+    return dst.stem
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description="Run Rime sentence benchmark")
     ap.add_argument("--cases", choices=sorted(CASES), default="smoke")
@@ -62,6 +114,18 @@ def main() -> None:
     ap.add_argument("--input-mode", choices=["set_input", "keypress"], default="set_input")
     ap.add_argument("--final", choices=["menu", "commit"], default="menu")
     ap.add_argument("--sep", choices=["contiguous", "apostrophe"], default="contiguous")
+    ap.add_argument(
+        "--use-context",
+        action="store_true",
+        help="把 Nova 的 context 列作为上文先 commit 进 session",
+    )
+    ap.add_argument(
+        "--gram",
+        type=Path,
+        default=None,
+        help="挂 n-gram 语言模型（.gram 文件路径）。会改写 rime_frost.custom.yaml 并重新部署，"
+        "不同 gram 配置的 run 必须串行、各用独立 --run",
+    )
     ap.add_argument("--limit", type=int, default=0, help="只跑前 N 句（0=全部）")
     ap.add_argument("--out-root", type=Path, default=RT / "artifacts")
     args = ap.parse_args()
@@ -79,6 +143,9 @@ def main() -> None:
     if out_dir.exists() and (out_dir / "predictions.jsonl").exists():
         raise SystemExit(f"run dir already has results: {out_dir} (choose another --run)")
 
+    gram_name = _install_gram(args.gram) if args.gram is not None else None
+    _write_patch(gram_name, args.use_context)
+
     backend = RimeBackend(
         rime_dll=RT / "bin" / "rime.dll",
         shared_dir=RT / "shared",
@@ -87,12 +154,15 @@ def main() -> None:
         input_mode=args.input_mode,
         final=args.final,
         sep=args.sep,
+        use_context=args.use_context,
     )
     run_params = {
         "schema": args.schema,
         "input_mode": args.input_mode,
         "final": args.final,
         "sep": args.sep,
+        "use_context": args.use_context,
+        "gram": gram_name,
         "limit": args.limit or None,
     }
     try:
@@ -117,9 +187,12 @@ def main() -> None:
     print("\n".join(_fmt_block("overall", summary["strict"]["overall"])))
     fails = summary["failures"]
     print(f"==== failures: {fails['count']}  {fails['reasons']} ====")
-    lat = summary["latency_ms"]
+    lat = summary["latency"]
+    mem = summary["memory"]
     print(
-        f"==== latency: mean {lat['mean']:.1f}ms  p50 {lat['p50']:.1f}ms  p95 {lat['p95']:.1f}ms ===="
+        f"==== latency: mean {lat['mean_ms']:.1f}ms  p50 {lat['p50_ms']:.1f}ms  "
+        f"p95 {lat['p95_ms']:.1f}ms  p99 {lat['p99_ms']:.1f}ms  "
+        f"peak RSS {mem['peak_wset_mb']:.0f}MB  load {mem['load_ms']:.0f}ms ===="
     )
     print(f"artifacts: {out_dir}")
 

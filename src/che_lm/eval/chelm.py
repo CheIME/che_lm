@@ -57,28 +57,52 @@ class BackboneExecutor:
 
 
 class TorchBackbone(BackboneExecutor):
-    """PyTorch 原生：cuda / cpu，bf16 autocast。"""
+    """PyTorch 原生：cuda / cpu，bf16 autocast。
+
+    CPU 上 bf16 autocast 需要 AVX512-BF16 等原生指令；只有 AVX2 的机器 PyTorch 会打警告并
+    **禁用 autocast**，实际跑 fp32 还多一层 fallback 开销。这里检测 CPU 能力，不支持就诚实跑
+    fp32 并在 info 里记录。线程数固定，避免 16 线程跑 4 层小模型时线程开销大于计算。
+    """
 
     def __init__(
-        self, backbone: EncoderBackbone, device: torch.device, dtype: torch.dtype = torch.bfloat16
+        self,
+        backbone: EncoderBackbone,
+        device: torch.device,
+        dtype: torch.dtype = torch.bfloat16,
+        threads: int | None = None,
     ):
         self.backbone = backbone.to(device).eval()
         self.device = device
-        self.dtype = dtype
+        self.cpu_capability: str | None = None
+        if device.type == "cpu":
+            cap = torch.backends.cpu.get_cpu_capability()
+            self.dtype = dtype if "BF16" in cap else torch.float32
+            self.cpu_capability = cap
+            if threads:
+                torch.set_num_threads(threads)
+        else:
+            self.dtype = dtype
         self.name = f"torch-{device.type}"
 
     @torch.inference_mode()
     def __call__(self, embeds: torch.Tensor, mask: torch.Tensor) -> torch.Tensor:
         embeds = embeds.to(self.device, non_blocking=True)
         mask = mask.to(self.device, non_blocking=True)
-        with torch.autocast(device_type=self.device.type, dtype=self.dtype):
+        if self.dtype == torch.float32:
             h = self.backbone(embeds, mask)
+        else:
+            with torch.autocast(device_type=self.device.type, dtype=self.dtype):
+                h = self.backbone(embeds, mask)
         if self.device.type == "cuda":
             torch.cuda.synchronize()
         return h.float().cpu()
 
     def info(self) -> dict:
-        return {"executor": self.name, "dtype": str(self.dtype)}
+        d: dict = {"executor": self.name, "dtype": str(self.dtype).replace("torch.", "")}
+        if self.cpu_capability:
+            d["cpu_capability"] = self.cpu_capability
+            d["threads"] = torch.get_num_threads()
+        return d
 
 
 class OpenVINOBackbone(BackboneExecutor):
@@ -277,7 +301,8 @@ def build_runner(
             raise RuntimeError("CUDA not available")
         ex: BackboneExecutor = TorchBackbone(backbone, torch.device("cuda"), torch.bfloat16)
     elif device == "cpu":
-        ex = TorchBackbone(backbone, torch.device("cpu"), torch.bfloat16)
+        # 4 线程：与知意 example.py 的 intra_op=4 对齐；16 线程跑 4 层小模型线程开销大于计算
+        ex = TorchBackbone(backbone, torch.device("cpu"), torch.bfloat16, threads=4)
     elif device in ("npu", "igpu"):
         ov_dev = "NPU" if device == "npu" else "GPU.0"
         ex = OpenVINOBackbone(backbone, cfg, ov_dev, export_dir / "ov_cache", export_dir)

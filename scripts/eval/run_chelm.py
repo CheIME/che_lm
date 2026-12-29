@@ -83,7 +83,8 @@ def main() -> None:
             args.ckpt, args.vocab, dev, export_dir=args.export_dir, beam=args.beam
         )
         load_ms = (time.perf_counter() - t0) * 1000
-        prec = info["executor"].get("precision_hint", "bf16")
+        ex_info = info["executor"]
+        prec = ex_info.get("precision_hint") or ex_info.get("dtype") or "?"
         print(
             f"  backbone precision: {prec}"
             + ("" if prec == "bf16" else "  (bf16 requested; device fallback)")
@@ -131,7 +132,7 @@ def main() -> None:
             backend_info={
                 "name": "che_lm-v1",
                 "device": dev,
-                "precision": f"{info['executor'].get('precision_hint', 'bf16')} (backbone); fp32 embedder/lm_head/mask",
+                "precision": f"{ex_info.get('precision_hint') or ex_info.get('dtype')} (backbone); fp32 embedder/lm_head/mask",
                 **info,
             },
             case_meta=case_meta,
