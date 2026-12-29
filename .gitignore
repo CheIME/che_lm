@@ -39,3 +39,6 @@ evals/zhiyi/engine/
 # harness 构建产物与临时脚本
 evals/zhiyi/harness/build/
 evals/zhiyi/harness/_vcvars.bat
+
+evals/chelm/artifacts/
+exports/eval/

@@ -118,7 +118,10 @@ def _domain_table(runs: list[dict]) -> list[str]:
 
 
 def _env_table(runs: list[dict]) -> list[str]:
-    lines = ["| 运行 | 平台 | CPU | RAM GB | GPU | ORT | ORT providers | Python |", "|---|---|---|---:|---|---|---|---|"]
+    lines = [
+        "| 运行 | 平台 | CPU | RAM GB | GPU | ORT | ORT providers | Python |",
+        "|---|---|---|---:|---|---|---|---|",
+    ]
     for r in runs:
         e = r["meta"].get("environment") or {}
         lines.append(
