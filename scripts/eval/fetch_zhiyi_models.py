@@ -22,7 +22,8 @@ RT = REPO_ROOT / "evals" / "zhiyi"
 MODELS_DIR = RT / "models"
 MANIFEST = RT / "manifests" / "models.json"
 
-# HF 上维护中的 4 个选词/组句模型。int8 版优先（输入法实际用的），mini 用 w4。
+# HF 上维护中的选词/组句模型里测的 3 个：feather（输入法默认）、mini（手机版）、flash（多语言 8 层）。
+# int8 版优先（输入法实际用的），mini 用 w4。
 MODELS: dict[str, dict] = {
     "feather": {
         "repo": "zhiyi-ime/zhiyi-zhen-feather-E25M",
@@ -41,12 +42,6 @@ MODELS: dict[str, dict] = {
         "subdir": "onnx/int8",
         "graph": "laya.one.next.w8.onnx",
         "note": "ML-Flash，8 层多语言；1.7.0 起默认（slim 版）",
-    },
-    "pumpkin": {
-        "repo": "zhiyi-ime/zhiyi-ml-pumpkin-E92M",
-        "subdir": "onnx/int8",
-        "graph": "laya.one.next.w8.onnx",
-        "note": "ML-pumpkin，12 层多语言；输入法未接入",
     },
 }
 

@@ -16,7 +16,7 @@
         scripts/eval/run_zhiyi.py --model feather --device dml --run feather_dml
 
 参数：
-    --model {feather,mini,flash,pumpkin,all}   all 时依次跑四个，各自独立 artifacts 子目录
+    --model {feather,mini,flash,all}           all 时依次跑三个，各自独立 artifacts 子目录
     --device {cpu,dml,cuda}                    dml = DirectML（隔离环境）；cuda = onnxruntime-gpu 的 CUDA EP，
                                               已知：组句图的 decoder 在 ORT 1.32 CUDA EP 上因 ReduceSum dim=0
                                               失败，只保留用于复现该结论
@@ -59,7 +59,6 @@ SPECS = {
     "feather": ("FEATHER_DIR", "feather"),
     "mini": ("MINI_DIR", "feather"),
     "flash": ("FLASH_DIR", "one"),
-    "pumpkin": ("PUMPKIN_DIR", "one"),
 }
 
 DML_ENV_HINT = (
@@ -124,7 +123,7 @@ def build_composer(model: str, device: str, threads: int):
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Zhiyi model benchmark (Python ONNX Runtime)")
-    ap.add_argument("--model", default="feather", help="feather|mini|flash|pumpkin|all")
+    ap.add_argument("--model", default="feather", help="feather|mini|flash|all")
     ap.add_argument("--device", choices=["cpu", "dml", "cuda"], default="cpu")
     ap.add_argument("--cases", choices=sorted(CASES), default="smoke")
     ap.add_argument("--cases-file", type=Path, default=None)

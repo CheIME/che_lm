@@ -95,36 +95,5 @@
     },
     "total_bytes": 157626542,
     "fetched_at": "2026-12-29T11:40:12+00:00"
-  },
-  "pumpkin": {
-    "repo": "zhiyi-ime/zhiyi-ml-pumpkin-E92M",
-    "revision": "55f61769feda2b0d9d293811f65b34974a3ab36d",
-    "subdir": "onnx/int8",
-    "graph": "laya.one.next.w8.onnx",
-    "note": "ML-pumpkin，12 层多语言；输入法未接入",
-    "files": {
-      "laya.one.next.w8.onnx": {
-        "bytes": 135595321,
-        "sha256": "15bd90ec8f0ef1f105d8bdba0909d48f0778c21946eef8b49bad8a15e976b858"
-      },
-      "next_rows.json": {
-        "bytes": 6292650,
-        "sha256": "7acec7210daf0b221aab1b0a14dadd8bca120404a645b10cdb3a53c6909d417b"
-      },
-      "rl_agent_config.json": {
-        "bytes": 587,
-        "sha256": "0e6d463d88b263bc74a3d3e3b3378d8dd6b8a5be7d04b2c0522ba3b5e2c6a957"
-      },
-      "tokenizer.json": {
-        "bytes": 34363188,
-        "sha256": "609d8f4c067cd3950f88594c5a802616cea245823836ef5848ee4fc40aab5b6f"
-      },
-      "unified_vocab.json": {
-        "bytes": 767347,
-        "sha256": "10c1035a81af8ae4e4cdd0b9db05b82165afc3ac50083364a56a94970f91dc6b"
-      }
-    },
-    "total_bytes": 177030450,
-    "fetched_at": "2026-12-29T11:40:39+00:00"
   }
 }
