@@ -201,4 +201,37 @@
 - `simulate_unify2.py`：§3 规则的全量只读模拟（133 秒）。
 - `bench_seq_npu.py`：导出 6L×384 / 4L×256 主干为 ONNX，OpenVINO 在 NPU / CPU / GPU.0 上编译并测 P50/P95。
 - `bench_seq_len.py`：合成 batch 的 GPU 训练步微基准。
-- 均在临时目录，未入仓库；方案定稿后随 `unify_corpus.py` 一起整理进 `scripts/`。
+- 均在临时目录，未入仓库。
+
+## 9. 实际命令（代码已实现，2026-12-30）
+
+对应提交：`6dcf1d3` config、`1547b45` unify、`5789779` annotate、`0aea9c7` encode、`81ad7f6` train。测试 42 个全绿；`ruff check` 仅剩 4 个预存在的 B905（`cli_ime.py`/`diagnose_val.py` 的 `zip()`）。本地 CPU 冒烟都跑过：unify dry-run、annotate 16 行、encode tiny + v1 单分片、train 600 行 1 epoch。**本地没开过独显**。
+
+### 9.1 云端流水线
+
+```powershell
+# 0. 上传 data/clean_v2、data/clean_v3（约 770 MB）+ 仓库；uv sync
+# 1. 统一（CPU，全量约 2 分钟）
+uv run python scripts/unify_corpus.py                       # -> data/unified/ + stats.json
+# 2. 注音（GPU）。先测速：1 个分片 5 万行，看耗时再决定是否全量
+uv run python scripts/annotate_g2pw.py --input-dir data/unified --output-dir data/annotated_v2 --limit-shards 1
+uv run python scripts/annotate_g2pw.py --input-dir data/unified --output-dir data/annotated_v2   # 断点续跑，重跑同一条命令即可
+# 3. 编码 + 文档级切分（CPU，16 workers 约 5 分钟）-> data/v2/train.pt, val.pt
+uv run python scripts/encode_dataset.py --input-dir data/annotated_v2 --train-out data/v2/train.pt --val-out data/v2/val.pt
+# 4. sanity：1 个 epoch 的小子集或直接 --epochs 1，看 loss 下降与探针
+uv run python scripts/train.py --train-pt data/v2/train.pt --val-pt data/v2/val.pt --out-dir checkpoints/v2 --epochs 1 --keep-epochs 3
+# 5. 正式：6L×384 / seq 96 已是 config 默认；long_end_prob 默认 0.15
+uv run python scripts/train.py --train-pt data/v2/train.pt --val-pt data/v2/val.pt --out-dir checkpoints/v2 --epochs 80 --keep-epochs 3 --num-workers 4
+```
+
+### 9.2 实现细节与方案差异
+
+- `CheLMConfig` 默认改为 v2（seq 96 = 63+1+32，6L×384）；`train.py` 新增 `--num-layers/--hidden-size/--num-heads/--ffn-size` 可覆盖。旧 v1 检查点由 `cli_ime`/`export_npu`/eval 从 `ckpt["config"]` 重建，不受影响。
+- `unify_corpus.py`：短行汉字 <4 丢弃、其余原样；>200 按句切分贪心拼 ≤200、尾部并入上一段（≤240）；归一化哈希跨源去重；`doc_id`。输出 `text/source/doc_id`。
+- `annotate_g2pw.py`：`--input-dir` 走本地 parquet，跳过切段；过滤 `cjk≥4 / 汉字占比≥0.65 / 词表覆盖≥0.96`；一个输入分片对应一个输出分片，`state.json` 记录已完成分片。`--cpu` 仅用于冒烟（实测 2.5 s/行，正式必须 GPU）。
+- `encode_dataset.py`：`--split doc`（默认）按 `doc_id` 低 32 位模 1000 < 20 切 2% 验证集；短行放行 4 处阈值（`too_short→汉字<4`、`too_much_punct` 仅 `n≥12`、`short_after_encode→汉字<4`、换行计入句读）；`.pt` 新增 `row_source/row_doc/source_names`，兼容无 source/doc_id 的旧注音分片。
+- `PinyinDataset`：`long_end_prob`（默认 0.15）在训练集优先选 13–32 字整句完整词尾；返回 4 元组（多了 `source_id`）。
+- 训练 loss 改走 `CheLMLoss.forward_hidden`：先按有效槽位 gather 主干输出再过 `lm_head`，与原路径逐值等价（有单测），`py_len` 32 时省约 6 倍 lm_head 算量。`AdamW(fused=True)` 在 CUDA 上默认开启。
+- 评估新增按拼音长度分桶（1–4 / 5–8 / 9–16 / 17–32）与按来源的 SentAcc，写进 `metrics.jsonl` 与 TensorBoard。
+- `train.py --device cpu` 可在本地不开独显跑冒烟。
+- checkpoint 每个 161 MB，**务必 `--keep-epochs 3`**。
