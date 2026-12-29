@@ -17,7 +17,7 @@ with warnings.catch_warnings():
     warnings.filterwarnings(
         "ignore", message="pkg_resources is deprecated.*", category=UserWarning
     )
-    import jieba
+import jieba
 import numpy as np
 import pyarrow.parquet as pq
 from opencc import OpenCC
@@ -26,15 +26,16 @@ from tqdm import tqdm
 # torch 仅主进程落盘时使用：移到 save_split 内延迟导入，避免 Windows spawn 的
 # 每个 worker 都加载 torch，白白占用大量内存导致并行时 MemoryError。
 from che_lm.config import CheLMConfig
+from che_lm.unify import doc_id_of
 from che_lm.vocab import Vocab
 
-ANNOTATED_DIR = Path("data/annotated")
+DEFAULT_INPUT_DIR = Path("data/annotated")
 VOCAB_PATH = Path("data/vocab.json")
-TRAIN_PATH = Path("data/train.pt")
-VAL_PATH = Path("data/val.pt")
-VAL_RATIO = 0.02
+DEFAULT_TRAIN_OUT = Path("data/train.pt")
+DEFAULT_VAL_OUT = Path("data/val.pt")
 CHUNK_ROWS = 10_000
 DEFAULT_WORKERS = min(16, os.cpu_count() or 1)
+UNKNOWN_SOURCE = "unknown"
 
 # 位置边界位标志（存进 uint8 flags）
 FLAG_WORD_START = 1 << 0  # 词首（允许作为拼音输入起点）
@@ -43,10 +44,13 @@ FLAG_CLAUSE_START = 1 << 2  # 段首或分句标点之后（允许作为 zero_ct
 
 # 连续汉字 | 连续英文 | 连续数字 | 单个其他字符
 TOKEN_RE = re.compile(r"[\u4e00-\u9fff]+|[A-Za-z]+|[0-9]+|.")
+CJK_CHAR_RE = re.compile(r"[\u4e00-\u9fff]")
 
 # 触发新分句边界的标点
 CLAUSE_PUNCT = set("，。！？；：,!?;\n“”‘’\"'（）()【】《》—…")
+# 句读计数用：短行（"好的。"）标点占比天然偏高，占比阈值只对较长的行生效
 NORMAL_PUNCT = set("，。！？；：、,.")
+PUNCT_RATIO_MIN_LEN = 12
 
 # 常见 SEO / 博彩 / 采集站黑词（均在繁转简之后匹配）
 SPAM_KEYWORDS = (
@@ -117,6 +121,8 @@ class EncodeContext:
     cc: OpenCC
     homophone_sets: dict[int, set[int]]
     char_id_table: list[int]
+    min_cjk: int = 4
+    source_to_id: dict[str, int] | None = None
 
 
 @dataclass
@@ -125,6 +131,8 @@ class ChunkResult:
     syls: array
     flags: array
     offsets: array
+    sources: array  # uint8, 每个保留行一个来源 id
+    docs: array  # int64, 每个保留行一个文档哈希
     total_raw: int
     drop_stats: Counter[str]
     conv_stats: Counter[str]
@@ -136,16 +144,22 @@ class EncodedDataset:
     syls: array
     flags: array
     offsets: array
+    sources: array
+    docs: array
     total_raw: int
     kept: int
     drop_stats: Counter[str]
     conv_stats: Counter[str]
+    source_names: list[str]
 
 
-def check_text_quality(text: str, pys: list[str]) -> str | None:
-    """在简体文本上质检；返回 None 表示通过，否则返回淘汰原因。"""
+def check_text_quality(text: str, pys: list[str], min_cjk: int = 4) -> str | None:
+    """在简体文本上质检；返回 None 表示通过，否则返回淘汰原因。
+
+    短行（字幕台词、论坛短回复）是合法输入：只要汉字数 >= min_cjk 就不按总长度淘汰，
+    标点占比阈值也只对 PUNCT_RATIO_MIN_LEN 以上的行生效。"""
     n = len(text)
-    if n < 24:
+    if len(CJK_CHAR_RE.findall(text)) < min_cjk:
         return "too_short"
 
     # 1. 黑词与明显港台词
@@ -157,7 +171,7 @@ def check_text_quality(text: str, pys: list[str]) -> str | None:
             return "tw_marker"
 
     # 兜底：正常流程下 著(zhe) 已转成 着、麽 已转成 么，这里拦住异常残留
-    for ch, py in zip(text, pys):
+    for ch, py in zip(text, pys, strict=True):
         if ch == "著" and py in ZHE_READINGS:
             return "tw_zhe"
         if ch == "麽":
@@ -169,11 +183,11 @@ def check_text_quality(text: str, pys: list[str]) -> str | None:
     if REPEAT_CHAR_RE.search(text):
         return "repeat_spam"
 
-    # 3. 长段落缺少正常句读（常见于导航栏/SEO 关键词堆砌）
-    punct_cnt = sum(1 for ch in text if ch in NORMAL_PUNCT)
+    # 3. 长段落缺少正常句读（常见于导航栏/SEO 关键词堆砌）；换行也算句读
+    punct_cnt = sum(1 for ch in text if ch in NORMAL_PUNCT or ch == "\n")
     if n >= 55 and punct_cnt == 0:
         return "no_punct_long"
-    if punct_cnt / n > 0.25:
+    if n >= PUNCT_RATIO_MIN_LEN and punct_cnt / n > 0.25:
         return "too_much_punct"
 
     return None
@@ -187,7 +201,7 @@ def simplify_text(text: str, pys: list[str], cc: OpenCC) -> tuple[str | None, in
     """
     pre_chars: list[str] = []
     zhe_converted = 0
-    for ch, py in zip(text, pys):
+    for ch, py in zip(text, pys, strict=True):
         if ch == "著" and py in ZHE_READINGS:
             pre_chars.append("着")
             zhe_converted += 1
@@ -217,7 +231,7 @@ def encode_pair(
         drop_stats["convert_len_diff"] += 1
         return None
 
-    reason = check_text_quality(simplified, pys)
+    reason = check_text_quality(simplified, pys, ctx.min_cjk)
     if reason is not None:
         drop_stats[reason] += 1
         return None
@@ -226,7 +240,7 @@ def encode_pair(
     if simplified != text:
         changed_positions = {
             i
-            for i, (before, after) in enumerate(zip(text, simplified))
+            for i, (before, after) in enumerate(zip(text, simplified, strict=True))
             if before != after
         }
     converted_chars = len(changed_positions)
@@ -338,7 +352,8 @@ def encode_pair(
             prev_is_clause_boundary = seg in CLAUSE_PUNCT
 
     total_len = len(char_ids)
-    if total_len < 20 or cjk_total < 16:
+    # 短行只要求汉字数达标（字幕台词 4 个汉字也是合法样本），不再要求总长 >= 20
+    if total_len == 0 or cjk_total < ctx.min_cjk:
         drop_stats["short_after_encode"] += 1
         return None
 
@@ -352,7 +367,7 @@ def encode_pair(
         drop_stats["invalid_syllable"] += 1
         return None
 
-    # 乱码/生僻古文/随机词堆拦截：单字词占比过高直接淘汰
+    # 乱码/生僻古文/随机词堆拦截：单字词占比过高直接淘汰（短行不适用）
     if cjk_total >= 20 and single_word_chars / cjk_total > MAX_FRAGMENTATION:
         drop_stats["high_fragmentation"] += 1
         return None
@@ -376,13 +391,19 @@ def _build_char_id_table(vocab: Vocab, unk_id: int) -> list[int]:
     return table
 
 
-def build_context(vocab_path: str | Path = VOCAB_PATH) -> EncodeContext:
+def build_context(
+    vocab_path: str | Path = VOCAB_PATH,
+    min_cjk: int = 4,
+    source_names: list[str] | None = None,
+) -> EncodeContext:
     jieba.setLogLevel(logging.WARNING)
     jieba.initialize()
 
     cfg = CheLMConfig()
     vocab = Vocab.load(vocab_path)
     assert len(vocab) < 32768, "词表超过 int16 上限"
+    names = [UNKNOWN_SOURCE] + [s for s in (source_names or []) if s != UNKNOWN_SOURCE]
+    assert len(names) <= 256, "来源数超过 uint8 上限"
     return EncodeContext(
         cfg=cfg,
         vocab=vocab,
@@ -391,12 +412,30 @@ def build_context(vocab_path: str | Path = VOCAB_PATH) -> EncodeContext:
             sid: set(cids) for sid, cids in vocab.syl_to_char_ids.items()
         },
         char_id_table=_build_char_id_table(vocab, cfg.unk_id),
+        min_cjk=min_cjk,
+        source_to_id={name: i for i, name in enumerate(names)},
     )
+
+
+def collect_source_names(shards: list[Path]) -> list[str]:
+    """扫描输入分片的 source 列（没有该列时返回空），按名字排序保证 id 稳定。"""
+    names: set[str] = set()
+    for shard in shards:
+        pf = pq.ParquetFile(shard)
+        if "source" not in pf.schema_arrow.names:
+            continue
+        col = pq.read_table(shard, columns=["source"]).column("source")
+        names.update(col.unique().to_pylist())
+    return sorted(names)
 
 
 def encode_chunk(task: tuple[str, int, int], ctx: EncodeContext) -> ChunkResult:
     shard_path, start, stop = task
-    table = pq.read_table(shard_path, columns=["text", "pinyins"])
+    pf = pq.ParquetFile(shard_path)
+    columns = ["text", "pinyins"] + [
+        c for c in ("source", "doc_id") if c in pf.schema_arrow.names
+    ]
+    table = pq.read_table(shard_path, columns=columns)
     row_count = table.num_rows
     stop = min(stop, row_count)
     if start > 0 or stop < row_count:
@@ -404,16 +443,23 @@ def encode_chunk(task: tuple[str, int, int], ctx: EncodeContext) -> ChunkResult:
 
     texts = table.column("text").to_pylist()
     pinyins = table.column("pinyins").to_pylist()
+    has_source = "source" in table.column_names
+    sources = table.column("source").to_pylist() if has_source else [UNKNOWN_SOURCE] * len(texts)
+    has_doc = "doc_id" in table.column_names
+    docs = table.column("doc_id").to_pylist() if has_doc else [0] * len(texts)
 
     chars = array("h")
     syls = array("h")
     flags = array("B")
     offsets = array("q", [0])
+    out_sources = array("B")
+    out_docs = array("q")
     drop_stats: Counter[str] = Counter()
     conv_stats: Counter[str] = Counter()
     total_raw = 0
+    source_to_id = ctx.source_to_id or {UNKNOWN_SOURCE: 0}
 
-    for text, pinyins_str in zip(texts, pinyins):
+    for text, pinyins_str, source, doc_id in zip(texts, pinyins, sources, docs, strict=True):
         total_raw += 1
         item = encode_pair(text, pinyins_str, ctx, drop_stats, conv_stats)
         if item is None:
@@ -423,12 +469,16 @@ def encode_chunk(task: tuple[str, int, int], ctx: EncodeContext) -> ChunkResult:
         syls.extend(syl_ids)
         flags.extend(item_flags)
         offsets.append(len(chars))
+        out_sources.append(source_to_id.get(source, 0))
+        out_docs.append(int(doc_id) if has_doc else doc_id_of(text))
 
     return ChunkResult(
         chars=chars,
         syls=syls,
         flags=flags,
         offsets=offsets,
+        sources=out_sources,
+        docs=out_docs,
         total_raw=total_raw,
         drop_stats=drop_stats,
         conv_stats=conv_stats,
@@ -438,9 +488,9 @@ def encode_chunk(task: tuple[str, int, int], ctx: EncodeContext) -> ChunkResult:
 _WORKER_CTX: EncodeContext | None = None
 
 
-def _init_worker(vocab_path: str) -> None:
+def _init_worker(vocab_path: str, min_cjk: int, source_names: list[str]) -> None:
     global _WORKER_CTX
-    _WORKER_CTX = build_context(vocab_path)
+    _WORKER_CTX = build_context(vocab_path, min_cjk, source_names)
 
 
 def _process_chunk(task: tuple[str, int, int]) -> ChunkResult:
@@ -462,12 +512,15 @@ def build_tasks(shards: list[Path]) -> tuple[list[tuple[str, int, int]], int]:
 def collect_results(
     results: Iterable[ChunkResult],
     total_raw: int,
+    source_names: list[str],
     desc: str = "清洗 + 转换 + 分词 + 编码",
 ) -> EncodedDataset:
     chars = array("h")
     syls = array("h")
     flags = array("B")
     offsets = array("q", [0])
+    sources = array("B")
+    docs = array("q")
     drop_stats: Counter[str] = Counter()
     conv_stats: Counter[str] = Counter()
     actual_total = 0
@@ -480,6 +533,8 @@ def collect_results(
             flags.extend(result.flags)
             for offset in result.offsets[1:]:
                 offsets.append(base + offset)
+            sources.extend(result.sources)
+            docs.extend(result.docs)
             drop_stats.update(result.drop_stats)
             conv_stats.update(result.conv_stats)
             actual_total += result.total_raw
@@ -490,47 +545,123 @@ def collect_results(
         syls=syls,
         flags=flags,
         offsets=offsets,
+        sources=sources,
+        docs=docs,
         total_raw=actual_total,
         kept=len(offsets) - 1,
         drop_stats=drop_stats,
         conv_stats=conv_stats,
+        source_names=source_names,
     )
 
 
-def save_split(
-    chars: array,
-    syls: array,
-    flags: array,
-    offsets: array,
-    out_path: Path,
-) -> None:
+@dataclass
+class Split:
+    chars: np.ndarray
+    syls: np.ndarray
+    flags: np.ndarray
+    offsets: np.ndarray
+    sources: np.ndarray
+    docs: np.ndarray
+
+    @property
+    def rows(self) -> int:
+        return len(self.offsets) - 1
+
+
+def _take(
+    data: EncodedDataset,
+    offsets_np: np.ndarray,
+    row_starts: np.ndarray,
+    row_ends: np.ndarray,
+    pos_mask: np.ndarray | None,
+    row_idx: np.ndarray,
+) -> Split:
+    """按行下标抽取子集：pos_mask 为空时按连续块切片，否则按位置布尔掩码拷贝。"""
+    chars_np = np.frombuffer(data.chars, dtype=np.int16)
+    syls_np = np.frombuffer(data.syls, dtype=np.int16)
+    flags_np = np.frombuffer(data.flags, dtype=np.uint8)
+    if pos_mask is None:
+        lo, hi = int(row_starts[row_idx[0]]), int(row_ends[row_idx[-1]])
+        chars, syls, flags = chars_np[lo:hi], syls_np[lo:hi], flags_np[lo:hi]
+        new_offsets = offsets_np[row_idx[0] : row_idx[-1] + 2] - lo
+    else:
+        chars = chars_np[pos_mask].copy()
+        syls = syls_np[pos_mask].copy()
+        flags = flags_np[pos_mask].copy()
+        row_len = (row_ends - row_starts)[row_idx]
+        new_offsets = np.concatenate([[0], np.cumsum(row_len)]).astype(np.int64)
+    return Split(
+        chars=chars,
+        syls=syls,
+        flags=flags,
+        offsets=new_offsets,
+        sources=np.asarray(data.sources, dtype=np.uint8)[row_idx].copy(),
+        docs=np.asarray(data.docs, dtype=np.int64)[row_idx].copy(),
+    )
+
+
+def split_dataset(data: EncodedDataset, mode: str, val_ratio: float) -> tuple[Split, Split]:
+    offsets = np.frombuffer(data.offsets, dtype=np.int64)
+    n_rows = len(offsets) - 1
+    row_starts, row_ends = offsets[:-1], offsets[1:]
+    docs = np.frombuffer(data.docs, dtype=np.int64)
+    all_rows = np.arange(n_rows)
+
+    if mode == "sequential":
+        # 保持顺序切分（v1 行为）：前 1-ratio 行为训练集
+        split_idx = int(n_rows * (1.0 - val_ratio))
+        train = _take(data, offsets, row_starts, row_ends, None, all_rows[:split_idx])
+        val = _take(data, offsets, row_starts, row_ends, None, all_rows[split_idx:])
+        return train, val
+
+    # 文档级切分：同一原始行切出的段共享 doc_id，必然落在同一侧；按来源自然分层
+    threshold = int(round(val_ratio * 1000))
+    is_val = ((docs & 0xFFFF_FFFF) % 1000) < threshold
+    row_len = row_ends - row_starts
+    pos_val = np.repeat(is_val, row_len)
+    train = _take(data, offsets, row_starts, row_ends, ~pos_val, all_rows[~is_val])
+    val = _take(data, offsets, row_starts, row_ends, pos_val, all_rows[is_val])
+    return train, val
+
+
+def save_split(split: Split, source_names: list[str], out_path: Path) -> None:
     import torch
 
+    out_path.parent.mkdir(parents=True, exist_ok=True)
     torch.save(
         {
-            "char_ids": torch.from_numpy(
-                np.frombuffer(chars, dtype=np.int16).copy()
-            ),
-            "syl_ids": torch.from_numpy(
-                np.frombuffer(syls, dtype=np.int16).copy()
-            ),
-            "flags": torch.from_numpy(
-                np.frombuffer(flags, dtype=np.uint8).copy()
-            ),
-            "offsets": torch.from_numpy(
-                np.frombuffer(offsets, dtype=np.int64).copy()
-            ),
+            "char_ids": torch.from_numpy(split.chars),
+            "syl_ids": torch.from_numpy(split.syls),
+            "flags": torch.from_numpy(split.flags),
+            "offsets": torch.from_numpy(split.offsets),
+            "row_source": torch.from_numpy(split.sources),
+            "row_doc": torch.from_numpy(split.docs),
+            "source_names": list(source_names),
         },
         out_path,
     )
     mb = out_path.stat().st_size / (1024 * 1024)
     print(
-        f"已生成 {out_path} | 语段: {len(offsets) - 1:,} | 总字数: {len(chars):,} | 体积: {mb:.1f} MB"
+        f"已生成 {out_path} | 语段: {split.rows:,} | 总字数: {len(split.chars):,} | 体积: {mb:.1f} MB"
     )
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="清洗并编码注音语料到 train/val.pt")
+    parser.add_argument("--input-dir", default=str(DEFAULT_INPUT_DIR), help="注音分片目录")
+    parser.add_argument("--train-out", default=str(DEFAULT_TRAIN_OUT))
+    parser.add_argument("--val-out", default=str(DEFAULT_VAL_OUT))
+    parser.add_argument("--vocab", default=str(VOCAB_PATH))
+    parser.add_argument("--min-cjk", type=int, default=4, help="短行最少汉字数")
+    parser.add_argument(
+        "--split",
+        choices=["doc", "sequential"],
+        default="doc",
+        help="doc=按 doc_id 哈希切分（默认，长行切出的段不跨 train/val）；sequential=按行序切分（v1 行为）",
+    )
+    parser.add_argument("--val-ratio", type=float, default=0.02)
+    parser.add_argument("--limit-shards", type=int, default=0, help="只处理前 N 个分片（冒烟用）")
     parser.add_argument(
         "--workers",
         type=int,
@@ -540,6 +671,8 @@ def parse_args() -> argparse.Namespace:
     args = parser.parse_args()
     if args.workers < 1:
         parser.error("--workers 必须 >= 1")
+    if not 0 < args.val_ratio < 1:
+        parser.error("--val-ratio 必须在 (0, 1) 之间")
     return args
 
 
@@ -547,27 +680,30 @@ def main() -> None:
     args = parse_args()
     jieba.setLogLevel(logging.WARNING)
 
-    shards = sorted(ANNOTATED_DIR.glob("shard_*.parquet"))
-    assert shards, f"{ANNOTATED_DIR} 下未找到任何 shard_*.parquet"
+    shards = sorted(Path(args.input_dir).glob("shard_*.parquet"))
+    assert shards, f"{args.input_dir} 下未找到任何 shard_*.parquet"
+    if args.limit_shards > 0:
+        shards = shards[: args.limit_shards]
     tasks, total_rows = build_tasks(shards)
+    source_names = [UNKNOWN_SOURCE] + collect_source_names(shards)
 
     print(
         f"原始语料 {total_rows:,} 条 | shard {len(shards)} 个 | "
-        f"任务块 {len(tasks)} 个 | workers {args.workers}"
+        f"任务块 {len(tasks)} 个 | workers {args.workers} | 来源 {len(source_names) - 1} 个"
     )
 
     if args.workers == 1:
-        ctx = build_context()
+        ctx = build_context(args.vocab, args.min_cjk, source_names)
         results = (encode_chunk(task, ctx) for task in tasks)
-        dataset = collect_results(results, total_rows)
+        dataset = collect_results(results, total_rows, source_names)
     else:
         with ProcessPoolExecutor(
             max_workers=args.workers,
             initializer=_init_worker,
-            initargs=(str(VOCAB_PATH),),
+            initargs=(args.vocab, args.min_cjk, source_names),
         ) as executor:
             results = executor.map(_process_chunk, tasks)
-            dataset = collect_results(results, total_rows)
+            dataset = collect_results(results, total_rows, source_names)
 
     total_raw = dataset.total_raw
     kept = dataset.kept
@@ -588,37 +724,31 @@ def main() -> None:
     if kept == 0:
         raise RuntimeError("没有保留任何样本，无法切分 train/val")
 
-    # 保持顺序切分，避免同一篇文章的相邻段落泄露到验证集
-    split_idx = int(kept * (1.0 - VAL_RATIO))
-    split_char = int(dataset.offsets[split_idx])
+    train, val = split_dataset(dataset, args.split, args.val_ratio)
+    if val.rows == 0:
+        raise RuntimeError("验证集为空，请调大 --val-ratio")
+    per_source = np.bincount(
+        np.frombuffer(dataset.sources, dtype=np.uint8), minlength=len(source_names)
+    )
+    val_per_source = np.bincount(val.sources, minlength=len(source_names))
+    print(f"\n切分模式 {args.split}: 训练 {train.rows:,} 行 | 验证 {val.rows:,} 行")
+    for i, name in enumerate(source_names):
+        if per_source[i]:
+            print(
+                f"  {name:<16s} 共 {per_source[i]:9,d} 行，验证集 {val_per_source[i]:8,d} 行 "
+                f"({val_per_source[i] / per_source[i] * 100:.2f}%)"
+            )
 
-    train_offsets = dataset.offsets[: split_idx + 1]
-    val_offsets = array(
-        "q", (offset - split_char for offset in dataset.offsets[split_idx:])
-    )
-
-    save_split(
-        dataset.chars[:split_char],
-        dataset.syls[:split_char],
-        dataset.flags[:split_char],
-        train_offsets,
-        TRAIN_PATH,
-    )
-    save_split(
-        dataset.chars[split_char:],
-        dataset.syls[split_char:],
-        dataset.flags[split_char:],
-        val_offsets,
-        VAL_PATH,
-    )
+    save_split(train, source_names, Path(args.train_out))
+    save_split(val, source_names, Path(args.val_out))
 
     # 抽检验证集第 1 条（带词边界标记 |）
-    vocab = Vocab.load(VOCAB_PATH)
-    preview_end = min(int(dataset.offsets[split_idx + 1]), split_char + 32)
+    vocab = Vocab.load(args.vocab)
+    preview_end = min(len(val.chars), 32)
     preview = "".join(
-        ("|" if (dataset.flags[pos] & FLAG_WORD_START) else "")
-        + vocab.decode(int(dataset.chars[pos]))
-        for pos in range(split_char, preview_end)
+        ("|" if (int(val.flags[pos]) & FLAG_WORD_START) else "")
+        + vocab.decode(int(val.chars[pos]))
+        for pos in range(preview_end)
     )
     print(f"\n验证集分词抽检: {preview}")
 
