@@ -98,8 +98,14 @@ def main() -> None:
     try:
         print("initializing librime (first run deploys dictionaries, ~20s)...")
         backend.initialize()
+        info = backend.info()
         summary = run_cases(
-            backend, cases, out_dir=out_dir, case_meta=case_meta, run_params=run_params
+            backend.predict_one,
+            cases,
+            out_dir=out_dir,
+            backend_info={"name": info.name, "version": info.version, **(info.detail or {})},
+            case_meta=case_meta,
+            run_params=run_params,
         )
     finally:
         backend.close()

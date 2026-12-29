@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-29T11:45:09+00:00",
+  "repo": "https://github.com/dd1000001000/zhiyi_ime.git",
+  "commit": "d2a93ebe22b482b19c8b58d8ecb4f04e1d79b012",
+  "commit_date": "2026-12-27",
+  "version_file": "1.9.4",
+  "visual_studio": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community",
+  "onnxruntime": {
+    "dir": "D:\\coding\\che_lm\\evals\\zhiyi\\engine\\src\\third_party\\onnxruntime",
+    "dll_sha256": "e7eedec6a6f26dc39dc948276a75ef6d2bee3fff944d874ceed0bbd3b97bff40",
+    "directml_sha256": "9f7d19ab3bec5488bbcd572942c202c8ad2cd23d4f6ecf00000a2200e574b6c9"
+  },
+  "build_dir": "D:\\coding\\che_lm\\evals\\zhiyi\\engine\\build",
+  "targets_built": [
+    "cxxime-engine"
+  ]
+}

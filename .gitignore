@@ -30,3 +30,12 @@ evals/rime/user/
 evals/rime/artifacts/
 evals/rime/logs/
 evals/rime/cases/*.tsv
+
+# 知意模型隔离区（从 HuggingFace 拉取，可由 fetch_zhiyi_models.py 重建）
+evals/zhiyi/models/
+evals/zhiyi/artifacts/
+evals/zhiyi/engine/
+
+# harness 构建产物与临时脚本
+evals/zhiyi/harness/build/
+evals/zhiyi/harness/_vcvars.bat

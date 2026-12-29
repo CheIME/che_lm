@@ -1,0 +1,130 @@
+{
+  "feather": {
+    "repo": "zhiyi-ime/zhiyi-zhen-feather-E25M",
+    "revision": "abd815afd801f55a526650b0bd68a2f5798e90c1",
+    "subdir": "onnx",
+    "graph": "laya.feather.onnx",
+    "note": "zhen-feather-1225，输入法 1.8.2 起默认；8 层宽 256 + 4 层解码器",
+    "files": {
+      "laya.feather.onnx": {
+        "bytes": 37495418,
+        "sha256": "7537f02420c77e34d5232c3e1f8a1004062a1ba81d4f7419b30eda44bbc66524"
+      },
+      "next_rows.json": {
+        "bytes": 1454635,
+        "sha256": "bb0bd3c29fb60d7306e2a93e4583764e9ce5fc3385f869b9d49b80d66a450416"
+      },
+      "tokenizer.candidates.json": {
+        "bytes": 1038117,
+        "sha256": "97c631b7faf0b3f4c8da62de17aa339fe7d26440182e490130a8e2108ee232fc"
+      },
+      "tokenizer.json": {
+        "bytes": 1038118,
+        "sha256": "c15b29233af2d53707b61d999037bef16433b48a652651521f038220eb4cf814"
+      },
+      "unified_vocab.json": {
+        "bytes": 767371,
+        "sha256": "196812c096c7d2a54e5d1be020ca0850601ad21dca849f92dc53a766643cfb53"
+      }
+    },
+    "total_bytes": 41805016,
+    "fetched_at": "2026-12-29T11:39:35+00:00"
+  },
+  "mini": {
+    "repo": "zhiyi-ime/zhiyi-zhen-mini-E15M",
+    "revision": "85f572c162c36d86bef17b6c4d4384cc44ad1b23",
+    "subdir": "onnx/w4",
+    "graph": "laya.mini.w4.onnx",
+    "note": "zhen-mini，手机用 4 位权重；输入法未接入",
+    "files": {
+      "laya.mini.w4.onnx": {
+        "bytes": 15341377,
+        "sha256": "e5f4c5181e2850d2a28b007e9ab008c33875a1152023e4865f69b3730847f694"
+      },
+      "next_rows.json": {
+        "bytes": 1454635,
+        "sha256": "bb0bd3c29fb60d7306e2a93e4583764e9ce5fc3385f869b9d49b80d66a450416"
+      },
+      "rl_agent_config.json": {
+        "bytes": 3671,
+        "sha256": "6ba115bdd121c9924115a5b5337254babc4cdb60aaf9c8bd9607ff37bccc51b8"
+      },
+      "tokenizer.candidates.json": {
+        "bytes": 1038117,
+        "sha256": "97c631b7faf0b3f4c8da62de17aa339fe7d26440182e490130a8e2108ee232fc"
+      },
+      "tokenizer.json": {
+        "bytes": 1038118,
+        "sha256": "c15b29233af2d53707b61d999037bef16433b48a652651521f038220eb4cf814"
+      },
+      "unified_vocab.json": {
+        "bytes": 767371,
+        "sha256": "196812c096c7d2a54e5d1be020ca0850601ad21dca849f92dc53a766643cfb53"
+      }
+    },
+    "total_bytes": 19654646,
+    "fetched_at": "2026-12-29T11:39:45+00:00"
+  },
+  "flash": {
+    "repo": "zhiyi-ime/zhiyi-ml-flash-E73M",
+    "revision": "85669e260481a6731771c059822c4227d52cc1b5",
+    "subdir": "onnx/int8",
+    "graph": "laya.one.next.w8.onnx",
+    "note": "ML-Flash，8 层多语言；1.7.0 起默认（slim 版）",
+    "files": {
+      "laya.one.next.w8.onnx": {
+        "bytes": 116191490,
+        "sha256": "b620cb104692a6b96ae1ad306fc404829a847d6a16655ac70d8548c4b3122dd6"
+      },
+      "next_rows.json": {
+        "bytes": 6292650,
+        "sha256": "b8233cf4e26f74a10b498882bfd7b4cfde76e8d899689ee77805cfcdf1e5dee2"
+      },
+      "rl_agent_config.json": {
+        "bytes": 510,
+        "sha256": "35b13af7fd49559a4e516217c446e1fd55c8d5dad463076bf76705192484db38"
+      },
+      "tokenizer.json": {
+        "bytes": 34363188,
+        "sha256": "609d8f4c067cd3950f88594c5a802616cea245823836ef5848ee4fc40aab5b6f"
+      },
+      "unified_vocab.json": {
+        "bytes": 767347,
+        "sha256": "5b2be1746816ecf73152496f4797e3bff9ba9fee27a36408a46e265d93008e72"
+      }
+    },
+    "total_bytes": 157626542,
+    "fetched_at": "2026-12-29T11:40:12+00:00"
+  },
+  "pumpkin": {
+    "repo": "zhiyi-ime/zhiyi-ml-pumpkin-E92M",
+    "revision": "55f61769feda2b0d9d293811f65b34974a3ab36d",
+    "subdir": "onnx/int8",
+    "graph": "laya.one.next.w8.onnx",
+    "note": "ML-pumpkin，12 层多语言；输入法未接入",
+    "files": {
+      "laya.one.next.w8.onnx": {
+        "bytes": 135595321,
+        "sha256": "15bd90ec8f0ef1f105d8bdba0909d48f0778c21946eef8b49bad8a15e976b858"
+      },
+      "next_rows.json": {
+        "bytes": 6292650,
+        "sha256": "7acec7210daf0b221aab1b0a14dadd8bca120404a645b10cdb3a53c6909d417b"
+      },
+      "rl_agent_config.json": {
+        "bytes": 587,
+        "sha256": "0e6d463d88b263bc74a3d3e3b3378d8dd6b8a5be7d04b2c0522ba3b5e2c6a957"
+      },
+      "tokenizer.json": {
+        "bytes": 34363188,
+        "sha256": "609d8f4c067cd3950f88594c5a802616cea245823836ef5848ee4fc40aab5b6f"
+      },
+      "unified_vocab.json": {
+        "bytes": 767347,
+        "sha256": "10c1035a81af8ae4e4cdd0b9db05b82165afc3ac50083364a56a94970f91dc6b"
+      }
+    },
+    "total_bytes": 177030450,
+    "fetched_at": "2026-12-29T11:40:39+00:00"
+  }
+}
