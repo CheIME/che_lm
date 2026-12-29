@@ -1,0 +1,156 @@
+import math
+import torch
+import torch.nn as nn
+
+from che_lm.config import CheLMConfig
+from che_lm.frontend import InputEmbedder
+
+
+class MultiHeadSelfAttention(nn.Module):
+    def __init__(self, cfg: CheLMConfig) -> None:
+        super().__init__()
+        self.num_heads = cfg.num_heads  # 4
+        self.head_dim = cfg.head_dim  # 64
+        self.scale = 1.0 / math.sqrt(self.head_dim)
+
+        # 分别投影出 Q、K、V（各 256 -> 256）
+        self.q_proj = nn.Linear(cfg.hidden_size, cfg.hidden_size)
+        self.k_proj = nn.Linear(cfg.hidden_size, cfg.hidden_size)
+        self.v_proj = nn.Linear(cfg.hidden_size, cfg.hidden_size)
+        self.out_proj = nn.Linear(cfg.hidden_size, cfg.hidden_size)
+        self.dropout = nn.Dropout(cfg.dropout)
+
+    def forward(self, x: torch.Tensor, attn_mask: torch.Tensor) -> torch.Tensor:
+        bsz, seq_len, hidden = x.shape  # [B, 64, 256]
+
+        # 1. 线性投影并拆成多头: [B, 64, 256] -> [B, 64, 4, 64] -> [B, 4, 64, 64]
+        q = (
+            self.q_proj(x)
+            .view(bsz, seq_len, self.num_heads, self.head_dim)
+            .transpose(1, 2)
+        )
+        k = (
+            self.k_proj(x)
+            .view(bsz, seq_len, self.num_heads, self.head_dim)
+            .transpose(1, 2)
+        )
+        v = (
+            self.v_proj(x)
+            .view(bsz, seq_len, self.num_heads, self.head_dim)
+            .transpose(1, 2)
+        )
+
+        # 2. 两两算内积并缩放: [B, 4, 64, 64] @ [B, 4, 64, 64] -> [B, 4, 64, 64]
+        # scores[b, h, i, j] 表示第 i 个槽位对第 j 个槽位的关注原始分
+        scores = (q @ k.transpose(-2, -1)) * self.scale
+
+        # 3. 叠加 Mask 并归一化: [B, 4, 64, 64] + [B, 1, 1, 64]
+        scores = scores + attn_mask
+        weights = torch.softmax(scores, dim=-1)
+        weights = self.dropout(weights)
+
+        # 4. 用注意力权重对 V 加权求和: [B, 4, 64, 64]
+        out = weights @ v
+
+        # 5. 拼回 4 个头: [B, 4, 64, 64] -> [B, 64, 4, 64] -> [B, 64, 256]
+        out = out.transpose(1, 2).contiguous().view(bsz, seq_len, hidden)
+        return self.out_proj(out)
+
+
+class FeedForward(nn.Module):
+    """逐位置前馈网络：对每个槽位的 256 维向量独立做非线性特征变换"""
+
+    def __init__(self, cfg: CheLMConfig) -> None:
+        super().__init__()
+        self.fc1 = nn.Linear(cfg.hidden_size, cfg.ffn_size)  # 256 -> 1024
+        self.act = nn.GELU()
+        self.fc2 = nn.Linear(cfg.ffn_size, cfg.hidden_size)  # 1024 -> 256
+        self.dropout = nn.Dropout(cfg.dropout)  # 随机丢掉一些权重，缓解过拟合
+
+    def forward(self, x: torch.Tensor) -> torch.Tensor:
+        return self.fc2(self.dropout(self.act(self.fc1(x))))
+
+
+class EncoderLayer(nn.Module):
+    """单层 Pre-LN Transformer Encoder Block"""
+
+    def __init__(self, cfg: CheLMConfig) -> None:
+        super().__init__()
+        self.norm1 = nn.LayerNorm(cfg.hidden_size)
+        self.attn = MultiHeadSelfAttention(cfg)
+        self.norm2 = nn.LayerNorm(cfg.hidden_size)
+        self.ffn = FeedForward(cfg)
+        self.dropout = nn.Dropout(cfg.dropout)
+
+    def forward(self, x: torch.Tensor, attn_mask: torch.Tensor) -> torch.Tensor:
+        # 子层 1：跨位置信息汇总（Attention）+ 残差
+        x = x + self.dropout(self.attn(self.norm1(x), attn_mask))
+        # 子层 2：逐位置非线性加工（FFN）+ 残差
+        x = x + self.dropout(self.ffn(self.norm2(x)))
+        return x
+
+
+class EncoderBackbone(nn.Module):
+    """纯静态主干（后续导出 ONNX 跑 NPU 的就是这一整块）"""
+
+    def __init__(self, cfg: CheLMConfig) -> None:
+        super().__init__()
+        self.py_start = cfg.sep_pos + 1  # 48
+        self.layers = nn.ModuleList([EncoderLayer(cfg) for _ in range(cfg.num_layers)])
+        self.final_norm = nn.LayerNorm(cfg.hidden_size)
+
+    def forward(
+        self, inputs_embeds: torch.Tensor, attn_mask: torch.Tensor
+    ) -> torch.Tensor:
+        x = inputs_embeds  # [B, 64, 256]
+        for layer in self.layers:
+            x = layer(x, attn_mask)
+        x = self.final_norm(x)
+        # 静态切片：只留最后 16 个拼音槽位 -> [B, 16, 256]
+        return x[:, self.py_start :, :]
+
+
+class CheLM(nn.Module):
+    """完整端到端模型（训练期用）：输入 ID -> 输出词表打分"""
+
+    def __init__(self, cfg: CheLMConfig) -> None:
+        super().__init__()
+        self.cfg = cfg
+        self.embedder = InputEmbedder(cfg)
+        self.backbone = EncoderBackbone(cfg)
+        self.lm_head = nn.Linear(cfg.hidden_size, cfg.vocab_size, bias=False)
+
+        # Weight Tying：输出头与输入 Embedding 共享同一块 [V, 256] 权重内存
+        self.lm_head.weight = self.embedder.tok_emb.weight
+        nn.init.normal_(self.embedder.tok_emb.weight, mean=0.0, std=0.02)
+        with torch.no_grad():
+            self.embedder.tok_emb.weight[cfg.pad_id].zero_()
+
+    def forward(self, input_ids: torch.Tensor, attn_mask: torch.Tensor) -> torch.Tensor:
+        embeds = self.embedder(input_ids)  # [B, 64, 256]
+        py_hidden = self.backbone(embeds, attn_mask)  # [B, 16, 256]
+        return self.lm_head(py_hidden)  # [B, 16, V]
+
+
+if __name__ == "__main__":
+    cfg = CheLMConfig()
+    from che_lm.frontend import FixedAnchorPacker, InputEmbedder
+
+    packer = FixedAnchorPacker(cfg, {"a": 10})
+
+    mhsa = MultiHeadSelfAttention(cfg)
+    inemb = InputEmbedder(cfg)
+
+    ids, masks = packer.pack_batch([("aaaaaaaaaaaaaaaaaa", "aaaaaaaaaa")])
+    embs = inemb.forward(ids)
+    out = mhsa.forward(embs, masks)
+
+    print(
+        f"Out Shape: {out.shape}\nIds Shape: {ids.shape}\nMasks Shape: {masks.shape}\nEmbedding Shape: {embs.shape}"
+    )
+
+    model = CheLM(cfg)
+    logits = model(ids, masks)
+    total_params = sum(p.numel() for p in model.parameters())
+    print("Logits Shape:", logits.shape)
+    print(f"Total Params: {total_params:,} ({total_params / 1e6:.2f}M)")

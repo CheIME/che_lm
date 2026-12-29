@@ -1,0 +1,48 @@
+[project]
+name = "che_lm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "modenicheng", email = "cheng20070225@outlook.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=5.2.0",
+    "g2pw>=0.1.2",
+    "jieba>=0.42.1",
+    "nncf>=3.5.0",
+    "onnx>=1.24.0",
+    "onnxruntime-gpu>=1.32.0",
+    "onnxscript>=0.7.2",
+    "opencc-python-reimplemented>=0.1.7",
+    "openvino>=2026.5.1",
+    "pyarrow>=27.0.0",
+    "pypinyin>=0.56.0",
+    "pyyaml>=6.0.5",
+    "safetensors>=0.8.0",
+    "tensorboard>=2.22.0",
+    "torch>=2.11.0",
+    "tqdm>=4.70.2",
+    "transformers>=5.27.1",
+]
+
+[project.scripts]
+che_lm = "che_lm:main"
+
+[build-system]
+requires = ["uv_build>=0.12.21,<0.13.0"]
+build-backend = "uv_build"
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+
+[tool.uv]
+# g2pw 依赖 onnxruntime(CPU 包)，与本项目的 onnxruntime-gpu 安装在同一目录会互相覆盖，
+# 导致加载到 CPU 版核心、CUDAExecutionProvider 丢失。排除 CPU 包，统一用 onnxruntime-gpu 提供 onnxruntime 模块。
+exclude-dependencies = ["onnxruntime"]
