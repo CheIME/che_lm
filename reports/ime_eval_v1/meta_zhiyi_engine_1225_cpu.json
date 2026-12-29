@@ -1,0 +1,85 @@
+{
+  "generated_at": "2026-12-29T15:49:52Z",
+  "backend": {
+    "name": "zhiyi-engine",
+    "model": "zhen-feather-1225",
+    "graph": "laya.feather.onnx",
+    "graph_sha256": "7537f02420c77e34d5232c3e1f8a1004062a1ba81d4f7419b30eda44bbc66524",
+    "device": "cpu",
+    "onnxruntime": "1.24.4 (engine third_party, DirectML build)",
+    "engine_commit": "d2a93ebe22b482b19c8b58d8ecb4f04e1d79b012",
+    "intra_threads": 4,
+    "beam": 8,
+    "lm_weight": 0.5,
+    "harness_failed": 6
+  },
+  "cases": {
+    "source": "nova-eval",
+    "url": "https://raw.githubusercontent.com/nova-ime/nova-eval/main/data/nova-eval.tsv",
+    "tsv_sha256": "29a7859b5b6ac4c95cb4eca065a87d9398499b90696a297fba11c72e0f61566b",
+    "tsv_path": "D:\\coding\\che_lm\\evals\\rime\\cases\\nova-eval.tsv",
+    "filters": {
+      "total_rows": 5736,
+      "dropped_not_pure_hanzi": 0,
+      "dropped_too_short": 0,
+      "dropped_traditional": 11,
+      "dropped_syllable_mismatch": 0,
+      "dropped_bad_syllable": 0,
+      "kept": 5725
+    },
+    "domains": [
+      "academic-csl",
+      "chat-kdconv",
+      "chat-lccc",
+      "csc-lemon-car",
+      "csc-lemon-cot",
+      "csc-lemon-enc",
+      "csc-lemon-gam",
+      "csc-lemon-mec",
+      "csc-lemon-new",
+      "csc-lemon-nov",
+      "ime-cscd",
+      "legal-cail",
+      "medical-cmedqa",
+      "news-thucnews",
+      "novel-webnovel",
+      "review-shopping",
+      "review-waimai",
+      "subtitle",
+      "tech-csdn",
+      "tech-segmentfault",
+      "web-cwt2",
+      "web-fineweb",
+      "weibo"
+    ],
+    "n_domains": 23,
+    "min_len": 5,
+    "limit": null
+  },
+  "params": {
+    "model": "1225",
+    "device": "cpu",
+    "limit": null,
+    "beam": 8
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.11",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+    "cpu_count_logical": 16,
+    "cpu_count_physical": 16,
+    "ram_total_gb": 31.4,
+    "onnxruntime": "1.32.0",
+    "ort_providers": [
+      "TensorrtExecutionProvider",
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "torch": "2.11.0+cu128",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "gpu_mem_gb": 8.0
+  },
+  "n_cases": 5725,
+  "elapsed_s": 480.05
+}

@@ -1,0 +1,107 @@
+{
+  "generated_at": "2026-12-29T16:50:08+00:00",
+  "backend": {
+    "name": "che_lm-v1",
+    "device": "cpu",
+    "precision": "float32 (backbone); fp32 embedder/lm_head/mask",
+    "executor": {
+      "executor": "torch-cpu",
+      "dtype": "float32",
+      "cpu_capability": "AVX2",
+      "threads": 4
+    },
+    "epoch": 152,
+    "val_metrics_at_train": {
+      "loss": 0.2848960413124313,
+      "homo_loss": 0.2396143289279335,
+      "full_loss": 0.30187823910672573,
+      "char_acc": 0.9295136026380874,
+      "sent_acc": 0.7874327318771763,
+      "char_acc_zero_ctx": 0.9121792018988281,
+      "sent_acc_zero_ctx": 0.7052877138413686,
+      "char_acc_with_ctx": 0.9347369362120602,
+      "sent_acc_with_ctx": 0.8084260731319555
+    },
+    "params_m": 5.03,
+    "cfg": {
+      "hidden_size": 256,
+      "num_layers": 4,
+      "num_heads": 4,
+      "ffn_size": 1024,
+      "vocab_size": 7253,
+      "seq_len": 64
+    }
+  },
+  "cases": {
+    "source": "nova-eval",
+    "url": "https://raw.githubusercontent.com/nova-ime/nova-eval/main/data/nova-eval.tsv",
+    "tsv_sha256": "29a7859b5b6ac4c95cb4eca065a87d9398499b90696a297fba11c72e0f61566b",
+    "tsv_path": "D:\\coding\\che_lm\\evals\\rime\\cases\\nova-eval.tsv",
+    "filters": {
+      "total_rows": 5736,
+      "dropped_not_pure_hanzi": 0,
+      "dropped_too_short": 0,
+      "dropped_traditional": 11,
+      "dropped_syllable_mismatch": 0,
+      "dropped_bad_syllable": 0,
+      "kept": 5725
+    },
+    "domains": [
+      "academic-csl",
+      "chat-kdconv",
+      "chat-lccc",
+      "csc-lemon-car",
+      "csc-lemon-cot",
+      "csc-lemon-enc",
+      "csc-lemon-gam",
+      "csc-lemon-mec",
+      "csc-lemon-new",
+      "csc-lemon-nov",
+      "ime-cscd",
+      "legal-cail",
+      "medical-cmedqa",
+      "news-thucnews",
+      "novel-webnovel",
+      "review-shopping",
+      "review-waimai",
+      "subtitle",
+      "tech-csdn",
+      "tech-segmentfault",
+      "web-cwt2",
+      "web-fineweb",
+      "weibo"
+    ],
+    "n_domains": 23,
+    "min_len": 5,
+    "limit": null
+  },
+  "params": {
+    "device": "cpu",
+    "use_context": true,
+    "beam": 8,
+    "seg_top_k": 3,
+    "ckpt": "D:\\coding\\che_lm\\checkpoints\\best.pt",
+    "ckpt_epoch": 152,
+    "limit": null
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.11",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+    "cpu_count_logical": 16,
+    "cpu_count_physical": 16,
+    "ram_total_gb": 31.4,
+    "onnxruntime": "1.32.0",
+    "ort_providers": [
+      "TensorrtExecutionProvider",
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "torch": "2.11.0+cu128",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "gpu_mem_gb": 8.0
+  },
+  "n_cases": 5725,
+  "elapsed_s": 49.55
+}
