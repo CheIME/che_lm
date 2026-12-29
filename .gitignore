@@ -21,3 +21,12 @@ checkpoints/
 G2PWModel
 
 exports
+
+# Rime 评测隔离运行时（rime.dll / Weasel data / rime-frost checkout），由
+# scripts/eval/setup_rime_runtime.py 重建；manifests/ 保留以便复现核对
+evals/rime/bin/
+evals/rime/shared/
+evals/rime/user/
+evals/rime/artifacts/
+evals/rime/logs/
+evals/rime/cases/*.tsv

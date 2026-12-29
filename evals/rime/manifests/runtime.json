@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-29T10:45:54+00:00",
+  "weasel_dir": "C:\\Program Files\\Rime\\weasel-0.18.0",
+  "rime_dll": {
+    "path": "D:\\coding\\che_lm\\evals\\rime\\bin\\rime.dll",
+    "sha256": "61f5793a3dffd532b06cd9aef4db0314c4abcbf75d007e4b4da813bd910c7e62",
+    "librime_version": "1.18.0",
+    "bytes": 4098560
+  },
+  "shared_dir": {
+    "path": "D:\\coding\\che_lm\\evals\\rime\\shared",
+    "files": 70,
+    "bytes": 15003911
+  },
+  "frost_repo": "https://github.com/gaboolic/rime-frost.git",
+  "frost_commit": "b3155e53e5c4cfe61088b9d17dd9e24372ca6854",
+  "frost_commit_date": "2026-12-29",
+  "user_dir": {
+    "path": "D:\\coding\\che_lm\\evals\\rime\\user",
+    "files": 209,
+    "bytes": 154829034
+  },
+  "patch_file": "rime_frost.custom.yaml",
+  "patch_sha256": "66fef46df06fe5ee70a1d9498844cfd4ed69f8236f805301588543a3ae8f42ff"
+}
