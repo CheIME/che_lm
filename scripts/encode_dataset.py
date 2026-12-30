@@ -25,7 +25,7 @@ from tqdm import tqdm
 # 每个 worker 都加载 torch，白白占用大量内存导致并行时 MemoryError。
 from che_lm.config import CheLMConfig
 from che_lm.unify import doc_id_of
-from che_lm.vocab import Vocab
+from che_lm.vocab import HANZI_CLASS, Vocab
 
 DEFAULT_INPUT_DIR = Path("data/annotated")
 VOCAB_PATH = Path("data/vocab.json")
@@ -40,9 +40,9 @@ FLAG_WORD_START = 1 << 0  # 词首（允许作为拼音输入起点）
 FLAG_WORD_END = 1 << 1  # 词尾（允许作为完整词输入终点）
 FLAG_CLAUSE_START = 1 << 2  # 段首或分句标点之后（允许作为 zero_ctx 冷启动起点）
 
-# 连续汉字 | 连续英文 | 连续数字 | 单个其他字符
-TOKEN_RE = re.compile(r"[\u4e00-\u9fff]+|[A-Za-z]+|[0-9]+|.")
-CJK_CHAR_RE = re.compile(r"[\u4e00-\u9fff]")
+# 连续汉字（含扩展 A / 兼容 / 扩展 B–F）| 连续英文 | 连续数字 | 单个其他字符
+TOKEN_RE = re.compile(f"[{HANZI_CLASS}]+|[A-Za-z]+|[0-9]+|.")
+CJK_CHAR_RE = re.compile(f"[{HANZI_CLASS}]")
 
 # 触发新分句边界的标点
 CLAUSE_PUNCT = set("，。！？；：,!?;\n“”‘’\"'（）()【】《》—…")
@@ -268,7 +268,7 @@ def encode_pair(
         start = match.start()
         ch0 = seg[0]
 
-        if "\u4e00" <= ch0 <= "\u9fff":
+        if CJK_CHAR_RE.match(ch0):
             # 对连续汉字段做精确分词，同时产出词边界与乱码碎片率统计
             words = lcut(seg, HMM=True)
             offset = 0
@@ -280,7 +280,12 @@ def encode_pair(
 
                 for k, ch in enumerate(w):
                     pos = start + offset + k
-                    cid = char_id_table[ord(ch)]
+                    # 查表只覆盖 BMP；扩展 B–F 区汉字走词表 dict
+                    cid = (
+                        char_id_table[ord(ch)]
+                        if ord(ch) < len(char_id_table)
+                        else token_to_id.get(ch, unk_id)
+                    )
                     sid = token_to_id.get(pys[pos], 0)
                     homophones = homophone_sets.get(sid)
                     valid_syl = cid != unk_id and homophones is not None and cid in homophones

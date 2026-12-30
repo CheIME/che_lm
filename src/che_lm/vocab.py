@@ -1,7 +1,29 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
+
+# 汉字 Unicode 区块：基本区、扩展 A、兼容区、扩展 B–F（通用规范汉字表三级字最大到 U+2CE93）
+HANZI_RANGES: tuple[tuple[int, int], ...] = (
+    (0x4E00, 0x9FFF),
+    (0x3400, 0x4DBF),
+    (0xF900, 0xFAFF),
+    (0x20000, 0x2FFFF),
+)
+HANZI_CLASS = "".join(
+    f"\\u{lo:04x}-\\u{hi:04x}" if hi <= 0xFFFF else f"\\U{lo:08x}-\\U{hi:08x}"
+    for lo, hi in HANZI_RANGES
+)
+HANZI_RE = re.compile(f"[{HANZI_CLASS}]")
+
+
+def is_hanzi(ch: str) -> bool:
+    """单字是否为汉字（含扩展 A / 兼容 / 扩展 B–F），训练、注音、编码、词表共用这一口径。"""
+    if len(ch) != 1:
+        return False
+    cp = ord(ch)
+    return any(lo <= cp <= hi for lo, hi in HANZI_RANGES)
 
 
 class Vocab:
@@ -40,8 +62,7 @@ class Vocab:
         path.parent.mkdir(parents=True, exist_ok=True)
         # 存盘时用可读的音节字符串做键，方便人眼打开检查
         syl_to_chars_str = {
-            self.id_to_token[syl_id]: char_ids
-            for syl_id, char_ids in self.syl_to_char_ids.items()
+            self.id_to_token[syl_id]: char_ids for syl_id, char_ids in self.syl_to_char_ids.items()
         }
         payload = {
             "tokens": self.id_to_token,

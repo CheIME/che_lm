@@ -20,9 +20,9 @@ from che_lm.frontend import FixedAnchorPacker, InputEmbedder
 from che_lm.loss import CheLMLoss
 from che_lm.model import CheLM, EncoderBackbone
 from che_lm.segmenter import PinyinSegmenter
-from che_lm.vocab import Vocab
+from che_lm.vocab import Vocab, is_hanzi
 
-CTX_TOKEN_RE = __import__("re").compile(r"[\u4e00-\u9fff]|[A-Za-z]+|[0-9]+|.")
+CTX_TOKEN_RE = __import__("re").compile(r"[\u4e00-\u9fff\u3400-\u4dbf\U00020000-\U0002ffff]|[A-Za-z]+|[0-9]+|.")
 
 
 def tokenize_context(text: str) -> list[str]:
@@ -31,7 +31,7 @@ def tokenize_context(text: str) -> list[str]:
     for match in CTX_TOKEN_RE.finditer(text):
         seg = match.group(0)
         ch0 = seg[0]
-        if "\u4e00" <= ch0 <= "\u9fff":
+        if is_hanzi(ch0):
             tokens.append(ch0)
         elif ch0.isascii() and ch0.isalpha():
             tokens.append("[ENG]")

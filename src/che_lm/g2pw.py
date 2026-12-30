@@ -12,6 +12,8 @@ import onnxruntime as ort  # noqa: F401 - 确保模块级已加载，与 torch �
 from g2pw import G2PWConverter
 from pypinyin import Style, lazy_pinyin
 
+from che_lm.vocab import is_hanzi
+
 # 修正 g2pW 台湾口语读音 -> 大陆标准无调拼音
 TAIWAN_TO_MAINLAND = {
     ("和", "han"): "he",
@@ -24,7 +26,8 @@ TAIWAN_TO_MAINLAND = {
 
 
 def is_cjk(ch: str) -> bool:
-    return len(ch) == 1 and "\u4e00" <= ch <= "\u9fff"
+    """与 che_lm.vocab.is_hanzi 同口径：含扩展 A / 兼容 / 扩展 B–F 区汉字。"""
+    return is_hanzi(ch)
 
 
 def lower_preserving_length(text: str) -> str:

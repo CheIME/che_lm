@@ -15,6 +15,8 @@ import re
 from collections import Counter
 from dataclasses import dataclass, field
 
+from che_lm.vocab import HANZI_CLASS
+
 MIN_CHARS = 24
 MAX_CHARS = 200
 TAIL_MAX = 240
@@ -24,8 +26,8 @@ MIN_CJK = 4
 SENT_SPLIT_RE = re.compile(r"(?<=[。！？；\n])|(?<=[.?!])(?=\s|$)")
 # 单句超长时的二级切分：逗号类
 CLAUSE_SPLIT_RE = re.compile(r"(?<=[，、,；：;])")
-CJK_RE = re.compile(r"[\u4e00-\u9fff]")
-NORM_STRIP_RE = re.compile(r"[^\u4e00-\u9fffA-Za-z0-9]")
+CJK_RE = re.compile(f"[{HANZI_CLASS}]")
+NORM_STRIP_RE = re.compile(f"[^{HANZI_CLASS}A-Za-z0-9]")
 SENTENCE_FINAL = frozenset('。！？；…”"』」）)?!.')
 
 LEN_BUCKETS: tuple[tuple[int, int], ...] = (

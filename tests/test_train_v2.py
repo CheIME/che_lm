@@ -78,6 +78,9 @@ def _write_synthetic_pt(path: Path, n_rows: int, source_id: int) -> None:
 
 
 def test_dataset_long_end_bucket_and_source(tmp_path: Path) -> None:
+    import random
+
+    random.seed(1234)  # PinyinDataset 训练集走全局 random，固定种子避免受测试顺序影响
     pt = tmp_path / "syn.pt"
     _write_synthetic_pt(pt, 4, source_id=1)
     cfg = CheLMConfig(vocab_size=len(VOCAB))
