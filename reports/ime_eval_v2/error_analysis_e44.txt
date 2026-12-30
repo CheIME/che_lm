@@ -1,0 +1,281 @@
+==================================================================================================================================
+1. 总体（全部 5,725 句；chelm 会跳过 >32 音节的 25 句，故另列 <=32 的 5,700 句与 <=16 的 5,041 句）
+-- all 5725
+Rime 白霜 base                 n=5725 ok=5725 SER= 47.79% CER= 10.98% strict SER= 49.68% CER= 11.40% p50=  46.8 p95=   66.4 p99=   78.4 ms
+Rime 白霜+万象gram               n=5725 ok=5725 SER= 39.32% CER=  8.56% strict SER= 41.45% CER=  8.93% p50=  52.7 p95=   73.4 p99=   83.0 ms
+Rime 白霜+万象+上文                n=5725 ok=5725 SER= 39.63% CER=  8.65% strict SER= 41.69% CER=  9.02% p50=  17.1 p95=   53.8 p99=   66.7 ms
+chelm E44 NPU                n=5725 ok=5700 SER= 52.73% CER= 15.48% strict SER= 54.18% CER= 15.83% p50=  14.9 p95=   18.3 p99=   20.7 ms
+chelm E44 NPU+上文             n=5725 ok=5700 SER= 47.56% CER= 13.11% strict SER= 48.70% CER= 13.37% p50=  15.4 p95=   20.0 p99=   23.0 ms
+chelm E44 CPU                n=5725 ok=5700 SER= 52.79% CER= 15.49% strict SER= 54.24% CER= 15.84% p50=  38.8 p95=   50.9 p99=   57.2 ms
+chelm E44 CPU+上文             n=5725 ok=5700 SER= 47.62% CER= 13.11% strict SER= 48.75% CER= 13.37% p50=  38.9 p95=   51.9 p99=   59.1 ms
+-- <=16 5041
+Rime 白霜 base                 n=5041 ok=5041 SER= 44.97% CER= 11.21% strict SER= 46.94% CER= 11.66% p50=  46.7 p95=   66.2 p99=   78.2 ms
+Rime 白霜+万象gram               n=5041 ok=5041 SER= 36.98% CER=  8.89% strict SER= 39.16% CER=  9.31% p50=  52.4 p95=   72.7 p99=   82.1 ms
+Rime 白霜+万象+上文                n=5041 ok=5041 SER= 37.31% CER=  8.99% strict SER= 39.42% CER=  9.40% p50=  16.9 p95=   53.0 p99=   66.1 ms
+chelm E44 NPU                n=5041 ok=5041 SER= 50.70% CER= 15.18% strict SER= 52.17% CER= 15.57% p50=  14.7 p95=   17.6 p99=   19.6 ms
+chelm E44 NPU+上文             n=5041 ok=5041 SER= 45.37% CER= 12.48% strict SER= 46.50% CER= 12.77% p50=  15.2 p95=   19.3 p99=   22.0 ms
+chelm E44 CPU                n=5041 ok=5041 SER= 50.76% CER= 15.20% strict SER= 52.23% CER= 15.58% p50=  38.1 p95=   50.4 p99=   56.7 ms
+chelm E44 CPU+上文             n=5041 ok=5041 SER= 45.43% CER= 12.49% strict SER= 46.56% CER= 12.78% p50=  38.2 p95=   51.3 p99=   58.4 ms
+-- <=32 5700
+Rime 白霜 base                 n=5700 ok=5700 SER= 47.60% CER= 10.98% strict SER= 49.47% CER= 11.41% p50=  46.8 p95=   66.5 p99=   78.5 ms
+Rime 白霜+万象gram               n=5700 ok=5700 SER= 39.19% CER=  8.61% strict SER= 41.32% CER=  8.98% p50=  52.7 p95=   73.2 p99=   82.8 ms
+Rime 白霜+万象+上文                n=5700 ok=5700 SER= 39.51% CER=  8.70% strict SER= 41.56% CER=  9.07% p50=  17.1 p95=   53.8 p99=   66.7 ms
+chelm E44 NPU                n=5700 ok=5700 SER= 52.53% CER= 14.15% strict SER= 53.98% CER= 14.50% p50=  14.9 p95=   18.3 p99=   20.7 ms
+chelm E44 NPU+上文             n=5700 ok=5700 SER= 47.33% CER= 11.73% strict SER= 48.47% CER= 12.00% p50=  15.4 p95=   20.0 p99=   23.0 ms
+chelm E44 CPU                n=5700 ok=5700 SER= 52.58% CER= 14.16% strict SER= 54.04% CER= 14.51% p50=  38.8 p95=   50.9 p99=   57.2 ms
+chelm E44 CPU+上文             n=5700 ok=5700 SER= 47.39% CER= 11.74% strict SER= 48.53% CER= 12.01% p50=  38.9 p95=   51.9 p99=   59.1 ms
+==================================================================================================================================
+2. 变化与配对 bootstrap（<=32 的 5,700 句；chelm 可评集）
+Rime base        -> Rime+万象         : ΔCER=-2.37pp CI95=[-2.64,-2.11] fixed=732 broken=253 changed=2003 / 5700
+Rime+万象          -> Rime+万象+上文      : ΔCER=+0.09pp CI95=[+0.02,+0.16] fixed=30 broken=48 changed=195 / 5700
+chelm NPU        -> chelm NPU+上文    : ΔCER=-2.41pp CI95=[-2.67,-2.16] fixed=428 broken=132 changed=1592 / 5700
+Rime+万象          -> chelm NPU       : ΔCER=+5.54pp CI95=[+5.14,+5.91] fixed=339 broken=1099 changed=2964 / 5700
+Rime+万象+上文       -> chelm NPU+上文    : ΔCER=+3.04pp CI95=[+2.65,+3.40] fixed=514 broken=960 changed=2922 / 5700
+E30 -> E44 (no ctx): ΔCER=-0.71pp CI95=[-1.01,-0.41] fixed=446 broken=270 changed=2530 / 5700
+E30 -> E44 (ctx): ΔCER=-1.00pp CI95=[-1.29,-0.72] fixed=489 broken=283 changed=2364 / 5700
+E44 CPU vs NPU 预测不同（no ctx）: 15 / 5700
+E44 CPU vs NPU 预测不同（ctx）: 9 / 5700
+==================================================================================================================================
+3. chelm E44 错误拆解（5,700 句；归一化后的真实错误）
+切分器为 5,700 句生成的路径数：平均 2.61；生成失败 0
+
+--- chelm E44 NPU 无上文 ---
+句数 5700 | 归一化编辑总数 8514 | 错句(编辑>0) 2994
+错句编辑距离分布：1字:872(29.1%) | 2字:698(23.3%) | 3字:532(17.8%) | 4+字:892(29.8%)
+预测长度 != 金句长度: 1069 句
+解码所用切分路径 == 金标读音: 4599 句 (80.7%)，其编辑 3847 (45.2%)
+解码切分路径 != 金标读音: 1101 句 (19.3%)，其中错句 1101，编辑 4667 (54.8%)
+无法反推切分路径: 0 句
+同路径句内：归一化允许差异 163 | 真实错字 3847 | 其中同音节同音字 3846 (99.97%) | 金句字不在输入音节同音集（Nova 读音/词表口） 1 (0.03%)
+按音节同音字数量分桶（仅同路径句）：
+    1-5: 位置    883 错误     7 错误率  0.79%
+   6-15: 位置   6852 错误   256 错误率  3.74%
+  16-39: 位置  20522 错误  1414 错误率  6.89%
+  40-99: 位置  12628 错误  1146 错误率  9.08%
+   100+: 位置   7308 错误  1024 错误率 14.01%
+按金句 jieba 词长（仅同路径句）：
+  词长 1: 位置   9992 错误   890 错误率  8.91%
+  词长 2: 位置  31028 错误  2356 错误率  7.59%
+  词长 3: 位置   4410 错误   473 错误率 10.73%
+  词长 4: 位置   2600 错误   122 错误率  4.69%
+  词长5+: 位置    163 错误     6 错误率  3.68%
+按句内位置（仅同路径句）：
+  前1/3: 位置  17538 错误  1384 错误率  7.89%
+  中1/3: 位置  16154 错误  1286 错误率  7.96%
+  后1/3: 位置  14501 错误  1177 错误率  8.12%
+Top 25 同音节混淆对（金句字 → 预测字）：
+  哪→那 x  28 例: 而交易指令发到哪个接口是由支付宝控制的 -> 而交易指令发到那个借口是由支付宝控制的 [ime-cscd]
+  乙→一 x  24 例: 由此造成乙方作业延期完工的 -> 由此造成一方作业延期完工的 [csc-lemon-cot]
+  血→学 x  20 例: 导致回吸鼻涕带血 -> 导致会系比替代学 [csc-lemon-mec]
+  时→是 x  18 例: 办理车辆过户或转籍手续时工商行政管理部门留存一份 -> 办理车辆过户或专机手续是工商行正管理部门留存一份 [csc-lemon-cot]
+  再→在 x  16 例: 再以正式公文候补之 -> 在以正式公文后不置 [csc-lemon-cot]
+  一→以 x  16 例: 一方承认并同意 -> 以方承认并同意 [csc-lemon-cot]
+  谁→水 x  16 例: 谁不知道他是日本著名的动画导演 -> 水不知道他是日本著名的动画导演 [chat-kdconv]
+  由→有 x  14 例: 由委托方所有 -> 有委托方所有 [csc-lemon-cot]
+  打→大 x  13 例: 许某与李某良发生口角后进一步发展为打架 -> 徐某与李某亮发生口交后进一步发展为大家 [legal-cail]
+  以→一 x  11 例: 营养师凌以耸说 -> 营养师另一送说 [ime-cscd]
+  是→实 x  11 例: 你必须接受的事实是 -> 你必须接受的是实实 [csc-lemon-car]
+  又→有 x  11 例: 沙瑞金又一次强调 -> 莎瑞金有一次强调 [csc-lemon-new]
+  甲→家 x  11 例: 刘某甲和张某便叫住喻某打算为缝被子的事与喻某对质 -> 刘某家和张某边叫朱玉某打算为冯辈子的事与玉谋对峙 [legal-cail]
+  重→中 x  10 例: 生意人把茶楼当作商谈重地 -> 生意人把茶楼当做上谈中地 [csc-lemon-enc]
+  大→打 x  10 例: 可奈何大着一个肚子 -> 可奈何打着一个肚子 [csc-lemon-nov]
+  嘛→吗 x  10 例: 刚才你不是很狂嘛 -> 刚才你不是很狂吗 [csc-lemon-nov]
+  作→做 x   9 例: 对做好国内疫情防控工作也作出了部署 -> 对做好国内疫情防控工作也做出了部署 [ime-cscd]
+  事→实 x   9 例: 对于以上指控事实 -> 对于以上指控实施 [legal-cail]
+  与→于 x   8 例: 承载式车身与前后空气悬挂使得揽胜无论是公路行驶还是野外崎岖 -> 承载是车身于前后空气悬挂式的蓝生无论是公路形式还是野外崎驱 [csc-lemon-car]
+  回→会 x   8 例: 导致回吸鼻涕带血 -> 导致会系比替代学 [csc-lemon-mec]
+  伤→上 x   8 例: 踢球受伤是家常便饭啦 -> 踢球手上是家常便饭啦 [chat-lccc]
+  使→是 x   8 例: 反而使美国陷入困境不能自拔 -> 反而是美国陷入困境不能自拔 [academic-csl]
+  合→和 x   8 例: 论述了结合中国城市实际情况 -> 论述了解和中国城市实际情况 [academic-csl]
+  实→施 x   8 例: 如实供述自己的犯罪事实 -> 如施供述自己的犯罪事实 [legal-cail]
+  如→入 x   8 例: 半边身体血流如注 -> 半边身体学流入住 [csc-lemon-nov]
+切分歧义句例（金标读音 vs 实际解码读音）：
+  [1] 湖南永兴法院今日称 -> 昏暗用刑法院近日成 | 金:hu nan yong xing fa yuan jin ri cheng | 译:hun an yong xing fa yuan jin ri cheng
+  [5] 那么打击黄鱼车意义也仅止于规范市场秩序 -> 那么大几乎昂与车意亿也禁止于规范市场秩序 | 金:na me da ji huang yu che yi yi ye jin zhi yu gui fan shi chang zhi xu | 译:na me da ji hu ang yu che yi yi ye jin zhi yu gui fan shi chang zhi xu
+  [18] 但较普遍的大概就是三步法 -> 但吉奥普遍的大概就是三部法 | 金:dan jiao pu bian de da gai jiu shi san bu fa | 译:dan ji ao pu bian de da gai jiu shi san bu fa
+  [33] 先以土地向中联信托质借未还 -> 西安以土地向中联信托直接危害 | 金:xian yi tu di xiang zhong lian xin tuo zhi jie wei hai | 译:xi an yi tu di xiang zhong lian xin tuo zhi jie wei hai
+  [36] 市卫人委表示 -> 是为认为比傲是 | 金:shi wei ren wei biao shi | 译:shi wei ren wei bi ao shi
+  [38] 将小河鱼破肚洗净 -> 将西奥和与坡度西径 | 金:jiang xiao he yu po du xi jing | 译:jiang xi ao he yu po du xi jing
+  [49] 另在路道边上黄色区域已经扩建出来 -> 拎在鲁大哦边上黄色区域已经扩建出来 | 金:ling zai lu dao bian shang huang se qu yu yi jing kuo jian chu lai | 译:ling zai lu da o bian shang huang se qu yu yi jing kuo jian chu lai
+  [50] 这种定位如果就是现实的话 -> 这种定位如果就是西安市的话 | 金:zhe zhong ding wei ru guo jiu shi xian shi de hua | 译:zhe zhong ding wei ru guo jiu shi xi an shi de hua
+  [53] 犯罪嫌疑人郝某去年清明节与陈某结识 -> 犯罪嫌疑人哈哦某去年清明节与陈某解释 | 金:fan zui xian yi ren hao mou qu nian qing ming jie yu chen mou jie shi | 译:fan zui xian yi ren ha o mou qu nian qing ming jie yu chen mou jie shi
+  [58] 圣战殉教进天堂 -> 圣战询价哦今天堂 | 金:sheng zhan xun jiao jin tian tang | 译:sheng zhan xun jia o jin tian tang
+  [59] 却没有收到 -> 却没有手打哦 | 金:que mei you shou dao | 译:que mei you shou da o
+  [60] 再次创业更多的是为了一个理想 -> 在此触昂也更多的是为了一个理想 | 金:zai ci chuang ye geng duo de shi wei le yi ge li xiang | 译:zai ci chu ang ye geng duo de shi wei le yi ge li xiang
+金句字不在输入同音集（Nova 读音/词表口）例：
+  [2017] 也获得过两屇金像奖最佳改编剧本提名 -> 也获得过两天津像奖最佳改变剧本提名 @5 金=屇 预=天 输入音节=tian
+
+--- chelm E44 NPU +上文 ---
+句数 5700 | 归一化编辑总数 7062 | 错句(编辑>0) 2698
+错句编辑距离分布：1字:857(31.8%) | 2字:705(26.1%) | 3字:485(18.0%) | 4+字:651(24.1%)
+预测长度 != 金句长度: 921 句
+解码所用切分路径 == 金标读音: 4744 句 (83.2%)，其编辑 3328 (47.1%)
+解码切分路径 != 金标读音: 956 句 (16.8%)，其中错句 956，编辑 3734 (52.9%)
+无法反推切分路径: 0 句
+同路径句内：归一化允许差异 119 | 真实错字 3328 | 其中同音节同音字 3327 (99.97%) | 金句字不在输入音节同音集（Nova 读音/词表口） 1 (0.03%)
+按音节同音字数量分桶（仅同路径句）：
+    1-5: 位置    912 错误     7 错误率  0.77%
+   6-15: 位置   7058 错误   229 错误率  3.24%
+  16-39: 位置  21198 错误  1182 错误率  5.58%
+  40-99: 位置  13002 错误  1007 错误率  7.74%
+   100+: 位置   7593 错误   903 错误率 11.89%
+按金句 jieba 词长（仅同路径句）：
+  词长 1: 位置  10323 错误   781 错误率  7.57%
+  词长 2: 位置  32002 错误  2000 错误率  6.25%
+  词长 3: 位置   4605 错误   431 错误率  9.36%
+  词长 4: 位置   2660 错误   110 错误率  4.14%
+  词长5+: 位置    173 错误     6 错误率  3.47%
+按句内位置（仅同路径句）：
+  前1/3: 位置  18103 错误  1151 错误率  6.36%
+  中1/3: 位置  16671 错误  1148 错误率  6.89%
+  后1/3: 位置  14989 错误  1029 错误率  6.87%
+Top 25 同音节混淆对（金句字 → 预测字）：
+  哪→那 x  25 例: 而交易指令发到哪个接口是由支付宝控制的 -> 而交易指令发到那个接口是由支付宝控制的 [ime-cscd]
+  谁→水 x  21 例: 谁不知道他是日本著名的动画导演 -> 水不知道他是日本著名的动画导演 [chat-kdconv]
+  血→学 x  20 例: 释放出大量甲状腺激素进入血液 -> 释放出大量甲状腺激素进入学液 [medical-cmedqa]
+  时→是 x  19 例: 办理车辆过户或转籍手续时工商行政管理部门留存一份 -> 办理车辆过户或专机手续是工商行正管理部门留存一份 [csc-lemon-cot]
+  乙→一 x  15 例: 甲方未征得乙方同意 -> 甲方为征的一方同一 [csc-lemon-cot]
+  一→以 x  14 例: 一方承认并同意 -> 以方承认并同意 [csc-lemon-cot]
+  又→有 x  13 例: 沙瑞金又一次强调 -> 莎瑞金有一次强调 [csc-lemon-new]
+  再→在 x  13 例: 但这伤口再裂开 -> 但这伤口在裂开 [csc-lemon-nov]
+  打→大 x  12 例: 那么打击黄鱼车意义也仅止于规范市场秩序 -> 那么大饥荒与车意亿也禁止于规范市场秩序 [ime-cscd]
+  以→一 x  11 例: 营养师凌以耸说 -> 营养师另一送说 [ime-cscd]
+  由→有 x  10 例: 除不可归责于该当事人的事由以外 -> 除不可规则与该当事人的事有以外 [csc-lemon-cot]
+  大→打 x   9 例: 可奈何大着一个肚子 -> 可奈何打着一个肚子 [csc-lemon-nov]
+  是→实 x   9 例: 金融街区项目是市政府力推的 -> 金融街区项目实施政府力推的 [ime-cscd]
+  于→与 x   8 例: 管理公司将有权代表酒店业主派发服务费于雇员和支出经常性的额外津贴 -> 管理公司将有权代表酒店业主派发服务费与雇员和支出经常性的额外津贴 [csc-lemon-cot]
+  血→雪 x   8 例: 预防高血压 -> 预防高雪压 [csc-lemon-enc]
+  嘛→吗 x   8 例: 水果好吃嘛 -> 水果好吃吗 [chat-lccc]
+  重→中 x   7 例: 生意人把茶楼当作商谈重地 -> 生意人把茶楼当做上谈中地 [csc-lemon-enc]
+  在→再 x   7 例: 我也在去看一遍 -> 我也再去看一遍 [chat-kdconv]
+  回→会 x   7 例: 回良玉会见欧盟委员会农业委员 -> 会亮与会见欧盟委员会农业委员 [news-thucnews]
+  使→是 x   7 例: 使脾胃受伤 -> 是脾胃受伤 [csc-lemon-mec]
+  如→入 x   7 例: 半边身体血流如注 -> 半边身体雪流入住 [csc-lemon-nov]
+  暂→赞 x   6 例: 切尔西也继续暂居积分榜第一的宝座 -> 切尔西也继续赞举几分榜第一的宝座 [ime-cscd]
+  未→为 x   6 例: 甲方未征得乙方同意 -> 甲方为征的一方同一 [csc-lemon-cot]
+  处→出 x   6 例: 很快找到黄克非住处 -> 很快找到黄克非住出 [csc-lemon-enc]
+  伤→上 x   6 例: 踢球受伤是家常便饭啦 -> 踢球手上是家常便饭啦 [chat-lccc]
+切分歧义句例（金标读音 vs 实际解码读音）：
+  [1] 湖南永兴法院今日称 -> 昏暗用刑法院近日成 | 金:hu nan yong xing fa yuan jin ri cheng | 译:hun an yong xing fa yuan jin ri cheng
+  [18] 但较普遍的大概就是三步法 -> 但吉奥普遍的大概就是三部法 | 金:dan jiao pu bian de da gai jiu shi san bu fa | 译:dan ji ao pu bian de da gai jiu shi san bu fa
+  [33] 先以土地向中联信托质借未还 -> 西安以土地向中联信托直接危害 | 金:xian yi tu di xiang zhong lian xin tuo zhi jie wei hai | 译:xi an yi tu di xiang zhong lian xin tuo zhi jie wei hai
+  [35] 对做好国内疫情防控工作也作出了部署 -> 对佐哈哦国内疫情防控工作也做出了部署 | 金:dui zuo hao guo nei yi qing fang kong gong zuo ye zuo chu le bu shu | 译:dui zuo ha o guo nei yi qing fang kong gong zuo ye zuo chu le bu shu
+  [38] 将小河鱼破肚洗净 -> 将西奥和与坡度西径 | 金:jiang xiao he yu po du xi jing | 译:jiang xi ao he yu po du xi jing
+  [41] 背鳍与腹鳍呈弧形 -> 被其与夫起称呼新冠 | 金:bei qi yu fu qi cheng hu xing | 译:bei qi yu fu qi cheng hu xin g
+  [50] 这种定位如果就是现实的话 -> 这种定位如果就是西安市的话 | 金:zhe zhong ding wei ru guo jiu shi xian shi de hua | 译:zhe zhong ding wei ru guo jiu shi xi an shi de hua
+  [53] 犯罪嫌疑人郝某去年清明节与陈某结识 -> 犯罪嫌疑人哈哦某去年清明节与陈某解释 | 金:fan zui xian yi ren hao mou qu nian qing ming jie yu chen mou jie shi | 译:fan zui xian yi ren ha o mou qu nian qing ming jie yu chen mou jie shi
+  [58] 圣战殉教进天堂 -> 圣战询家哦今天堂 | 金:sheng zhan xun jiao jin tian tang | 译:sheng zhan xun jia o jin tian tang
+  [60] 再次创业更多的是为了一个理想 -> 在此触昂也更多的是为了一个理想 | 金:zai ci chuang ye geng duo de shi wei le yi ge li xiang | 译:zai ci chu ang ye geng duo de shi wei le yi ge li xiang
+  [61] 就实现更好的穿透与覆盖能力 -> 就是先更哈哦的穿透与覆盖能力 | 金:jiu shi xian geng hao de chuan tou yu fu gai neng li | 译:jiu shi xian geng ha o de chuan tou yu fu gai neng li
+  [62] 轻度游戏也要去变 -> 轻读游戏也要去彼岸 | 金:qing du you xi ye yao qu bian | 译:qing du you xi ye yao qu bi an
+金句字不在输入同音集（Nova 读音/词表口）例：
+  [2017] 也获得过两屇金像奖最佳改编剧本提名 -> 也获得过两天金像奖最佳改变剧本提名 @5 金=屇 预=天 输入音节=tian
+==================================================================================================================================
+4. 上下文影响（chelm E44 NPU：无上文 vs +上文；Rime+万象：无上文 vs +上文）
+
+-- chelm E44 NPU
+  ctx=无     n=  948 SER 61.29% -> 61.29% | CER 17.34% -> 17.34% (Δ+0.00pp) fixed=   0 broken=   0 changed=   0
+  ctx=1-10  n=  583 SER 56.95% -> 55.06% | CER 16.38% -> 14.69% (Δ-1.69pp) fixed=  27 broken=  16 changed= 166
+  ctx=11-20 n=  706 SER 57.51% -> 51.70% | CER 17.30% -> 14.15% (Δ-3.15pp) fixed=  60 broken=  19 changed= 274
+  ctx=21+   n= 3463 SER 48.37% -> 41.32% | CER 12.26% ->  9.16% (Δ-3.09pp) fixed= 341 broken=  97 changed=1152
+  合计: fixed=428 broken=132 changed=1592 / 5700
+
+-- Rime+万象
+  ctx=无     n=  953 SER 45.54% -> 45.54% | CER 10.17% -> 10.17% (Δ+0.00pp) fixed=   0 broken=   0 changed=   0
+  ctx=1-10  n=  585 SER 41.20% -> 42.05% | CER  9.49% ->  9.78% (Δ+0.29pp) fixed=   3 broken=   8 changed=  29
+  ctx=11-20 n=  709 SER 43.86% -> 44.43% | CER 10.30% -> 10.57% (Δ+0.27pp) fixed=   5 broken=   9 changed=  29
+  ctx=21+   n= 3478 SER 36.37% -> 36.63% | CER  7.61% ->  7.66% (Δ+0.05pp) fixed=  22 broken=  31 changed= 138
+  合计: fixed=30 broken=48 changed=196 / 5725
+
+-- Rime+万象：上下文导致的预测变化明细（逐句）
+  原始预测不同: 209 句
+  首个不同位置分布（字符下标）: {0: 186, 1: 15, 2: 7, 7: 1}
+  32 [各金融机构要统筹兼顾流动性营利性等经营目标] noctx=个金融机构要统筹兼顾流动性盈利性等经营目标 | ctx=各金融机构要统筹兼顾流动性盈利性等经营目标
+  41 [背鳍与腹鳍呈弧形] noctx=北汽与夫妻称呼型 | ctx=被其与夫妻称呼型
+  49 [另在路道边上黄色区域已经扩建出来] noctx=令在录到边上黄色区域已经扩建出来 | ctx=另在录到边上黄色区域已经扩建出来
+  68 [一律按五菱宏光处理] noctx=一律按五菱宏光出力 | ctx=疑虑按五菱宏光出力
+  92 [成本高主要是因为生产工艺比较高] noctx=成本搞主要是因为生产工艺比较高 | ctx=成本高主要是因为生产工艺比较高
+  96 [是想把网约车整死的节奏] noctx=是想把网约车争四的节奏 | ctx=事项把网约车争四的节奏
+  103 [使用一次防雾剂的话] noctx=使用一次房屋及的话 | ctx=是用一次房屋及的话
+  137 [经甲乙双方指定的医生证明确实不能继续工作者] noctx=经甲乙双方指定的医生证明确实不能继续工作着 | ctx=经济啊以双方指定的医生证明确实不能继续工作着
+  143 [预租双方当事人应当签订商品房使用交接书] noctx=语族双方当事人应当签订商品房使用叫结束 | ctx=遇阻双方当事人应当签订商品房使用叫结束
+  147 [买方可委托当地的商品检验机构对货物进行复检] noctx=买方可委托当地的商品检验机构对货物进行复检 | ctx=买房可委托当地的商品检验机构对货物进行复检
+  160 [只得返还其余剩的存额] noctx=指的返还其余省的粗呢 | ctx=值得返还其余省的粗呢
+  173 [以防发生意外及有碍观瞻] noctx=以防发生意外既有碍观瞻 | ctx=一方发生意外既有碍观瞻
+  188 [除不可归责于该当事人的事由以外] noctx=出不可规则与该当事人的石油以外 | ctx=处不可规则与该当事人的石油以外
+  196 [出下一手牌] noctx=除下一手牌 | ctx=出下一手牌
+  220 [终结者是谣言] noctx=终结者是谣言 | ctx=中介这是谣言
+==================================================================================================================================
+5. 分领域（chelm E44 vs Rime+万象 / +上下文）
+按 chelm 有上文 CER 从高到低：
+  csc-lemon-gam      n= 235 | Rime+万象 SER  57.9% CER  18.4% | chelm noctx SER  72.3% CER  27.3% -> ctx SER  70.2% CER  25.4%
+  news-thucnews      n= 250 | Rime+万象 SER  50.0% CER  12.3% | chelm noctx SER  73.6% CER  25.4% -> ctx SER  72.0% CER  24.3%
+  csc-lemon-nov      n= 250 | Rime+万象 SER  52.8% CER  14.1% | chelm noctx SER  63.6% CER  20.6% -> ctx SER  58.8% CER  17.3%
+  csc-lemon-new      n= 250 | Rime+万象 SER  37.6% CER   8.9% | chelm noctx SER  60.8% CER  18.2% -> ctx SER  60.0% CER  17.3%
+  csc-lemon-enc      n= 248 | Rime+万象 SER  51.2% CER  12.0% | chelm noctx SER  66.1% CER  18.3% -> ctx SER  63.3% CER  16.0%
+  novel-webnovel     n= 250 | Rime+万象 SER  58.0% CER  14.0% | chelm noctx SER  67.2% CER  20.2% -> ctx SER  62.4% CER  15.0%
+  legal-cail         n= 249 | Rime+万象 SER  49.8% CER  12.1% | chelm noctx SER  72.7% CER  19.2% -> ctx SER  62.2% CER  14.0%
+  weibo              n= 250 | Rime+万象 SER  41.6% CER   9.7% | chelm noctx SER  51.2% CER  14.0% -> ctx SER  48.8% CER  13.5%
+  chat-lccc          n= 248 | Rime+万象 SER  34.3% CER   8.0% | chelm noctx SER  46.8% CER  14.2% -> ctx SER  42.7% CER  12.8%
+  web-fineweb        n= 247 | Rime+万象 SER  47.0% CER  11.8% | chelm noctx SER  57.1% CER  17.2% -> ctx SER  47.8% CER  12.5%
+  csc-lemon-mec      n= 250 | Rime+万象 SER  38.4% CER   7.2% | chelm noctx SER  52.8% CER  14.3% -> ctx SER  47.6% CER  11.1%
+  ime-cscd           n= 249 | Rime+万象 SER  40.2% CER   7.3% | chelm noctx SER  53.4% CER  12.5% -> ctx SER  47.0% CER  10.9%
+  review-waimai      n= 250 | Rime+万象 SER  28.4% CER   6.1% | chelm noctx SER  38.8% CER  11.8% -> ctx SER  37.6% CER  10.4%
+  csc-lemon-car      n= 250 | Rime+万象 SER  32.0% CER   5.1% | chelm noctx SER  50.8% CER  12.4% -> ctx SER  45.6% CER  10.3%
+  csc-lemon-cot      n= 247 | Rime+万象 SER  55.1% CER   9.4% | chelm noctx SER  63.6% CER  12.0% -> ctx SER  55.1% CER   9.1%
+  medical-cmedqa     n= 246 | Rime+万象 SER  28.5% CER   5.6% | chelm noctx SER  48.4% CER  11.9% -> ctx SER  38.2% CER   8.7%
+  web-cwt2           n= 249 | Rime+万象 SER  34.5% CER   6.8% | chelm noctx SER  51.8% CER  11.4% -> ctx SER  42.6% CER   8.4%
+  chat-kdconv        n= 249 | Rime+万象 SER  22.1% CER   4.4% | chelm noctx SER  43.0% CER   9.7% -> ctx SER  37.8% CER   7.9%
+  subtitle           n= 243 | Rime+万象 SER  29.6% CER   6.1% | chelm noctx SER  36.2% CER   8.2% -> ctx SER  33.3% CER   7.4%
+  tech-csdn          n= 250 | Rime+万象 SER  30.8% CER   5.9% | chelm noctx SER  38.4% CER   9.0% -> ctx SER  31.2% CER   6.6%
+  review-shopping    n= 248 | Rime+万象 SER  23.0% CER   4.4% | chelm noctx SER  32.7% CER   8.2% -> ctx SER  29.4% CER   6.2%
+  academic-csl       n= 243 | Rime+万象 SER  35.4% CER   5.6% | chelm noctx SER  37.0% CER   6.3% -> ctx SER  30.5% CER   4.7%
+  tech-segmentfault  n= 249 | Rime+万象 SER  24.1% CER   4.0% | chelm noctx SER  30.1% CER   6.1% -> ctx SER  24.9% CER   4.7%
+==================================================================================================================================
+6. chelm 与 Rime+万象 的错句交叉（5,700 句，归一化）
+chelm E44 (无上文): 都对 2367 | 仅chelm对 339 | 仅Rime+万象对 1099 | 都错 1895
+  chelm错/Rime对 例子（前10）：
+    gold=碧水源却与这些二级代理直接签订代理合同 | chelm=避税员却与这些二级代理直接签订代理合同 | rime=碧水源却与这些二级代理直接签订代理合同
+    gold=而交易指令发到哪个接口是由支付宝控制的 | chelm=而交易指令发到那个借口是由支付宝控制的 | rime=而交易指令发到哪个接口是由支付宝控制的
+    gold=切尔西也继续暂居积分榜第一的宝座 | chelm=切尔西也继续赞举几分榜第一的宝座 | rime=切尔西也继续暂居积分榜第一的宝座
+    gold=但较普遍的大概就是三步法 | chelm=但吉奥普遍的大概就是三部法 | rime=但较普遍的大概就是三步法
+    gold=在日前的一期节目中直言中国移动涉嫌虚假宣传 | chelm=在日前的一期节目中只言中国移动涉嫌虚假宣传 | rime=在日前的一期节目中直言中国移动涉嫌虚假宣传
+    gold=四周地上还散落着包装纸袋 | chelm=四周地上海散落着包装纸袋 | rime=四周地上还散落着包装纸袋
+    gold=在国际关系中践行正确义利观 | chelm=在国际关系中践行正确毅例关 | rime=在国际关系中践行正确义利观
+    gold=近年来中青年猝死人数节节攀升 | chelm=近年来中青年猝死人数姐节攀升 | rime=近年来中青年猝死人数节节攀升
+    gold=这种定位如果就是现实的话 | chelm=这种定位如果就是西安市的话 | rime=这种定位如果就是现实的话
+    gold=犯罪嫌疑人郝某去年清明节与陈某结识 | chelm=犯罪嫌疑人哈哦某去年清明节与陈某解释 | rime=犯罪嫌疑人郝某去年清明节与陈某结识
+  chelm对/Rime错 例子（前10）：
+    gold=不搞限购的话 | chelm=不搞限购的话 | rime=不高限购的话
+    gold=中国司法机关依法对有关违法犯罪人员作出相应处罚 | chelm=中国司法机关依法对有关违法犯罪人员作出相应处罚 | rime=中国司法机关依法对有关违法犯罪人员做出相应处罚
+    gold=今日一些哈尔滨市民反映 | chelm=今日一些哈尔滨市民反映 | rime=近日一些哈尔滨市民反映
+    gold=容易让初次接触者难以迅速掌握软件功能 | chelm=容易让初次接触者难以迅速掌握软件功能 | rime=容易让初次接触这难以迅速掌握软件功能
+    gold=成本高主要是因为生产工艺比较高 | chelm=成本高主要是因为生产工艺比较高 | rime=成本搞主要是因为生产工艺比较高
+    gold=是想把网约车整死的节奏 | chelm=是想把网约车整死的节奏 | rime=是想把网约车争四的节奏
+    gold=乙方应当返还部分或者全部研究开发经费 | chelm=乙方应当返还部分或者全部研究开发经费 | rime=一方应当返还部分或者全部研究开发经费
+    gold=若变动后未通知甲方 | chelm=若变动后未通知甲方 | rime=若变动后为通知甲方
+    gold=乙方不得向学员收取任何费用 | chelm=乙方不得向学员收取任何费用 | rime=一方不得想学员收取任何费用
+    gold=是否心里正承受着痛苦的压力呢 | chelm=是否心里正承受着痛苦的压力呢 | rime=是否心理正承受着痛苦的压力呢
+chelm E44 (+上文): 都对 2504 | 仅chelm对 498 | 仅Rime+万象对 962 | 都错 1736
+  chelm错/Rime对 例子（前10）：
+    gold=碧水源却与这些二级代理直接签订代理合同 | chelm=避税员却与这些二级代理直接签订代理合同 | rime=碧水源却与这些二级代理直接签订代理合同
+    gold=而交易指令发到哪个接口是由支付宝控制的 | chelm=而交易指令发到那个接口是由支付宝控制的 | rime=而交易指令发到哪个接口是由支付宝控制的
+    gold=切尔西也继续暂居积分榜第一的宝座 | chelm=切尔西也继续赞举几分榜第一的宝座 | rime=切尔西也继续暂居积分榜第一的宝座
+    gold=但较普遍的大概就是三步法 | chelm=但吉奥普遍的大概就是三部法 | rime=但较普遍的大概就是三步法
+    gold=在日前的一期节目中直言中国移动涉嫌虚假宣传 | chelm=在日前的一期节目中只言中国移动涉嫌虚假宣传 | rime=在日前的一期节目中直言中国移动涉嫌虚假宣传
+    gold=在国际关系中践行正确义利观 | chelm=在国际关系中践行正确以例关 | rime=在国际关系中践行正确义利观
+    gold=这种定位如果就是现实的话 | chelm=这种定位如果就是西安市的话 | rime=这种定位如果就是现实的话
+    gold=犯罪嫌疑人郝某去年清明节与陈某结识 | chelm=犯罪嫌疑人哈哦某去年清明节与陈某解释 | rime=犯罪嫌疑人郝某去年清明节与陈某结识
+    gold=圣战殉教进天堂 | chelm=圣战询家哦今天堂 | rime=圣战殉教进天堂
+    gold=再次创业更多的是为了一个理想 | chelm=在此触昂也更多的是为了一个理想 | rime=再次创业更多的是为了一个理想
+  chelm对/Rime错 例子（前10）：
+    gold=不搞限购的话 | chelm=不搞限购的话 | rime=不高限购的话
+    gold=中国司法机关依法对有关违法犯罪人员作出相应处罚 | chelm=中国司法机关依法对有关违法犯罪人员作出相应处罚 | rime=中国司法机关依法对有关违法犯罪人员做出相应处罚
+    gold=今日一些哈尔滨市民反映 | chelm=今日一些哈尔滨市民反映 | rime=近日一些哈尔滨市民反映
+    gold=容易让初次接触者难以迅速掌握软件功能 | chelm=容易让初次接触者难以迅速掌握软件功能 | rime=容易让初次接触这难以迅速掌握软件功能
+    gold=另在路道边上黄色区域已经扩建出来 | chelm=另在路道边上黄色区域已经扩建出来 | rime=令在录到边上黄色区域已经扩建出来
+    gold=阿敏醉酒后被阿斌送回自己家 | chelm=阿敏醉酒后被阿斌送回自己家 | rime=阿敏醉酒后被阿彬送回自己家
+    gold=成本高主要是因为生产工艺比较高 | chelm=成本高主要是因为生产工艺比较高 | rime=成本搞主要是因为生产工艺比较高
+    gold=是想把网约车整死的节奏 | chelm=是想把网约车整死的节奏 | rime=是想把网约车争四的节奏
+    gold=若电影片实际放映票价高于此金额 | chelm=若电影片实际放映票价高于此金额 | rime=弱点影片实际放映票价高于刺激呢
+    gold=乙方应当返还部分或者全部研究开发经费 | chelm=乙方应当返还部分或者全部研究开发经费 | rime=一方应当返还部分或者全部研究开发经费

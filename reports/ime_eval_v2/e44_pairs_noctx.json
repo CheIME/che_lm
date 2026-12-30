@@ -1,0 +1,13134 @@
+{
+ "pairs": [
+  {
+   "gold": "哪",
+   "pred": "那",
+   "count": 28
+  },
+  {
+   "gold": "乙",
+   "pred": "一",
+   "count": 24
+  },
+  {
+   "gold": "血",
+   "pred": "学",
+   "count": 20
+  },
+  {
+   "gold": "时",
+   "pred": "是",
+   "count": 18
+  },
+  {
+   "gold": "再",
+   "pred": "在",
+   "count": 16
+  },
+  {
+   "gold": "一",
+   "pred": "以",
+   "count": 16
+  },
+  {
+   "gold": "谁",
+   "pred": "水",
+   "count": 16
+  },
+  {
+   "gold": "由",
+   "pred": "有",
+   "count": 14
+  },
+  {
+   "gold": "打",
+   "pred": "大",
+   "count": 13
+  },
+  {
+   "gold": "以",
+   "pred": "一",
+   "count": 11
+  },
+  {
+   "gold": "是",
+   "pred": "实",
+   "count": 11
+  },
+  {
+   "gold": "又",
+   "pred": "有",
+   "count": 11
+  },
+  {
+   "gold": "甲",
+   "pred": "家",
+   "count": 11
+  },
+  {
+   "gold": "重",
+   "pred": "中",
+   "count": 10
+  },
+  {
+   "gold": "大",
+   "pred": "打",
+   "count": 10
+  },
+  {
+   "gold": "嘛",
+   "pred": "吗",
+   "count": 10
+  },
+  {
+   "gold": "作",
+   "pred": "做",
+   "count": 9
+  },
+  {
+   "gold": "事",
+   "pred": "实",
+   "count": 9
+  },
+  {
+   "gold": "与",
+   "pred": "于",
+   "count": 8
+  },
+  {
+   "gold": "回",
+   "pred": "会",
+   "count": 8
+  },
+  {
+   "gold": "伤",
+   "pred": "上",
+   "count": 8
+  },
+  {
+   "gold": "使",
+   "pred": "是",
+   "count": 8
+  },
+  {
+   "gold": "合",
+   "pred": "和",
+   "count": 8
+  },
+  {
+   "gold": "实",
+   "pred": "施",
+   "count": 8
+  },
+  {
+   "gold": "如",
+   "pred": "入",
+   "count": 8
+  },
+  {
+   "gold": "于",
+   "pred": "与",
+   "count": 7
+  },
+  {
+   "gold": "血",
+   "pred": "雪",
+   "count": 7
+  },
+  {
+   "gold": "卖",
+   "pred": "买",
+   "count": 7
+  },
+  {
+   "gold": "试",
+   "pred": "实",
+   "count": 7
+  },
+  {
+   "gold": "暂",
+   "pred": "赞",
+   "count": 6
+  },
+  {
+   "gold": "有",
+   "pred": "由",
+   "count": 6
+  },
+  {
+   "gold": "达",
+   "pred": "大",
+   "count": 6
+  },
+  {
+   "gold": "成",
+   "pred": "城",
+   "count": 6
+  },
+  {
+   "gold": "地",
+   "pred": "低",
+   "count": 6
+  },
+  {
+   "gold": "区",
+   "pred": "去",
+   "count": 6
+  },
+  {
+   "gold": "油",
+   "pred": "有",
+   "count": 6
+  },
+  {
+   "gold": "实",
+   "pred": "是",
+   "count": 6
+  },
+  {
+   "gold": "轻",
+   "pred": "情",
+   "count": 6
+  },
+  {
+   "gold": "着",
+   "pred": "这",
+   "count": 6
+  },
+  {
+   "gold": "已",
+   "pred": "一",
+   "count": 6
+  },
+  {
+   "gold": "二",
+   "pred": "而",
+   "count": 6
+  },
+  {
+   "gold": "伤",
+   "pred": "商",
+   "count": 5
+  },
+  {
+   "gold": "出",
+   "pred": "除",
+   "count": 5
+  },
+  {
+   "gold": "未",
+   "pred": "为",
+   "count": 5
+  },
+  {
+   "gold": "退",
+   "pred": "推",
+   "count": 5
+  },
+  {
+   "gold": "衣",
+   "pred": "一",
+   "count": 5
+  },
+  {
+   "gold": "影",
+   "pred": "硬",
+   "count": 5
+  },
+  {
+   "gold": "子",
+   "pred": "字",
+   "count": 5
+  },
+  {
+   "gold": "右",
+   "pred": "有",
+   "count": 5
+  },
+  {
+   "gold": "谁",
+   "pred": "睡",
+   "count": 5
+  },
+  {
+   "gold": "新",
+   "pred": "心",
+   "count": 5
+  },
+  {
+   "gold": "级",
+   "pred": "及",
+   "count": 5
+  },
+  {
+   "gold": "失",
+   "pred": "是",
+   "count": 5
+  },
+  {
+   "gold": "方",
+   "pred": "防",
+   "count": 5
+  },
+  {
+   "gold": "行",
+   "pred": "性",
+   "count": 5
+  },
+  {
+   "gold": "是",
+   "pred": "时",
+   "count": 5
+  },
+  {
+   "gold": "美",
+   "pred": "没",
+   "count": 5
+  },
+  {
+   "gold": "长",
+   "pred": "张",
+   "count": 5
+  },
+  {
+   "gold": "通",
+   "pred": "同",
+   "count": 5
+  },
+  {
+   "gold": "称",
+   "pred": "成",
+   "count": 5
+  },
+  {
+   "gold": "异",
+   "pred": "意",
+   "count": 5
+  },
+  {
+   "gold": "背",
+   "pred": "被",
+   "count": 4
+  },
+  {
+   "gold": "事",
+   "pred": "是",
+   "count": 4
+  },
+  {
+   "gold": "游",
+   "pred": "有",
+   "count": 4
+  },
+  {
+   "gold": "独",
+   "pred": "度",
+   "count": 4
+  },
+  {
+   "gold": "及",
+   "pred": "即",
+   "count": 4
+  },
+  {
+   "gold": "同",
+   "pred": "统",
+   "count": 4
+  },
+  {
+   "gold": "候",
+   "pred": "后",
+   "count": 4
+  },
+  {
+   "gold": "利",
+   "pred": "力",
+   "count": 4
+  },
+  {
+   "gold": "时",
+   "pred": "实",
+   "count": 4
+  },
+  {
+   "gold": "德",
+   "pred": "的",
+   "count": 4
+  },
+  {
+   "gold": "其",
+   "pred": "期",
+   "count": 4
+  },
+  {
+   "gold": "夏",
+   "pred": "下",
+   "count": 4
+  },
+  {
+   "gold": "画",
+   "pred": "花",
+   "count": 4
+  },
+  {
+   "gold": "防",
+   "pred": "方",
+   "count": 4
+  },
+  {
+   "gold": "单",
+   "pred": "但",
+   "count": 4
+  },
+  {
+   "gold": "事",
+   "pred": "时",
+   "count": 4
+  },
+  {
+   "gold": "赵",
+   "pred": "找",
+   "count": 4
+  },
+  {
+   "gold": "拿",
+   "pred": "那",
+   "count": 4
+  },
+  {
+   "gold": "受",
+   "pred": "手",
+   "count": 4
+  },
+  {
+   "gold": "在",
+   "pred": "再",
+   "count": 4
+  },
+  {
+   "gold": "形",
+   "pred": "性",
+   "count": 4
+  },
+  {
+   "gold": "赋",
+   "pred": "复",
+   "count": 4
+  },
+  {
+   "gold": "电",
+   "pred": "点",
+   "count": 4
+  },
+  {
+   "gold": "力",
+   "pred": "理",
+   "count": 4
+  },
+  {
+   "gold": "张",
+   "pred": "长",
+   "count": 4
+  },
+  {
+   "gold": "火",
+   "pred": "或",
+   "count": 4
+  },
+  {
+   "gold": "一",
+   "pred": "艺",
+   "count": 4
+  },
+  {
+   "gold": "证",
+   "pred": "正",
+   "count": 4
+  },
+  {
+   "gold": "架",
+   "pred": "家",
+   "count": 4
+  },
+  {
+   "gold": "也",
+   "pred": "业",
+   "count": 4
+  },
+  {
+   "gold": "意",
+   "pred": "一",
+   "count": 4
+  },
+  {
+   "gold": "牌",
+   "pred": "派",
+   "count": 4
+  },
+  {
+   "gold": "步",
+   "pred": "不",
+   "count": 4
+  },
+  {
+   "gold": "无",
+   "pred": "五",
+   "count": 4
+  },
+  {
+   "gold": "像",
+   "pred": "想",
+   "count": 4
+  },
+  {
+   "gold": "乙",
+   "pred": "以",
+   "count": 4
+  },
+  {
+   "gold": "理",
+   "pred": "立",
+   "count": 4
+  },
+  {
+   "gold": "处",
+   "pred": "出",
+   "count": 4
+  },
+  {
+   "gold": "大",
+   "pred": "答",
+   "count": 4
+  },
+  {
+   "gold": "中",
+   "pred": "众",
+   "count": 4
+  },
+  {
+   "gold": "石",
+   "pred": "是",
+   "count": 4
+  },
+  {
+   "gold": "声",
+   "pred": "生",
+   "count": 4
+  },
+  {
+   "gold": "科",
+   "pred": "可",
+   "count": 4
+  },
+  {
+   "gold": "无",
+   "pred": "物",
+   "count": 4
+  },
+  {
+   "gold": "被",
+   "pred": "北",
+   "count": 4
+  },
+  {
+   "gold": "易",
+   "pred": "一",
+   "count": 4
+  },
+  {
+   "gold": "程",
+   "pred": "成",
+   "count": 4
+  },
+  {
+   "gold": "异",
+   "pred": "一",
+   "count": 4
+  },
+  {
+   "gold": "放",
+   "pred": "方",
+   "count": 4
+  },
+  {
+   "gold": "想",
+   "pred": "像",
+   "count": 4
+  },
+  {
+   "gold": "水",
+   "pred": "税",
+   "count": 3
+  },
+  {
+   "gold": "公",
+   "pred": "工",
+   "count": 3
+  },
+  {
+   "gold": "还",
+   "pred": "海",
+   "count": 3
+  },
+  {
+   "gold": "亮",
+   "pred": "两",
+   "count": 3
+  },
+  {
+   "gold": "友",
+   "pred": "有",
+   "count": 3
+  },
+  {
+   "gold": "唱",
+   "pred": "长",
+   "count": 3
+  },
+  {
+   "gold": "指",
+   "pred": "之",
+   "count": 3
+  },
+  {
+   "gold": "过",
+   "pred": "国",
+   "count": 3
+  },
+  {
+   "gold": "梁",
+   "pred": "量",
+   "count": 3
+  },
+  {
+   "gold": "点",
+   "pred": "电",
+   "count": 3
+  },
+  {
+   "gold": "亮",
+   "pred": "量",
+   "count": 3
+  },
+  {
+   "gold": "式",
+   "pred": "是",
+   "count": 3
+  },
+  {
+   "gold": "败",
+   "pred": "白",
+   "count": 3
+  },
+  {
+   "gold": "营",
+   "pred": "影",
+   "count": 3
+  },
+  {
+   "gold": "时",
+   "pred": "市",
+   "count": 3
+  },
+  {
+   "gold": "视",
+   "pred": "是",
+   "count": 3
+  },
+  {
+   "gold": "征",
+   "pred": "政",
+   "count": 3
+  },
+  {
+   "gold": "甲",
+   "pred": "加",
+   "count": 3
+  },
+  {
+   "gold": "加",
+   "pred": "家",
+   "count": 3
+  },
+  {
+   "gold": "尔",
+   "pred": "二",
+   "count": 3
+  },
+  {
+   "gold": "树",
+   "pred": "数",
+   "count": 3
+  },
+  {
+   "gold": "商",
+   "pred": "上",
+   "count": 3
+  },
+  {
+   "gold": "小",
+   "pred": "效",
+   "count": 3
+  },
+  {
+   "gold": "花",
+   "pred": "化",
+   "count": 3
+  },
+  {
+   "gold": "绘",
+   "pred": "会",
+   "count": 3
+  },
+  {
+   "gold": "之",
+   "pred": "只",
+   "count": 3
+  },
+  {
+   "gold": "业",
+   "pred": "也",
+   "count": 3
+  },
+  {
+   "gold": "见",
+   "pred": "建",
+   "count": 3
+  },
+  {
+   "gold": "体",
+   "pred": "题",
+   "count": 3
+  },
+  {
+   "gold": "肠",
+   "pred": "场",
+   "count": 3
+  },
+  {
+   "gold": "大",
+   "pred": "达",
+   "count": 3
+  },
+  {
+   "gold": "施",
+   "pred": "是",
+   "count": 3
+  },
+  {
+   "gold": "做",
+   "pred": "坐",
+   "count": 3
+  },
+  {
+   "gold": "向",
+   "pred": "像",
+   "count": 3
+  },
+  {
+   "gold": "断",
+   "pred": "端",
+   "count": 3
+  },
+  {
+   "gold": "四",
+   "pred": "死",
+   "count": 3
+  },
+  {
+   "gold": "爆",
+   "pred": "报",
+   "count": 3
+  },
+  {
+   "gold": "件",
+   "pred": "间",
+   "count": 3
+  },
+  {
+   "gold": "何",
+   "pred": "和",
+   "count": 3
+  },
+  {
+   "gold": "千",
+   "pred": "前",
+   "count": 3
+  },
+  {
+   "gold": "格",
+   "pred": "个",
+   "count": 3
+  },
+  {
+   "gold": "可",
+   "pred": "科",
+   "count": 3
+  },
+  {
+   "gold": "的",
+   "pred": "德",
+   "count": 3
+  },
+  {
+   "gold": "道",
+   "pred": "到",
+   "count": 3
+  },
+  {
+   "gold": "部",
+   "pred": "不",
+   "count": 3
+  },
+  {
+   "gold": "塞",
+   "pred": "赛",
+   "count": 3
+  },
+  {
+   "gold": "标",
+   "pred": "表",
+   "count": 3
+  },
+  {
+   "gold": "船",
+   "pred": "传",
+   "count": 3
+  },
+  {
+   "gold": "便",
+   "pred": "编",
+   "count": 3
+  },
+  {
+   "gold": "理",
+   "pred": "力",
+   "count": 3
+  },
+  {
+   "gold": "和",
+   "pred": "合",
+   "count": 3
+  },
+  {
+   "gold": "取",
+   "pred": "去",
+   "count": 3
+  },
+  {
+   "gold": "是",
+   "pred": "试",
+   "count": 3
+  },
+  {
+   "gold": "处",
+   "pred": "除",
+   "count": 3
+  },
+  {
+   "gold": "房",
+   "pred": "放",
+   "count": 3
+  },
+  {
+   "gold": "房",
+   "pred": "方",
+   "count": 3
+  },
+  {
+   "gold": "不",
+   "pred": "部",
+   "count": 3
+  },
+  {
+   "gold": "只",
+   "pred": "支",
+   "count": 3
+  },
+  {
+   "gold": "亦",
+   "pred": "已",
+   "count": 3
+  },
+  {
+   "gold": "尚",
+   "pred": "上",
+   "count": 3
+  },
+  {
+   "gold": "御",
+   "pred": "与",
+   "count": 3
+  },
+  {
+   "gold": "出",
+   "pred": "处",
+   "count": 3
+  },
+  {
+   "gold": "凉",
+   "pred": "量",
+   "count": 3
+  },
+  {
+   "gold": "经",
+   "pred": "精",
+   "count": 3
+  },
+  {
+   "gold": "性",
+   "pred": "行",
+   "count": 3
+  },
+  {
+   "gold": "流",
+   "pred": "刘",
+   "count": 3
+  },
+  {
+   "gold": "气",
+   "pred": "七",
+   "count": 3
+  },
+  {
+   "gold": "罚",
+   "pred": "发",
+   "count": 3
+  },
+  {
+   "gold": "已",
+   "pred": "以",
+   "count": 3
+  },
+  {
+   "gold": "省",
+   "pred": "生",
+   "count": 3
+  },
+  {
+   "gold": "钾",
+   "pred": "加",
+   "count": 3
+  },
+  {
+   "gold": "制",
+   "pred": "直",
+   "count": 3
+  },
+  {
+   "gold": "倒",
+   "pred": "到",
+   "count": 3
+  },
+  {
+   "gold": "名",
+   "pred": "明",
+   "count": 3
+  },
+  {
+   "gold": "纪",
+   "pred": "记",
+   "count": 3
+  },
+  {
+   "gold": "逾",
+   "pred": "预",
+   "count": 3
+  },
+  {
+   "gold": "及",
+   "pred": "机",
+   "count": 3
+  },
+  {
+   "gold": "监",
+   "pred": "建",
+   "count": 3
+  },
+  {
+   "gold": "终",
+   "pred": "中",
+   "count": 3
+  },
+  {
+   "gold": "数",
+   "pred": "书",
+   "count": 3
+  },
+  {
+   "gold": "季",
+   "pred": "机",
+   "count": 3
+  },
+  {
+   "gold": "河",
+   "pred": "和",
+   "count": 3
+  },
+  {
+   "gold": "中",
+   "pred": "种",
+   "count": 3
+  },
+  {
+   "gold": "隐",
+   "pred": "因",
+   "count": 3
+  },
+  {
+   "gold": "气",
+   "pred": "其",
+   "count": 3
+  },
+  {
+   "gold": "兰",
+   "pred": "蓝",
+   "count": 3
+  },
+  {
+   "gold": "心",
+   "pred": "新",
+   "count": 3
+  },
+  {
+   "gold": "力",
+   "pred": "里",
+   "count": 3
+  },
+  {
+   "gold": "市",
+   "pred": "时",
+   "count": 3
+  },
+  {
+   "gold": "引",
+   "pred": "音",
+   "count": 3
+  },
+  {
+   "gold": "去",
+   "pred": "取",
+   "count": 3
+  },
+  {
+   "gold": "十",
+   "pred": "是",
+   "count": 3
+  },
+  {
+   "gold": "小",
+   "pred": "校",
+   "count": 3
+  },
+  {
+   "gold": "送",
+   "pred": "松",
+   "count": 3
+  },
+  {
+   "gold": "明",
+   "pred": "命",
+   "count": 3
+  },
+  {
+   "gold": "柏",
+   "pred": "白",
+   "count": 3
+  },
+  {
+   "gold": "编",
+   "pred": "变",
+   "count": 3
+  },
+  {
+   "gold": "骤",
+   "pred": "周",
+   "count": 3
+  },
+  {
+   "gold": "明",
+   "pred": "名",
+   "count": 3
+  },
+  {
+   "gold": "份",
+   "pred": "分",
+   "count": 3
+  },
+  {
+   "gold": "发",
+   "pred": "法",
+   "count": 3
+  },
+  {
+   "gold": "重",
+   "pred": "种",
+   "count": 3
+  },
+  {
+   "gold": "熟",
+   "pred": "数",
+   "count": 3
+  },
+  {
+   "gold": "吗",
+   "pred": "马",
+   "count": 3
+  },
+  {
+   "gold": "供",
+   "pred": "公",
+   "count": 3
+  },
+  {
+   "gold": "砍",
+   "pred": "看",
+   "count": 3
+  },
+  {
+   "gold": "一",
+   "pred": "已",
+   "count": 3
+  },
+  {
+   "gold": "道",
+   "pred": "刀",
+   "count": 3
+  },
+  {
+   "gold": "官",
+   "pred": "管",
+   "count": 3
+  },
+  {
+   "gold": "到",
+   "pred": "道",
+   "count": 3
+  },
+  {
+   "gold": "争",
+   "pred": "正",
+   "count": 3
+  },
+  {
+   "gold": "谁",
+   "pred": "税",
+   "count": 3
+  },
+  {
+   "gold": "逆",
+   "pred": "你",
+   "count": 3
+  },
+  {
+   "gold": "不",
+   "pred": "补",
+   "count": 3
+  },
+  {
+   "gold": "者",
+   "pred": "着",
+   "count": 3
+  },
+  {
+   "gold": "青",
+   "pred": "情",
+   "count": 3
+  },
+  {
+   "gold": "梅",
+   "pred": "美",
+   "count": 3
+  },
+  {
+   "gold": "夜",
+   "pred": "也",
+   "count": 3
+  },
+  {
+   "gold": "遇",
+   "pred": "与",
+   "count": 3
+  },
+  {
+   "gold": "叶",
+   "pred": "也",
+   "count": 3
+  },
+  {
+   "gold": "入",
+   "pred": "如",
+   "count": 3
+  },
+  {
+   "gold": "气",
+   "pred": "起",
+   "count": 3
+  },
+  {
+   "gold": "那",
+   "pred": "拿",
+   "count": 3
+  },
+  {
+   "gold": "淡",
+   "pred": "蛋",
+   "count": 3
+  },
+  {
+   "gold": "却",
+   "pred": "确",
+   "count": 3
+  },
+  {
+   "gold": "惠",
+   "pred": "会",
+   "count": 3
+  },
+  {
+   "gold": "华",
+   "pred": "化",
+   "count": 3
+  },
+  {
+   "gold": "队",
+   "pred": "对",
+   "count": 3
+  },
+  {
+   "gold": "难",
+   "pred": "南",
+   "count": 3
+  },
+  {
+   "gold": "食",
+   "pred": "是",
+   "count": 3
+  },
+  {
+   "gold": "起",
+   "pred": "其",
+   "count": 3
+  },
+  {
+   "gold": "做",
+   "pred": "作",
+   "count": 3
+  },
+  {
+   "gold": "源",
+   "pred": "员",
+   "count": 2
+  },
+  {
+   "gold": "物",
+   "pred": "务",
+   "count": 2
+  },
+  {
+   "gold": "县",
+   "pred": "线",
+   "count": 2
+  },
+  {
+   "gold": "直",
+   "pred": "只",
+   "count": 2
+  },
+  {
+   "gold": "清",
+   "pred": "情",
+   "count": 2
+  },
+  {
+   "gold": "透",
+   "pred": "头",
+   "count": 2
+  },
+  {
+   "gold": "只",
+   "pred": "知",
+   "count": 2
+  },
+  {
+   "gold": "威",
+   "pred": "为",
+   "count": 2
+  },
+  {
+   "gold": "驾",
+   "pred": "加",
+   "count": 2
+  },
+  {
+   "gold": "试",
+   "pred": "是",
+   "count": 2
+  },
+  {
+   "gold": "驾",
+   "pred": "家",
+   "count": 2
+  },
+  {
+   "gold": "防",
+   "pred": "房",
+   "count": 2
+  },
+  {
+   "gold": "有",
+   "pred": "优",
+   "count": 2
+  },
+  {
+   "gold": "信",
+   "pred": "心",
+   "count": 2
+  },
+  {
+   "gold": "任",
+   "pred": "认",
+   "count": 2
+  },
+  {
+   "gold": "是",
+   "pred": "识",
+   "count": 2
+  },
+  {
+   "gold": "病",
+   "pred": "并",
+   "count": 2
+  },
+  {
+   "gold": "佳",
+   "pred": "家",
+   "count": 2
+  },
+  {
+   "gold": "胜",
+   "pred": "生",
+   "count": 2
+  },
+  {
+   "gold": "家",
+   "pred": "假",
+   "count": 2
+  },
+  {
+   "gold": "逼",
+   "pred": "壁",
+   "count": 2
+  },
+  {
+   "gold": "界",
+   "pred": "届",
+   "count": 2
+  },
+  {
+   "gold": "可",
+   "pred": "柯",
+   "count": 2
+  },
+  {
+   "gold": "资",
+   "pred": "子",
+   "count": 2
+  },
+  {
+   "gold": "董",
+   "pred": "东",
+   "count": 2
+  },
+  {
+   "gold": "地",
+   "pred": "第",
+   "count": 2
+  },
+  {
+   "gold": "销",
+   "pred": "效",
+   "count": 2
+  },
+  {
+   "gold": "假",
+   "pred": "家",
+   "count": 2
+  },
+  {
+   "gold": "卸",
+   "pred": "写",
+   "count": 2
+  },
+  {
+   "gold": "原",
+   "pred": "院",
+   "count": 2
+  },
+  {
+   "gold": "派",
+   "pred": "排",
+   "count": 2
+  },
+  {
+   "gold": "依",
+   "pred": "以",
+   "count": 2
+  },
+  {
+   "gold": "复",
+   "pred": "符",
+   "count": 2
+  },
+  {
+   "gold": "件",
+   "pred": "检",
+   "count": 2
+  },
+  {
+   "gold": "厂",
+   "pred": "场",
+   "count": 2
+  },
+  {
+   "gold": "顾",
+   "pred": "古",
+   "count": 2
+  },
+  {
+   "gold": "与",
+   "pred": "预",
+   "count": 2
+  },
+  {
+   "gold": "牌",
+   "pred": "拍",
+   "count": 2
+  },
+  {
+   "gold": "王",
+   "pred": "网",
+   "count": 2
+  },
+  {
+   "gold": "鱼",
+   "pred": "语",
+   "count": 2
+  },
+  {
+   "gold": "排",
+   "pred": "派",
+   "count": 2
+  },
+  {
+   "gold": "至",
+   "pred": "之",
+   "count": 2
+  },
+  {
+   "gold": "哇",
+   "pred": "挖",
+   "count": 2
+  },
+  {
+   "gold": "织",
+   "pred": "之",
+   "count": 2
+  },
+  {
+   "gold": "起",
+   "pred": "期",
+   "count": 2
+  },
+  {
+   "gold": "火",
+   "pred": "货",
+   "count": 2
+  },
+  {
+   "gold": "力",
+   "pred": "利",
+   "count": 2
+  },
+  {
+   "gold": "示",
+   "pred": "是",
+   "count": 2
+  },
+  {
+   "gold": "似",
+   "pred": "是",
+   "count": 2
+  },
+  {
+   "gold": "是",
+   "pred": "事",
+   "count": 2
+  },
+  {
+   "gold": "师",
+   "pred": "是",
+   "count": 2
+  },
+  {
+   "gold": "前",
+   "pred": "钱",
+   "count": 2
+  },
+  {
+   "gold": "家",
+   "pred": "加",
+   "count": 2
+  },
+  {
+   "gold": "痔",
+   "pred": "置",
+   "count": 2
+  },
+  {
+   "gold": "系",
+   "pred": "西",
+   "count": 2
+  },
+  {
+   "gold": "起",
+   "pred": "气",
+   "count": 2
+  },
+  {
+   "gold": "痘",
+   "pred": "豆",
+   "count": 2
+  },
+  {
+   "gold": "脓",
+   "pred": "农",
+   "count": 2
+  },
+  {
+   "gold": "液",
+   "pred": "业",
+   "count": 2
+  },
+  {
+   "gold": "予",
+   "pred": "于",
+   "count": 2
+  },
+  {
+   "gold": "带",
+   "pred": "代",
+   "count": 2
+  },
+  {
+   "gold": "执",
+   "pred": "之",
+   "count": 2
+  },
+  {
+   "gold": "厅",
+   "pred": "听",
+   "count": 2
+  },
+  {
+   "gold": "机",
+   "pred": "记",
+   "count": 2
+  },
+  {
+   "gold": "艺",
+   "pred": "一",
+   "count": 2
+  },
+  {
+   "gold": "不",
+   "pred": "步",
+   "count": 2
+  },
+  {
+   "gold": "六",
+   "pred": "流",
+   "count": 2
+  },
+  {
+   "gold": "管",
+   "pred": "官",
+   "count": 2
+  },
+  {
+   "gold": "又",
+   "pred": "油",
+   "count": 2
+  },
+  {
+   "gold": "火",
+   "pred": "活",
+   "count": 2
+  },
+  {
+   "gold": "洗",
+   "pred": "系",
+   "count": 2
+  },
+  {
+   "gold": "纸",
+   "pred": "至",
+   "count": 2
+  },
+  {
+   "gold": "巾",
+   "pred": "今",
+   "count": 2
+  },
+  {
+   "gold": "没",
+   "pred": "美",
+   "count": 2
+  },
+  {
+   "gold": "交",
+   "pred": "教",
+   "count": 2
+  },
+  {
+   "gold": "顾",
+   "pred": "故",
+   "count": 2
+  },
+  {
+   "gold": "璃",
+   "pred": "理",
+   "count": 2
+  },
+  {
+   "gold": "宗",
+   "pred": "总",
+   "count": 2
+  },
+  {
+   "gold": "逸",
+   "pred": "易",
+   "count": 2
+  },
+  {
+   "gold": "其",
+   "pred": "气",
+   "count": 2
+  },
+  {
+   "gold": "犹",
+   "pred": "有",
+   "count": 2
+  },
+  {
+   "gold": "借",
+   "pred": "接",
+   "count": 2
+  },
+  {
+   "gold": "质",
+   "pred": "只",
+   "count": 2
+  },
+  {
+   "gold": "晨",
+   "pred": "尘",
+   "count": 2
+  },
+  {
+   "gold": "了",
+   "pred": "乐",
+   "count": 2
+  },
+  {
+   "gold": "被",
+   "pred": "贝",
+   "count": 2
+  },
+  {
+   "gold": "哥",
+   "pred": "个",
+   "count": 2
+  },
+  {
+   "gold": "小",
+   "pred": "笑",
+   "count": 2
+  },
+  {
+   "gold": "牌",
+   "pred": "排",
+   "count": 2
+  },
+  {
+   "gold": "立",
+   "pred": "理",
+   "count": 2
+  },
+  {
+   "gold": "西",
+   "pred": "系",
+   "count": 2
+  },
+  {
+   "gold": "之",
+   "pred": "指",
+   "count": 2
+  },
+  {
+   "gold": "史",
+   "pred": "什",
+   "count": 2
+  },
+  {
+   "gold": "纸",
+   "pred": "质",
+   "count": 2
+  },
+  {
+   "gold": "须",
+   "pred": "需",
+   "count": 2
+  },
+  {
+   "gold": "栈",
+   "pred": "战",
+   "count": 2
+  },
+  {
+   "gold": "锅",
+   "pred": "过",
+   "count": 2
+  },
+  {
+   "gold": "值",
+   "pred": "制",
+   "count": 2
+  },
+  {
+   "gold": "撞",
+   "pred": "装",
+   "count": 2
+  },
+  {
+   "gold": "耳",
+   "pred": "而",
+   "count": 2
+  },
+  {
+   "gold": "结",
+   "pred": "解",
+   "count": 2
+  },
+  {
+   "gold": "步",
+   "pred": "部",
+   "count": 2
+  },
+  {
+   "gold": "书",
+   "pred": "数",
+   "count": 2
+  },
+  {
+   "gold": "半",
+   "pred": "般",
+   "count": 2
+  },
+  {
+   "gold": "士",
+   "pred": "是",
+   "count": 2
+  },
+  {
+   "gold": "饼",
+   "pred": "并",
+   "count": 2
+  },
+  {
+   "gold": "湿",
+   "pred": "时",
+   "count": 2
+  },
+  {
+   "gold": "点",
+   "pred": "店",
+   "count": 2
+  },
+  {
+   "gold": "饼",
+   "pred": "冰",
+   "count": 2
+  },
+  {
+   "gold": "品",
+   "pred": "频",
+   "count": 2
+  },
+  {
+   "gold": "州",
+   "pred": "洲",
+   "count": 2
+  },
+  {
+   "gold": "定",
+   "pred": "顶",
+   "count": 2
+  },
+  {
+   "gold": "男",
+   "pred": "难",
+   "count": 2
+  },
+  {
+   "gold": "嘟",
+   "pred": "度",
+   "count": 2
+  },
+  {
+   "gold": "七",
+   "pred": "其",
+   "count": 2
+  },
+  {
+   "gold": "这",
+   "pred": "着",
+   "count": 2
+  },
+  {
+   "gold": "丰",
+   "pred": "风",
+   "count": 2
+  },
+  {
+   "gold": "妻",
+   "pred": "起",
+   "count": 2
+  },
+  {
+   "gold": "穿",
+   "pred": "传",
+   "count": 2
+  },
+  {
+   "gold": "味",
+   "pred": "位",
+   "count": 2
+  },
+  {
+   "gold": "聘",
+   "pred": "品",
+   "count": 2
+  },
+  {
+   "gold": "客",
+   "pred": "可",
+   "count": 2
+  },
+  {
+   "gold": "月",
+   "pred": "约",
+   "count": 2
+  },
+  {
+   "gold": "租",
+   "pred": "组",
+   "count": 2
+  },
+  {
+   "gold": "顶",
+   "pred": "定",
+   "count": 2
+  },
+  {
+   "gold": "封",
+   "pred": "缝",
+   "count": 2
+  },
+  {
+   "gold": "良",
+   "pred": "亮",
+   "count": 2
+  },
+  {
+   "gold": "玉",
+   "pred": "与",
+   "count": 2
+  },
+  {
+   "gold": "基",
+   "pred": "记",
+   "count": 2
+  },
+  {
+   "gold": "德",
+   "pred": "得",
+   "count": 2
+  },
+  {
+   "gold": "使",
+   "pred": "实",
+   "count": 2
+  },
+  {
+   "gold": "时",
+   "pred": "使",
+   "count": 2
+  },
+  {
+   "gold": "糖",
+   "pred": "堂",
+   "count": 2
+  },
+  {
+   "gold": "帮",
+   "pred": "棒",
+   "count": 2
+  },
+  {
+   "gold": "痛",
+   "pred": "同",
+   "count": 2
+  },
+  {
+   "gold": "甲",
+   "pred": "驾",
+   "count": 2
+  },
+  {
+   "gold": "摸",
+   "pred": "抹",
+   "count": 2
+  },
+  {
+   "gold": "证",
+   "pred": "睁",
+   "count": 2
+  },
+  {
+   "gold": "至",
+   "pred": "只",
+   "count": 2
+  },
+  {
+   "gold": "翔",
+   "pred": "向",
+   "count": 2
+  },
+  {
+   "gold": "喻",
+   "pred": "玉",
+   "count": 2
+  },
+  {
+   "gold": "某",
+   "pred": "谋",
+   "count": 2
+  },
+  {
+   "gold": "实",
+   "pred": "式",
+   "count": 2
+  },
+  {
+   "gold": "吴",
+   "pred": "武",
+   "count": 2
+  },
+  {
+   "gold": "镇",
+   "pred": "真",
+   "count": 2
+  },
+  {
+   "gold": "桥",
+   "pred": "巧",
+   "count": 2
+  },
+  {
+   "gold": "村",
+   "pred": "存",
+   "count": 2
+  },
+  {
+   "gold": "行",
+   "pred": "型",
+   "count": 2
+  },
+  {
+   "gold": "名",
+   "pred": "命",
+   "count": 2
+  },
+  {
+   "gold": "书",
+   "pred": "树",
+   "count": 2
+  },
+  {
+   "gold": "模",
+   "pred": "牧",
+   "count": 2
+  },
+  {
+   "gold": "样",
+   "pred": "羊",
+   "count": 2
+  },
+  {
+   "gold": "值",
+   "pred": "之",
+   "count": 2
+  },
+  {
+   "gold": "及",
+   "pred": "计",
+   "count": 2
+  },
+  {
+   "gold": "都",
+   "pred": "度",
+   "count": 2
+  },
+  {
+   "gold": "症",
+   "pred": "政",
+   "count": 2
+  },
+  {
+   "gold": "念",
+   "pred": "年",
+   "count": 2
+  },
+  {
+   "gold": "事",
+   "pred": "市",
+   "count": 2
+  },
+  {
+   "gold": "流",
+   "pred": "留",
+   "count": 2
+  },
+  {
+   "gold": "图",
+   "pred": "土",
+   "count": 2
+  },
+  {
+   "gold": "情",
+   "pred": "清",
+   "count": 2
+  },
+  {
+   "gold": "横",
+   "pred": "恒",
+   "count": 2
+  },
+  {
+   "gold": "为",
+   "pred": "唯",
+   "count": 2
+  },
+  {
+   "gold": "法",
+   "pred": "发",
+   "count": 2
+  },
+  {
+   "gold": "涨",
+   "pred": "长",
+   "count": 2
+  },
+  {
+   "gold": "相",
+   "pred": "像",
+   "count": 2
+  },
+  {
+   "gold": "之",
+   "pred": "制",
+   "count": 2
+  },
+  {
+   "gold": "停",
+   "pred": "听",
+   "count": 2
+  },
+  {
+   "gold": "金",
+   "pred": "进",
+   "count": 2
+  },
+  {
+   "gold": "店",
+   "pred": "点",
+   "count": 2
+  },
+  {
+   "gold": "收",
+   "pred": "受",
+   "count": 2
+  },
+  {
+   "gold": "丙",
+   "pred": "病",
+   "count": 2
+  },
+  {
+   "gold": "方",
+   "pred": "放",
+   "count": 2
+  },
+  {
+   "gold": "殿",
+   "pred": "点",
+   "count": 2
+  },
+  {
+   "gold": "拱",
+   "pred": "功",
+   "count": 2
+  },
+  {
+   "gold": "北",
+   "pred": "被",
+   "count": 2
+  },
+  {
+   "gold": "馆",
+   "pred": "管",
+   "count": 2
+  },
+  {
+   "gold": "幅",
+   "pred": "副",
+   "count": 2
+  },
+  {
+   "gold": "利",
+   "pred": "理",
+   "count": 2
+  },
+  {
+   "gold": "雨",
+   "pred": "与",
+   "count": 2
+  },
+  {
+   "gold": "地",
+   "pred": "底",
+   "count": 2
+  },
+  {
+   "gold": "未",
+   "pred": "唯",
+   "count": 2
+  },
+  {
+   "gold": "影",
+   "pred": "应",
+   "count": 2
+  },
+  {
+   "gold": "青",
+   "pred": "轻",
+   "count": 2
+  },
+  {
+   "gold": "夜",
+   "pred": "业",
+   "count": 2
+  },
+  {
+   "gold": "庭",
+   "pred": "听",
+   "count": 2
+  },
+  {
+   "gold": "位",
+   "pred": "为",
+   "count": 2
+  },
+  {
+   "gold": "坦",
+   "pred": "滩",
+   "count": 2
+  },
+  {
+   "gold": "辨",
+   "pred": "辩",
+   "count": 2
+  },
+  {
+   "gold": "集",
+   "pred": "几",
+   "count": 2
+  },
+  {
+   "gold": "究",
+   "pred": "就",
+   "count": 2
+  },
+  {
+   "gold": "囡",
+   "pred": "男",
+   "count": 2
+  },
+  {
+   "gold": "自",
+   "pred": "子",
+   "count": 2
+  },
+  {
+   "gold": "众",
+   "pred": "中",
+   "count": 2
+  },
+  {
+   "gold": "散",
+   "pred": "三",
+   "count": 2
+  },
+  {
+   "gold": "身",
+   "pred": "神",
+   "count": 2
+  },
+  {
+   "gold": "天",
+   "pred": "甜",
+   "count": 2
+  },
+  {
+   "gold": "噶",
+   "pred": "嘎",
+   "count": 2
+  },
+  {
+   "gold": "高",
+   "pred": "稿",
+   "count": 2
+  },
+  {
+   "gold": "式",
+   "pred": "实",
+   "count": 2
+  },
+  {
+   "gold": "宵",
+   "pred": "小",
+   "count": 2
+  },
+  {
+   "gold": "价",
+   "pred": "家",
+   "count": 2
+  },
+  {
+   "gold": "是",
+   "pred": "市",
+   "count": 2
+  },
+  {
+   "gold": "金",
+   "pred": "津",
+   "count": 2
+  },
+  {
+   "gold": "有",
+   "pred": "又",
+   "count": 2
+  },
+  {
+   "gold": "唐",
+   "pred": "汤",
+   "count": 2
+  },
+  {
+   "gold": "意",
+   "pred": "义",
+   "count": 2
+  },
+  {
+   "gold": "利",
+   "pred": "里",
+   "count": 2
+  },
+  {
+   "gold": "丝",
+   "pred": "斯",
+   "count": 2
+  },
+  {
+   "gold": "扣",
+   "pred": "口",
+   "count": 2
+  },
+  {
+   "gold": "步",
+   "pred": "布",
+   "count": 2
+  },
+  {
+   "gold": "组",
+   "pred": "祖",
+   "count": 2
+  },
+  {
+   "gold": "多",
+   "pred": "夺",
+   "count": 2
+  },
+  {
+   "gold": "俗",
+   "pred": "素",
+   "count": 2
+  },
+  {
+   "gold": "代",
+   "pred": "带",
+   "count": 2
+  },
+  {
+   "gold": "词",
+   "pred": "此",
+   "count": 2
+  },
+  {
+   "gold": "无",
+   "pred": "吴",
+   "count": 2
+  },
+  {
+   "gold": "台",
+   "pred": "太",
+   "count": 2
+  },
+  {
+   "gold": "降",
+   "pred": "讲",
+   "count": 2
+  },
+  {
+   "gold": "试",
+   "pred": "使",
+   "count": 2
+  },
+  {
+   "gold": "宫",
+   "pred": "公",
+   "count": 2
+  },
+  {
+   "gold": "慢",
+   "pred": "满",
+   "count": 2
+  },
+  {
+   "gold": "洒",
+   "pred": "撒",
+   "count": 2
+  },
+  {
+   "gold": "一",
+   "pred": "意",
+   "count": 2
+  },
+  {
+   "gold": "榆",
+   "pred": "与",
+   "count": 2
+  },
+  {
+   "gold": "五",
+   "pred": "物",
+   "count": 2
+  },
+  {
+   "gold": "古",
+   "pred": "谷",
+   "count": 2
+  },
+  {
+   "gold": "二",
+   "pred": "儿",
+   "count": 2
+  },
+  {
+   "gold": "验",
+   "pred": "研",
+   "count": 2
+  },
+  {
+   "gold": "腻",
+   "pred": "你",
+   "count": 2
+  },
+  {
+   "gold": "京",
+   "pred": "精",
+   "count": 2
+  },
+  {
+   "gold": "市",
+   "pred": "是",
+   "count": 2
+  },
+  {
+   "gold": "漫",
+   "pred": "慢",
+   "count": 2
+  },
+  {
+   "gold": "连",
+   "pred": "联",
+   "count": 2
+  },
+  {
+   "gold": "味",
+   "pred": "为",
+   "count": 2
+  },
+  {
+   "gold": "前",
+   "pred": "千",
+   "count": 2
+  },
+  {
+   "gold": "机",
+   "pred": "际",
+   "count": 2
+  },
+  {
+   "gold": "椎",
+   "pred": "吹",
+   "count": 2
+  },
+  {
+   "gold": "痒",
+   "pred": "羊",
+   "count": 2
+  },
+  {
+   "gold": "左",
+   "pred": "做",
+   "count": 2
+  },
+  {
+   "gold": "底",
+   "pred": "地",
+   "count": 2
+  },
+  {
+   "gold": "拇",
+   "pred": "木",
+   "count": 2
+  },
+  {
+   "gold": "压",
+   "pred": "亚",
+   "count": 2
+  },
+  {
+   "gold": "压",
+   "pred": "呀",
+   "count": 2
+  },
+  {
+   "gold": "携",
+   "pred": "鞋",
+   "count": 2
+  },
+  {
+   "gold": "持",
+   "pred": "吃",
+   "count": 2
+  },
+  {
+   "gold": "七",
+   "pred": "期",
+   "count": 2
+  },
+  {
+   "gold": "议",
+   "pred": "义",
+   "count": 2
+  },
+  {
+   "gold": "庭",
+   "pred": "挺",
+   "count": 2
+  },
+  {
+   "gold": "质",
+   "pred": "至",
+   "count": 2
+  },
+  {
+   "gold": "永",
+   "pred": "用",
+   "count": 2
+  },
+  {
+   "gold": "其",
+   "pred": "起",
+   "count": 2
+  },
+  {
+   "gold": "沉",
+   "pred": "晨",
+   "count": 2
+  },
+  {
+   "gold": "杀",
+   "pred": "沙",
+   "count": 2
+  },
+  {
+   "gold": "傻",
+   "pred": "啥",
+   "count": 2
+  },
+  {
+   "gold": "他",
+   "pred": "踏",
+   "count": 2
+  },
+  {
+   "gold": "势",
+   "pred": "式",
+   "count": 2
+  },
+  {
+   "gold": "识",
+   "pred": "是",
+   "count": 2
+  },
+  {
+   "gold": "豆",
+   "pred": "都",
+   "count": 2
+  },
+  {
+   "gold": "集",
+   "pred": "机",
+   "count": 2
+  },
+  {
+   "gold": "抵",
+   "pred": "低",
+   "count": 2
+  },
+  {
+   "gold": "任",
+   "pred": "人",
+   "count": 2
+  },
+  {
+   "gold": "之",
+   "pred": "值",
+   "count": 2
+  },
+  {
+   "gold": "行",
+   "pred": "星",
+   "count": 2
+  },
+  {
+   "gold": "宜",
+   "pred": "一",
+   "count": 2
+  },
+  {
+   "gold": "石",
+   "pred": "事",
+   "count": 2
+  },
+  {
+   "gold": "咀",
+   "pred": "拒",
+   "count": 2
+  },
+  {
+   "gold": "嚼",
+   "pred": "绝",
+   "count": 2
+  },
+  {
+   "gold": "整",
+   "pred": "正",
+   "count": 2
+  },
+  {
+   "gold": "电",
+   "pred": "店",
+   "count": 2
+  },
+  {
+   "gold": "吻",
+   "pred": "问",
+   "count": 2
+  },
+  {
+   "gold": "正",
+   "pred": "政",
+   "count": 2
+  },
+  {
+   "gold": "级",
+   "pred": "机",
+   "count": 2
+  },
+  {
+   "gold": "件",
+   "pred": "建",
+   "count": 2
+  },
+  {
+   "gold": "取",
+   "pred": "区",
+   "count": 2
+  },
+  {
+   "gold": "核",
+   "pred": "和",
+   "count": 2
+  },
+  {
+   "gold": "签",
+   "pred": "钱",
+   "count": 2
+  },
+  {
+   "gold": "其",
+   "pred": "器",
+   "count": 2
+  },
+  {
+   "gold": "有",
+   "pred": "游",
+   "count": 2
+  },
+  {
+   "gold": "一",
+   "pred": "乙",
+   "count": 2
+  },
+  {
+   "gold": "响",
+   "pred": "向",
+   "count": 2
+  },
+  {
+   "gold": "刚",
+   "pred": "钢",
+   "count": 2
+  },
+  {
+   "gold": "式",
+   "pred": "视",
+   "count": 2
+  },
+  {
+   "gold": "迪",
+   "pred": "地",
+   "count": 2
+  },
+  {
+   "gold": "月",
+   "pred": "悦",
+   "count": 2
+  },
+  {
+   "gold": "战",
+   "pred": "展",
+   "count": 2
+  },
+  {
+   "gold": "性",
+   "pred": "型",
+   "count": 2
+  },
+  {
+   "gold": "一",
+   "pred": "议",
+   "count": 2
+  },
+  {
+   "gold": "星",
+   "pred": "性",
+   "count": 2
+  },
+  {
+   "gold": "才",
+   "pred": "菜",
+   "count": 2
+  },
+  {
+   "gold": "有",
+   "pred": "油",
+   "count": 2
+  },
+  {
+   "gold": "石",
+   "pred": "时",
+   "count": 2
+  },
+  {
+   "gold": "透",
+   "pred": "投",
+   "count": 2
+  },
+  {
+   "gold": "针",
+   "pred": "镇",
+   "count": 2
+  },
+  {
+   "gold": "丸",
+   "pred": "碗",
+   "count": 2
+  },
+  {
+   "gold": "黏",
+   "pred": "粘",
+   "count": 2
+  },
+  {
+   "gold": "撞",
+   "pred": "壮",
+   "count": 2
+  },
+  {
+   "gold": "要",
+   "pred": "药",
+   "count": 2
+  },
+  {
+   "gold": "刺",
+   "pred": "此",
+   "count": 2
+  },
+  {
+   "gold": "南",
+   "pred": "喃",
+   "count": 2
+  },
+  {
+   "gold": "防",
+   "pred": "放",
+   "count": 2
+  },
+  {
+   "gold": "针",
+   "pred": "真",
+   "count": 2
+  },
+  {
+   "gold": "变",
+   "pred": "边",
+   "count": 2
+  },
+  {
+   "gold": "迷",
+   "pred": "米",
+   "count": 2
+  },
+  {
+   "gold": "胃",
+   "pred": "为",
+   "count": 2
+  },
+  {
+   "gold": "呀",
+   "pred": "雅",
+   "count": 2
+  },
+  {
+   "gold": "形",
+   "pred": "星",
+   "count": 2
+  },
+  {
+   "gold": "字",
+   "pred": "自",
+   "count": 2
+  },
+  {
+   "gold": "号",
+   "pred": "好",
+   "count": 2
+  },
+  {
+   "gold": "和",
+   "pred": "何",
+   "count": 2
+  },
+  {
+   "gold": "封",
+   "pred": "风",
+   "count": 2
+  },
+  {
+   "gold": "字",
+   "pred": "子",
+   "count": 2
+  },
+  {
+   "gold": "太",
+   "pred": "泰",
+   "count": 2
+  },
+  {
+   "gold": "少",
+   "pred": "烧",
+   "count": 2
+  },
+  {
+   "gold": "哥",
+   "pred": "格",
+   "count": 2
+  },
+  {
+   "gold": "上",
+   "pred": "伤",
+   "count": 2
+  },
+  {
+   "gold": "奔",
+   "pred": "本",
+   "count": 2
+  },
+  {
+   "gold": "神",
+   "pred": "深",
+   "count": 2
+  },
+  {
+   "gold": "现",
+   "pred": "线",
+   "count": 2
+  },
+  {
+   "gold": "服",
+   "pred": "府",
+   "count": 2
+  },
+  {
+   "gold": "企",
+   "pred": "弃",
+   "count": 2
+  },
+  {
+   "gold": "月",
+   "pred": "越",
+   "count": 2
+  },
+  {
+   "gold": "根",
+   "pred": "跟",
+   "count": 2
+  },
+  {
+   "gold": "袁",
+   "pred": "员",
+   "count": 2
+  },
+  {
+   "gold": "一",
+   "pred": "移",
+   "count": 2
+  },
+  {
+   "gold": "亦",
+   "pred": "一",
+   "count": 2
+  },
+  {
+   "gold": "于",
+   "pred": "鱼",
+   "count": 2
+  },
+  {
+   "gold": "星",
+   "pred": "形",
+   "count": 2
+  },
+  {
+   "gold": "悄",
+   "pred": "瞧",
+   "count": 2
+  },
+  {
+   "gold": "者",
+   "pred": "这",
+   "count": 2
+  },
+  {
+   "gold": "有",
+   "pred": "友",
+   "count": 2
+  },
+  {
+   "gold": "洪",
+   "pred": "红",
+   "count": 2
+  },
+  {
+   "gold": "并",
+   "pred": "冰",
+   "count": 2
+  },
+  {
+   "gold": "楚",
+   "pred": "出",
+   "count": 2
+  },
+  {
+   "gold": "言",
+   "pred": "研",
+   "count": 2
+  },
+  {
+   "gold": "失",
+   "pred": "实",
+   "count": 2
+  },
+  {
+   "gold": "离",
+   "pred": "立",
+   "count": 2
+  },
+  {
+   "gold": "到",
+   "pred": "倒",
+   "count": 2
+  },
+  {
+   "gold": "显",
+   "pred": "现",
+   "count": 2
+  },
+  {
+   "gold": "体",
+   "pred": "提",
+   "count": 2
+  },
+  {
+   "gold": "晓",
+   "pred": "小",
+   "count": 2
+  },
+  {
+   "gold": "禁",
+   "pred": "紧",
+   "count": 2
+  },
+  {
+   "gold": "鱼",
+   "pred": "于",
+   "count": 2
+  },
+  {
+   "gold": "食",
+   "pred": "失",
+   "count": 2
+  },
+  {
+   "gold": "施",
+   "pred": "实",
+   "count": 2
+  },
+  {
+   "gold": "秦",
+   "pred": "亲",
+   "count": 2
+  },
+  {
+   "gold": "粑",
+   "pred": "爸",
+   "count": 2
+  },
+  {
+   "gold": "粒",
+   "pred": "里",
+   "count": 2
+  },
+  {
+   "gold": "订",
+   "pred": "定",
+   "count": 2
+  },
+  {
+   "gold": "个",
+   "pred": "哥",
+   "count": 2
+  },
+  {
+   "gold": "瞅",
+   "pred": "抽",
+   "count": 2
+  },
+  {
+   "gold": "件",
+   "pred": "健",
+   "count": 2
+  },
+  {
+   "gold": "续",
+   "pred": "需",
+   "count": 2
+  },
+  {
+   "gold": "布",
+   "pred": "不",
+   "count": 2
+  },
+  {
+   "gold": "坨",
+   "pred": "妥",
+   "count": 2
+  },
+  {
+   "gold": "刀",
+   "pred": "倒",
+   "count": 2
+  },
+  {
+   "gold": "保",
+   "pred": "报",
+   "count": 2
+  },
+  {
+   "gold": "休",
+   "pred": "修",
+   "count": 2
+  },
+  {
+   "gold": "更",
+   "pred": "耕",
+   "count": 2
+  },
+  {
+   "gold": "废",
+   "pred": "沸",
+   "count": 2
+  },
+  {
+   "gold": "杨",
+   "pred": "洋",
+   "count": 1
+  },
+  {
+   "gold": "苹",
+   "pred": "平",
+   "count": 1
+  },
+  {
+   "gold": "已",
+   "pred": "亦",
+   "count": 1
+  },
+  {
+   "gold": "碧",
+   "pred": "避",
+   "count": 1
+  },
+  {
+   "gold": "陕",
+   "pred": "山",
+   "count": 1
+  },
+  {
+   "gold": "柞",
+   "pred": "扎",
+   "count": 1
+  },
+  {
+   "gold": "接",
+   "pred": "借",
+   "count": 1
+  },
+  {
+   "gold": "凌",
+   "pred": "另",
+   "count": 1
+  },
+  {
+   "gold": "耸",
+   "pred": "送",
+   "count": 1
+  },
+  {
+   "gold": "居",
+   "pred": "举",
+   "count": 1
+  },
+  {
+   "gold": "积",
+   "pred": "几",
+   "count": 1
+  },
+  {
+   "gold": "急",
+   "pred": "际",
+   "count": 1
+  },
+  {
+   "gold": "义",
+   "pred": "毅",
+   "count": 1
+  },
+  {
+   "gold": "利",
+   "pred": "例",
+   "count": 1
+  },
+  {
+   "gold": "观",
+   "pred": "关",
+   "count": 1
+  },
+  {
+   "gold": "营",
+   "pred": "盈",
+   "count": 1
+  },
+  {
+   "gold": "鳍",
+   "pred": "其",
+   "count": 1
+  },
+  {
+   "gold": "腹",
+   "pred": "夫",
+   "count": 1
+  },
+  {
+   "gold": "鳍",
+   "pred": "妻",
+   "count": 1
+  },
+  {
+   "gold": "呈",
+   "pred": "成",
+   "count": 1
+  },
+  {
+   "gold": "弧",
+   "pred": "呼",
+   "count": 1
+  },
+  {
+   "gold": "形",
+   "pred": "型",
+   "count": 1
+  },
+  {
+   "gold": "节",
+   "pred": "姐",
+   "count": 1
+  },
+  {
+   "gold": "敏",
+   "pred": "民",
+   "count": 1
+  },
+  {
+   "gold": "斌",
+   "pred": "宾",
+   "count": 1
+  },
+  {
+   "gold": "谊",
+   "pred": "一",
+   "count": 1
+  },
+  {
+   "gold": "答",
+   "pred": "达",
+   "count": 1
+  },
+  {
+   "gold": "式",
+   "pred": "事",
+   "count": 1
+  },
+  {
+   "gold": "首",
+   "pred": "收",
+   "count": 1
+  },
+  {
+   "gold": "律",
+   "pred": "氯",
+   "count": 1
+  },
+  {
+   "gold": "按",
+   "pred": "暗",
+   "count": 1
+  },
+  {
+   "gold": "迅",
+   "pred": "逊",
+   "count": 1
+  },
+  {
+   "gold": "锐",
+   "pred": "瑞",
+   "count": 1
+  },
+  {
+   "gold": "喷",
+   "pred": "盆",
+   "count": 1
+  },
+  {
+   "gold": "雾",
+   "pred": "污",
+   "count": 1
+  },
+  {
+   "gold": "精",
+   "pred": "警",
+   "count": 1
+  },
+  {
+   "gold": "仿",
+   "pred": "方",
+   "count": 1
+  },
+  {
+   "gold": "据",
+   "pred": "居",
+   "count": 1
+  },
+  {
+   "gold": "汽",
+   "pred": "其",
+   "count": 1
+  },
+  {
+   "gold": "讲",
+   "pred": "将",
+   "count": 1
+  },
+  {
+   "gold": "渗",
+   "pred": "深",
+   "count": 1
+  },
+  {
+   "gold": "驶",
+   "pred": "释",
+   "count": 1
+  },
+  {
+   "gold": "巨",
+   "pred": "据",
+   "count": 1
+  },
+  {
+   "gold": "幅",
+   "pred": "富",
+   "count": 1
+  },
+  {
+   "gold": "乘",
+   "pred": "城",
+   "count": 1
+  },
+  {
+   "gold": "试",
+   "pred": "市",
+   "count": 1
+  },
+  {
+   "gold": "泄",
+   "pred": "懈",
+   "count": 1
+  },
+  {
+   "gold": "移",
+   "pred": "一",
+   "count": 1
+  },
+  {
+   "gold": "微",
+   "pred": "卫",
+   "count": 1
+  },
+  {
+   "gold": "雾",
+   "pred": "屋",
+   "count": 1
+  },
+  {
+   "gold": "使",
+   "pred": "势",
+   "count": 1
+  },
+  {
+   "gold": "命",
+   "pred": "名",
+   "count": 1
+  },
+  {
+   "gold": "向",
+   "pred": "象",
+   "count": 1
+  },
+  {
+   "gold": "车",
+   "pred": "彻",
+   "count": 1
+  },
+  {
+   "gold": "通",
+   "pred": "桶",
+   "count": 1
+  },
+  {
+   "gold": "使",
+   "pred": "式",
+   "count": 1
+  },
+  {
+   "gold": "揽",
+   "pred": "蓝",
+   "count": 1
+  },
+  {
+   "gold": "行",
+   "pred": "形",
+   "count": 1
+  },
+  {
+   "gold": "驶",
+   "pred": "式",
+   "count": 1
+  },
+  {
+   "gold": "岖",
+   "pred": "驱",
+   "count": 1
+  },
+  {
+   "gold": "进",
+   "pred": "谨",
+   "count": 1
+  },
+  {
+   "gold": "深",
+   "pred": "慎",
+   "count": 1
+  },
+  {
+   "gold": "费",
+   "pred": "废",
+   "count": 1
+  },
+  {
+   "gold": "转",
+   "pred": "专",
+   "count": 1
+  },
+  {
+   "gold": "籍",
+   "pred": "机",
+   "count": 1
+  },
+  {
+   "gold": "政",
+   "pred": "正",
+   "count": 1
+  },
+  {
+   "gold": "关",
+   "pred": "官",
+   "count": 1
+  },
+  {
+   "gold": "临",
+   "pred": "林",
+   "count": 1
+  },
+  {
+   "gold": "经",
+   "pred": "京",
+   "count": 1
+  },
+  {
+   "gold": "书",
+   "pred": "束",
+   "count": 1
+  },
+  {
+   "gold": "检",
+   "pred": "建",
+   "count": 1
+  },
+  {
+   "gold": "试",
+   "pred": "失",
+   "count": 1
+  },
+  {
+   "gold": "备",
+   "pred": "背",
+   "count": 1
+  },
+  {
+   "gold": "未",
+   "pred": "伪",
+   "count": 1
+  },
+  {
+   "gold": "只",
+   "pred": "值",
+   "count": 1
+  },
+  {
+   "gold": "剩",
+   "pred": "生",
+   "count": 1
+  },
+  {
+   "gold": "补",
+   "pred": "不",
+   "count": 1
+  },
+  {
+   "gold": "之",
+   "pred": "置",
+   "count": 1
+  },
+  {
+   "gold": "层",
+   "pred": "曾",
+   "count": 1
+  },
+  {
+   "gold": "解",
+   "pred": "接",
+   "count": 1
+  },
+  {
+   "gold": "除",
+   "pred": "触",
+   "count": 1
+  },
+  {
+   "gold": "据",
+   "pred": "剧",
+   "count": 1
+  },
+  {
+   "gold": "归",
+   "pred": "规",
+   "count": 1
+  },
+  {
+   "gold": "责",
+   "pred": "则",
+   "count": 1
+  },
+  {
+   "gold": "由",
+   "pred": "友",
+   "count": 1
+  },
+  {
+   "gold": "遏",
+   "pred": "恶",
+   "count": 1
+  },
+  {
+   "gold": "嗣",
+   "pred": "四",
+   "count": 1
+  },
+  {
+   "gold": "源",
+   "pred": "院",
+   "count": 1
+  },
+  {
+   "gold": "足",
+   "pred": "祖",
+   "count": 1
+  },
+  {
+   "gold": "跗",
+   "pred": "父",
+   "count": 1
+  },
+  {
+   "gold": "节",
+   "pred": "接",
+   "count": 1
+  },
+  {
+   "gold": "毛",
+   "pred": "矛",
+   "count": 1
+  },
+  {
+   "gold": "校",
+   "pred": "较",
+   "count": 1
+  },
+  {
+   "gold": "验",
+   "pred": "盐",
+   "count": 1
+  },
+  {
+   "gold": "合",
+   "pred": "荷",
+   "count": 1
+  },
+  {
+   "gold": "被",
+   "pred": "倍",
+   "count": 1
+  },
+  {
+   "gold": "检",
+   "pred": "间",
+   "count": 1
+  },
+  {
+   "gold": "霍",
+   "pred": "或",
+   "count": 1
+  },
+  {
+   "gold": "随",
+   "pred": "虽",
+   "count": 1
+  },
+  {
+   "gold": "誓",
+   "pred": "是",
+   "count": 1
+  },
+  {
+   "gold": "敌",
+   "pred": "弟",
+   "count": 1
+  },
+  {
+   "gold": "间",
+   "pred": "件",
+   "count": 1
+  },
+  {
+   "gold": "罢",
+   "pred": "八",
+   "count": 1
+  },
+  {
+   "gold": "景",
+   "pred": "荆",
+   "count": 1
+  },
+  {
+   "gold": "舟",
+   "pred": "州",
+   "count": 1
+  },
+  {
+   "gold": "舍",
+   "pred": "社",
+   "count": 1
+  },
+  {
+   "gold": "季",
+   "pred": "及",
+   "count": 1
+  },
+  {
+   "gold": "区",
+   "pred": "趣",
+   "count": 1
+  },
+  {
+   "gold": "万",
+   "pred": "晚",
+   "count": 1
+  },
+  {
+   "gold": "洞",
+   "pred": "冻",
+   "count": 1
+  },
+  {
+   "gold": "岩",
+   "pred": "演",
+   "count": 1
+  },
+  {
+   "gold": "溢",
+   "pred": "衣",
+   "count": 1
+  },
+  {
+   "gold": "因",
+   "pred": "引",
+   "count": 1
+  },
+  {
+   "gold": "爷",
+   "pred": "页",
+   "count": 1
+  },
+  {
+   "gold": "正",
+   "pred": "郑",
+   "count": 1
+  },
+  {
+   "gold": "碑",
+   "pred": "被",
+   "count": 1
+  },
+  {
+   "gold": "雌",
+   "pred": "词",
+   "count": 1
+  },
+  {
+   "gold": "伏",
+   "pred": "福",
+   "count": 1
+  },
+  {
+   "gold": "天",
+   "pred": "田",
+   "count": 1
+  },
+  {
+   "gold": "无",
+   "pred": "误",
+   "count": 1
+  },
+  {
+   "gold": "节",
+   "pred": "解",
+   "count": 1
+  },
+  {
+   "gold": "幼",
+   "pred": "有",
+   "count": 1
+  },
+  {
+   "gold": "眼",
+   "pred": "验",
+   "count": 1
+  },
+  {
+   "gold": "是",
+   "pred": "式",
+   "count": 1
+  },
+  {
+   "gold": "刚",
+   "pred": "岗",
+   "count": 1
+  },
+  {
+   "gold": "版",
+   "pred": "半",
+   "count": 1
+  },
+  {
+   "gold": "所",
+   "pred": "索",
+   "count": 1
+  },
+  {
+   "gold": "石",
+   "pred": "士",
+   "count": 1
+  },
+  {
+   "gold": "像",
+   "pred": "相",
+   "count": 1
+  },
+  {
+   "gold": "向",
+   "pred": "香",
+   "count": 1
+  },
+  {
+   "gold": "背",
+   "pred": "辈",
+   "count": 1
+  },
+  {
+   "gold": "郡",
+   "pred": "君",
+   "count": 1
+  },
+  {
+   "gold": "当",
+   "pred": "党",
+   "count": 1
+  },
+  {
+   "gold": "户",
+   "pred": "护",
+   "count": 1
+  },
+  {
+   "gold": "蕊",
+   "pred": "瑞",
+   "count": 1
+  },
+  {
+   "gold": "儿",
+   "pred": "尔",
+   "count": 1
+  },
+  {
+   "gold": "受",
+   "pred": "守",
+   "count": 1
+  },
+  {
+   "gold": "司",
+   "pred": "死",
+   "count": 1
+  },
+  {
+   "gold": "悔",
+   "pred": "会",
+   "count": 1
+  },
+  {
+   "gold": "方",
+   "pred": "房",
+   "count": 1
+  },
+  {
+   "gold": "蔡",
+   "pred": "财",
+   "count": 1
+  },
+  {
+   "gold": "府",
+   "pred": "附",
+   "count": 1
+  },
+  {
+   "gold": "景",
+   "pred": "惊",
+   "count": 1
+  },
+  {
+   "gold": "捕",
+   "pred": "布",
+   "count": 1
+  },
+  {
+   "gold": "兔",
+   "pred": "图",
+   "count": 1
+  },
+  {
+   "gold": "先",
+   "pred": "鲜",
+   "count": 1
+  },
+  {
+   "gold": "实",
+   "pred": "事",
+   "count": 1
+  },
+  {
+   "gold": "司",
+   "pred": "私",
+   "count": 1
+  },
+  {
+   "gold": "宥",
+   "pred": "有",
+   "count": 1
+  },
+  {
+   "gold": "言",
+   "pred": "颜",
+   "count": 1
+  },
+  {
+   "gold": "岂",
+   "pred": "棋",
+   "count": 1
+  },
+  {
+   "gold": "寻",
+   "pred": "询",
+   "count": 1
+  },
+  {
+   "gold": "需",
+   "pred": "许",
+   "count": 1
+  },
+  {
+   "gold": "提",
+   "pred": "地",
+   "count": 1
+  },
+  {
+   "gold": "蒙",
+   "pred": "盟",
+   "count": 1
+  },
+  {
+   "gold": "需",
+   "pred": "徐",
+   "count": 1
+  },
+  {
+   "gold": "讼",
+   "pred": "嵩",
+   "count": 1
+  },
+  {
+   "gold": "回",
+   "pred": "毁",
+   "count": 1
+  },
+  {
+   "gold": "封",
+   "pred": "冯",
+   "count": 1
+  },
+  {
+   "gold": "父",
+   "pred": "傅",
+   "count": 1
+  },
+  {
+   "gold": "捎",
+   "pred": "少",
+   "count": 1
+  },
+  {
+   "gold": "素",
+   "pred": "速",
+   "count": 1
+  },
+  {
+   "gold": "征",
+   "pred": "症",
+   "count": 1
+  },
+  {
+   "gold": "贻",
+   "pred": "疫",
+   "count": 1
+  },
+  {
+   "gold": "需",
+   "pred": "须",
+   "count": 1
+  },
+  {
+   "gold": "脂",
+   "pred": "质",
+   "count": 1
+  },
+  {
+   "gold": "镜",
+   "pred": "景",
+   "count": 1
+  },
+  {
+   "gold": "是",
+   "pred": "室",
+   "count": 1
+  },
+  {
+   "gold": "楚",
+   "pred": "除",
+   "count": 1
+  },
+  {
+   "gold": "膜",
+   "pred": "莫",
+   "count": 1
+  },
+  {
+   "gold": "挤",
+   "pred": "机",
+   "count": 1
+  },
+  {
+   "gold": "美",
+   "pred": "酶",
+   "count": 1
+  },
+  {
+   "gold": "托",
+   "pred": "脱",
+   "count": 1
+  },
+  {
+   "gold": "洛",
+   "pred": "螺",
+   "count": 1
+  },
+  {
+   "gold": "尔",
+   "pred": "而",
+   "count": 1
+  },
+  {
+   "gold": "治",
+   "pred": "指",
+   "count": 1
+  },
+  {
+   "gold": "脱",
+   "pred": "托",
+   "count": 1
+  },
+  {
+   "gold": "凝",
+   "pred": "宁",
+   "count": 1
+  },
+  {
+   "gold": "溶",
+   "pred": "容",
+   "count": 1
+  },
+  {
+   "gold": "可",
+   "pred": "渴",
+   "count": 1
+  },
+  {
+   "gold": "往",
+   "pred": "望",
+   "count": 1
+  },
+  {
+   "gold": "蹬",
+   "pred": "等",
+   "count": 1
+  },
+  {
+   "gold": "黄",
+   "pred": "荒",
+   "count": 1
+  },
+  {
+   "gold": "肌",
+   "pred": "记",
+   "count": 1
+  },
+  {
+   "gold": "伴",
+   "pred": "斑",
+   "count": 1
+  },
+  {
+   "gold": "吸",
+   "pred": "系",
+   "count": 1
+  },
+  {
+   "gold": "鼻",
+   "pred": "比",
+   "count": 1
+  },
+  {
+   "gold": "涕",
+   "pred": "替",
+   "count": 1
+  },
+  {
+   "gold": "攒",
+   "pred": "咱",
+   "count": 1
+  },
+  {
+   "gold": "钱",
+   "pred": "签",
+   "count": 1
+  },
+  {
+   "gold": "职",
+   "pred": "植",
+   "count": 1
+  },
+  {
+   "gold": "沙",
+   "pred": "莎",
+   "count": 1
+  },
+  {
+   "gold": "玩",
+   "pred": "完",
+   "count": 1
+  },
+  {
+   "gold": "币",
+   "pred": "笔",
+   "count": 1
+  },
+  {
+   "gold": "救",
+   "pred": "揪",
+   "count": 1
+  },
+  {
+   "gold": "助",
+   "pred": "住",
+   "count": 1
+  },
+  {
+   "gold": "境",
+   "pred": "惊",
+   "count": 1
+  },
+  {
+   "gold": "舒",
+   "pred": "竖",
+   "count": 1
+  },
+  {
+   "gold": "淇",
+   "pred": "起",
+   "count": 1
+  },
+  {
+   "gold": "镜",
+   "pred": "睛",
+   "count": 1
+  },
+  {
+   "gold": "违",
+   "pred": "为",
+   "count": 1
+  },
+  {
+   "gold": "军",
+   "pred": "峻",
+   "count": 1
+  },
+  {
+   "gold": "令",
+   "pred": "龄",
+   "count": 1
+  },
+  {
+   "gold": "救",
+   "pred": "九",
+   "count": 1
+  },
+  {
+   "gold": "殷",
+   "pred": "引",
+   "count": 1
+  },
+  {
+   "gold": "叔",
+   "pred": "术",
+   "count": 1
+  },
+  {
+   "gold": "筋",
+   "pred": "紧",
+   "count": 1
+  },
+  {
+   "gold": "骨",
+   "pred": "固",
+   "count": 1
+  },
+  {
+   "gold": "尽",
+   "pred": "近",
+   "count": 1
+  },
+  {
+   "gold": "职",
+   "pred": "之",
+   "count": 1
+  },
+  {
+   "gold": "奇",
+   "pred": "旗",
+   "count": 1
+  },
+  {
+   "gold": "侠",
+   "pred": "下",
+   "count": 1
+  },
+  {
+   "gold": "净",
+   "pred": "境",
+   "count": 1
+  },
+  {
+   "gold": "崽",
+   "pred": "哉",
+   "count": 1
+  },
+  {
+   "gold": "闹",
+   "pred": "脑",
+   "count": 1
+  },
+  {
+   "gold": "省",
+   "pred": "声",
+   "count": 1
+  },
+  {
+   "gold": "国",
+   "pred": "过",
+   "count": 1
+  },
+  {
+   "gold": "夜",
+   "pred": "液",
+   "count": 1
+  },
+  {
+   "gold": "等",
+   "pred": "登",
+   "count": 1
+  },
+  {
+   "gold": "沫",
+   "pred": "墨",
+   "count": 1
+  },
+  {
+   "gold": "姜",
+   "pred": "江",
+   "count": 1
+  },
+  {
+   "gold": "惨",
+   "pred": "参",
+   "count": 1
+  },
+  {
+   "gold": "接",
+   "pred": "解",
+   "count": 1
+  },
+  {
+   "gold": "葬",
+   "pred": "脏",
+   "count": 1
+  },
+  {
+   "gold": "岗",
+   "pred": "缸",
+   "count": 1
+  },
+  {
+   "gold": "陆",
+   "pred": "路",
+   "count": 1
+  },
+  {
+   "gold": "坚",
+   "pred": "兼",
+   "count": 1
+  },
+  {
+   "gold": "固",
+   "pred": "顾",
+   "count": 1
+  },
+  {
+   "gold": "卫",
+   "pred": "威",
+   "count": 1
+  },
+  {
+   "gold": "微",
+   "pred": "畏",
+   "count": 1
+  },
+  {
+   "gold": "微",
+   "pred": "唯",
+   "count": 1
+  },
+  {
+   "gold": "意",
+   "pred": "宜",
+   "count": 1
+  },
+  {
+   "gold": "凡",
+   "pred": "泛",
+   "count": 1
+  },
+  {
+   "gold": "绅",
+   "pred": "神",
+   "count": 1
+  },
+  {
+   "gold": "冰",
+   "pred": "并",
+   "count": 1
+  },
+  {
+   "gold": "慕",
+   "pred": "目",
+   "count": 1
+  },
+  {
+   "gold": "汐",
+   "pred": "吸",
+   "count": 1
+  },
+  {
+   "gold": "炎",
+   "pred": "眼",
+   "count": 1
+  },
+  {
+   "gold": "弑",
+   "pred": "式",
+   "count": 1
+  },
+  {
+   "gold": "魂",
+   "pred": "混",
+   "count": 1
+  },
+  {
+   "gold": "剑",
+   "pred": "剪",
+   "count": 1
+  },
+  {
+   "gold": "气",
+   "pred": "岂",
+   "count": 1
+  },
+  {
+   "gold": "阳",
+   "pred": "氧",
+   "count": 1
+  },
+  {
+   "gold": "亿",
+   "pred": "一",
+   "count": 1
+  },
+  {
+   "gold": "叶",
+   "pred": "夜",
+   "count": 1
+  },
+  {
+   "gold": "枕",
+   "pred": "真",
+   "count": 1
+  },
+  {
+   "gold": "巾",
+   "pred": "金",
+   "count": 1
+  },
+  {
+   "gold": "垫",
+   "pred": "点",
+   "count": 1
+  },
+  {
+   "gold": "扬",
+   "pred": "阳",
+   "count": 1
+  },
+  {
+   "gold": "巡",
+   "pred": "讯",
+   "count": 1
+  },
+  {
+   "gold": "亦",
+   "pred": "医",
+   "count": 1
+  },
+  {
+   "gold": "鱼",
+   "pred": "娱",
+   "count": 1
+  },
+  {
+   "gold": "龙",
+   "pred": "笼",
+   "count": 1
+  },
+  {
+   "gold": "爪",
+   "pred": "罩",
+   "count": 1
+  },
+  {
+   "gold": "霓",
+   "pred": "你",
+   "count": 1
+  },
+  {
+   "gold": "娜",
+   "pred": "拿",
+   "count": 1
+  },
+  {
+   "gold": "熏",
+   "pred": "训",
+   "count": 1
+  },
+  {
+   "gold": "服",
+   "pred": "副",
+   "count": 1
+  },
+  {
+   "gold": "族",
+   "pred": "足",
+   "count": 1
+  },
+  {
+   "gold": "骗",
+   "pred": "片",
+   "count": 1
+  },
+  {
+   "gold": "棉",
+   "pred": "面",
+   "count": 1
+  },
+  {
+   "gold": "位",
+   "pred": "未",
+   "count": 1
+  },
+  {
+   "gold": "置",
+   "pred": "指",
+   "count": 1
+  },
+  {
+   "gold": "空",
+   "pred": "控",
+   "count": 1
+  },
+  {
+   "gold": "腹",
+   "pred": "伏",
+   "count": 1
+  },
+  {
+   "gold": "获",
+   "pred": "火",
+   "count": 1
+  },
+  {
+   "gold": "是",
+   "pred": "士",
+   "count": 1
+  },
+  {
+   "gold": "镇",
+   "pred": "振",
+   "count": 1
+  },
+  {
+   "gold": "辻",
+   "pred": "是",
+   "count": 1
+  },
+  {
+   "gold": "到",
+   "pred": "岛",
+   "count": 1
+  },
+  {
+   "gold": "职",
+   "pred": "执",
+   "count": 1
+  },
+  {
+   "gold": "星",
+   "pred": "幸",
+   "count": 1
+  },
+  {
+   "gold": "仔",
+   "pred": "在",
+   "count": 1
+  },
+  {
+   "gold": "遇",
+   "pred": "于",
+   "count": 1
+  },
+  {
+   "gold": "沃",
+   "pred": "我",
+   "count": 1
+  },
+  {
+   "gold": "敌",
+   "pred": "低",
+   "count": 1
+  },
+  {
+   "gold": "可",
+   "pred": "客",
+   "count": 1
+  },
+  {
+   "gold": "撒",
+   "pred": "萨",
+   "count": 1
+  },
+  {
+   "gold": "味",
+   "pred": "谓",
+   "count": 1
+  },
+  {
+   "gold": "埋",
+   "pred": "卖",
+   "count": 1
+  },
+  {
+   "gold": "父",
+   "pred": "肤",
+   "count": 1
+  },
+  {
+   "gold": "羊",
+   "pred": "样",
+   "count": 1
+  },
+  {
+   "gold": "朋",
+   "pred": "篷",
+   "count": 1
+  },
+  {
+   "gold": "驰",
+   "pred": "吃",
+   "count": 1
+  },
+  {
+   "gold": "诱",
+   "pred": "有",
+   "count": 1
+  },
+  {
+   "gold": "各",
+   "pred": "割",
+   "count": 1
+  },
+  {
+   "gold": "识",
+   "pred": "示",
+   "count": 1
+  },
+  {
+   "gold": "集",
+   "pred": "己",
+   "count": 1
+  },
+  {
+   "gold": "驾",
+   "pred": "甲",
+   "count": 1
+  },
+  {
+   "gold": "海",
+   "pred": "还",
+   "count": 1
+  },
+  {
+   "gold": "是",
+   "pred": "适",
+   "count": 1
+  },
+  {
+   "gold": "奇",
+   "pred": "技",
+   "count": 1
+  },
+  {
+   "gold": "数",
+   "pred": "术",
+   "count": 1
+  },
+  {
+   "gold": "成",
+   "pred": "称",
+   "count": 1
+  },
+  {
+   "gold": "把",
+   "pred": "巴",
+   "count": 1
+  },
+  {
+   "gold": "址",
+   "pred": "支",
+   "count": 1
+  },
+  {
+   "gold": "赋",
+   "pred": "付",
+   "count": 1
+  },
+  {
+   "gold": "键",
+   "pred": "剑",
+   "count": 1
+  },
+  {
+   "gold": "敲",
+   "pred": "桥",
+   "count": 1
+  },
+  {
+   "gold": "象",
+   "pred": "像",
+   "count": 1
+  },
+  {
+   "gold": "呗",
+   "pred": "杯",
+   "count": 1
+  },
+  {
+   "gold": "差",
+   "pred": "插",
+   "count": 1
+  },
+  {
+   "gold": "触",
+   "pred": "处",
+   "count": 1
+  },
+  {
+   "gold": "刻",
+   "pred": "可",
+   "count": 1
+  },
+  {
+   "gold": "意",
+   "pred": "以",
+   "count": 1
+  },
+  {
+   "gold": "制",
+   "pred": "指",
+   "count": 1
+  },
+  {
+   "gold": "洗",
+   "pred": "昔",
+   "count": 1
+  },
+  {
+   "gold": "不",
+   "pred": "布",
+   "count": 1
+  },
+  {
+   "gold": "中",
+   "pred": "重",
+   "count": 1
+  },
+  {
+   "gold": "官",
+   "pred": "冠",
+   "count": 1
+  },
+  {
+   "gold": "旧",
+   "pred": "就",
+   "count": 1
+  },
+  {
+   "gold": "争",
+   "pred": "政",
+   "count": 1
+  },
+  {
+   "gold": "搏",
+   "pred": "博",
+   "count": 1
+  },
+  {
+   "gold": "硒",
+   "pred": "吸",
+   "count": 1
+  },
+  {
+   "gold": "时",
+   "pred": "十",
+   "count": 1
+  },
+  {
+   "gold": "谊",
+   "pred": "意",
+   "count": 1
+  },
+  {
+   "gold": "机",
+   "pred": "即",
+   "count": 1
+  },
+  {
+   "gold": "奇",
+   "pred": "其",
+   "count": 1
+  },
+  {
+   "gold": "薄",
+   "pred": "包",
+   "count": 1
+  },
+  {
+   "gold": "暂",
+   "pred": "咱",
+   "count": 1
+  },
+  {
+   "gold": "震",
+   "pred": "振",
+   "count": 1
+  },
+  {
+   "gold": "仙",
+   "pred": "鲜",
+   "count": 1
+  },
+  {
+   "gold": "满",
+   "pred": "曼",
+   "count": 1
+  },
+  {
+   "gold": "脸",
+   "pred": "联",
+   "count": 1
+  },
+  {
+   "gold": "斑",
+   "pred": "办",
+   "count": 1
+  },
+  {
+   "gold": "量",
+   "pred": "两",
+   "count": 1
+  },
+  {
+   "gold": "盐",
+   "pred": "严",
+   "count": 1
+  },
+  {
+   "gold": "岩",
+   "pred": "严",
+   "count": 1
+  },
+  {
+   "gold": "芝",
+   "pred": "只",
+   "count": 1
+  },
+  {
+   "gold": "珍",
+   "pred": "真",
+   "count": 1
+  },
+  {
+   "gold": "傅",
+   "pred": "父",
+   "count": 1
+  },
+  {
+   "gold": "黄",
+   "pred": "皇",
+   "count": 1
+  },
+  {
+   "gold": "吉",
+   "pred": "极",
+   "count": 1
+  },
+  {
+   "gold": "椒",
+   "pred": "角",
+   "count": 1
+  },
+  {
+   "gold": "银",
+   "pred": "因",
+   "count": 1
+  },
+  {
+   "gold": "饭",
+   "pred": "反",
+   "count": 1
+  },
+  {
+   "gold": "间",
+   "pred": "减",
+   "count": 1
+  },
+  {
+   "gold": "就",
+   "pred": "酒",
+   "count": 1
+  },
+  {
+   "gold": "食",
+   "pred": "视",
+   "count": 1
+  },
+  {
+   "gold": "眉",
+   "pred": "美",
+   "count": 1
+  },
+  {
+   "gold": "主",
+   "pred": "助",
+   "count": 1
+  },
+  {
+   "gold": "反",
+   "pred": "帆",
+   "count": 1
+  },
+  {
+   "gold": "串",
+   "pred": "船",
+   "count": 1
+  },
+  {
+   "gold": "椰",
+   "pred": "叶",
+   "count": 1
+  },
+  {
+   "gold": "个",
+   "pred": "隔",
+   "count": 1
+  },
+  {
+   "gold": "管",
+   "pred": "观",
+   "count": 1
+  },
+  {
+   "gold": "棒",
+   "pred": "帮",
+   "count": 1
+  },
+  {
+   "gold": "呀",
+   "pred": "鸭",
+   "count": 1
+  },
+  {
+   "gold": "睛",
+   "pred": "镜",
+   "count": 1
+  },
+  {
+   "gold": "操",
+   "pred": "槽",
+   "count": 1
+  },
+  {
+   "gold": "肥",
+   "pred": "废",
+   "count": 1
+  },
+  {
+   "gold": "午",
+   "pred": "五",
+   "count": 1
+  },
+  {
+   "gold": "懂",
+   "pred": "动",
+   "count": 1
+  },
+  {
+   "gold": "笑",
+   "pred": "效",
+   "count": 1
+  },
+  {
+   "gold": "过",
+   "pred": "果",
+   "count": 1
+  },
+  {
+   "gold": "甜",
+   "pred": "天",
+   "count": 1
+  },
+  {
+   "gold": "喂",
+   "pred": "为",
+   "count": 1
+  },
+  {
+   "gold": "猫",
+   "pred": "毛",
+   "count": 1
+  },
+  {
+   "gold": "温",
+   "pred": "问",
+   "count": 1
+  },
+  {
+   "gold": "驯",
+   "pred": "询",
+   "count": 1
+  },
+  {
+   "gold": "出",
+   "pred": "储",
+   "count": 1
+  },
+  {
+   "gold": "上",
+   "pred": "商",
+   "count": 1
+  },
+  {
+   "gold": "讨",
+   "pred": "淘",
+   "count": 1
+  },
+  {
+   "gold": "讨",
+   "pred": "逃",
+   "count": 1
+  },
+  {
+   "gold": "美",
+   "pred": "枚",
+   "count": 1
+  },
+  {
+   "gold": "叼",
+   "pred": "掉",
+   "count": 1
+  },
+  {
+   "gold": "薄",
+   "pred": "报",
+   "count": 1
+  },
+  {
+   "gold": "儿",
+   "pred": "二",
+   "count": 1
+  },
+  {
+   "gold": "裘",
+   "pred": "球",
+   "count": 1
+  },
+  {
+   "gold": "是",
+   "pred": "食",
+   "count": 1
+  },
+  {
+   "gold": "还",
+   "pred": "害",
+   "count": 1
+  },
+  {
+   "gold": "诚",
+   "pred": "成",
+   "count": 1
+  },
+  {
+   "gold": "砸",
+   "pred": "杂",
+   "count": 1
+  },
+  {
+   "gold": "穿",
+   "pred": "船",
+   "count": 1
+  },
+  {
+   "gold": "致",
+   "pred": "制",
+   "count": 1
+  },
+  {
+   "gold": "基",
+   "pred": "极",
+   "count": 1
+  },
+  {
+   "gold": "短",
+   "pred": "端",
+   "count": 1
+  },
+  {
+   "gold": "续",
+   "pred": "须",
+   "count": 1
+  },
+  {
+   "gold": "智",
+   "pred": "只",
+   "count": 1
+  },
+  {
+   "gold": "洋",
+   "pred": "阳",
+   "count": 1
+  },
+  {
+   "gold": "期",
+   "pred": "器",
+   "count": 1
+  },
+  {
+   "gold": "辣",
+   "pred": "喇",
+   "count": 1
+  },
+  {
+   "gold": "妈",
+   "pred": "嘛",
+   "count": 1
+  },
+  {
+   "gold": "实",
+   "pred": "使",
+   "count": 1
+  },
+  {
+   "gold": "讨",
+   "pred": "掏",
+   "count": 1
+  },
+  {
+   "gold": "薪",
+   "pred": "心",
+   "count": 1
+  },
+  {
+   "gold": "果",
+   "pred": "国",
+   "count": 1
+  },
+  {
+   "gold": "捅",
+   "pred": "痛",
+   "count": 1
+  },
+  {
+   "gold": "钞",
+   "pred": "潮",
+   "count": 1
+  },
+  {
+   "gold": "两",
+   "pred": "量",
+   "count": 1
+  },
+  {
+   "gold": "脚",
+   "pred": "较",
+   "count": 1
+  },
+  {
+   "gold": "初",
+   "pred": "出",
+   "count": 1
+  },
+  {
+   "gold": "食",
+   "pred": "使",
+   "count": 1
+  },
+  {
+   "gold": "胀",
+   "pred": "涨",
+   "count": 1
+  },
+  {
+   "gold": "鼻",
+   "pred": "闭",
+   "count": 1
+  },
+  {
+   "gold": "壁",
+   "pred": "鼻",
+   "count": 1
+  },
+  {
+   "gold": "蘸",
+   "pred": "沾",
+   "count": 1
+  },
+  {
+   "gold": "极",
+   "pred": "及",
+   "count": 1
+  },
+  {
+   "gold": "输",
+   "pred": "树",
+   "count": 1
+  },
+  {
+   "gold": "泻",
+   "pred": "血",
+   "count": 1
+  },
+  {
+   "gold": "始",
+   "pred": "时",
+   "count": 1
+  },
+  {
+   "gold": "响",
+   "pred": "想",
+   "count": 1
+  },
+  {
+   "gold": "和",
+   "pred": "喝",
+   "count": 1
+  },
+  {
+   "gold": "痘",
+   "pred": "都",
+   "count": 1
+  },
+  {
+   "gold": "纳",
+   "pred": "拿",
+   "count": 1
+  },
+  {
+   "gold": "肝",
+   "pred": "敢",
+   "count": 1
+  },
+  {
+   "gold": "兆",
+   "pred": "找",
+   "count": 1
+  },
+  {
+   "gold": "保",
+   "pred": "胞",
+   "count": 1
+  },
+  {
+   "gold": "诉",
+   "pred": "肃",
+   "count": 1
+  },
+  {
+   "gold": "请",
+   "pred": "清",
+   "count": 1
+  },
+  {
+   "gold": "乙",
+   "pred": "已",
+   "count": 1
+  },
+  {
+   "gold": "吉",
+   "pred": "季",
+   "count": 1
+  },
+  {
+   "gold": "数",
+   "pred": "属",
+   "count": 1
+  },
+  {
+   "gold": "其",
+   "pred": "启",
+   "count": 1
+  },
+  {
+   "gold": "便",
+   "pred": "边",
+   "count": 1
+  },
+  {
+   "gold": "住",
+   "pred": "朱",
+   "count": 1
+  },
+  {
+   "gold": "缝",
+   "pred": "冯",
+   "count": 1
+  },
+  {
+   "gold": "被",
+   "pred": "辈",
+   "count": 1
+  },
+  {
+   "gold": "质",
+   "pred": "峙",
+   "count": 1
+  },
+  {
+   "gold": "覃",
+   "pred": "谈",
+   "count": 1
+  },
+  {
+   "gold": "贺",
+   "pred": "和",
+   "count": 1
+  },
+  {
+   "gold": "乙",
+   "pred": "义",
+   "count": 1
+  },
+  {
+   "gold": "离",
+   "pred": "理",
+   "count": 1
+  },
+  {
+   "gold": "约",
+   "pred": "月",
+   "count": 1
+  },
+  {
+   "gold": "杨",
+   "pred": "阳",
+   "count": 1
+  },
+  {
+   "gold": "代",
+   "pred": "戴",
+   "count": 1
+  },
+  {
+   "gold": "薅",
+   "pred": "好",
+   "count": 1
+  },
+  {
+   "gold": "俞",
+   "pred": "预",
+   "count": 1
+  },
+  {
+   "gold": "瓶",
+   "pred": "评",
+   "count": 1
+  },
+  {
+   "gold": "八",
+   "pred": "巴",
+   "count": 1
+  },
+  {
+   "gold": "经",
+   "pred": "镜",
+   "count": 1
+  },
+  {
+   "gold": "湘",
+   "pred": "像",
+   "count": 1
+  },
+  {
+   "gold": "潭",
+   "pred": "探",
+   "count": 1
+  },
+  {
+   "gold": "县",
+   "pred": "险",
+   "count": 1
+  },
+  {
+   "gold": "金",
+   "pred": "仅",
+   "count": 1
+  },
+  {
+   "gold": "属",
+   "pred": "数",
+   "count": 1
+  },
+  {
+   "gold": "约",
+   "pred": "岳",
+   "count": 1
+  },
+  {
+   "gold": "踩",
+   "pred": "才",
+   "count": 1
+  },
+  {
+   "gold": "筻",
+   "pred": "港",
+   "count": 1
+  },
+  {
+   "gold": "埠",
+   "pred": "不",
+   "count": 1
+  },
+  {
+   "gold": "一",
+   "pred": "疑",
+   "count": 1
+  },
+  {
+   "gold": "窃",
+   "pred": "且",
+   "count": 1
+  },
+  {
+   "gold": "许",
+   "pred": "徐",
+   "count": 1
+  },
+  {
+   "gold": "角",
+   "pred": "交",
+   "count": 1
+  },
+  {
+   "gold": "府",
+   "pred": "敷",
+   "count": 1
+  },
+  {
+   "gold": "半",
+   "pred": "板",
+   "count": 1
+  },
+  {
+   "gold": "桓",
+   "pred": "换",
+   "count": 1
+  },
+  {
+   "gold": "雪",
+   "pred": "学",
+   "count": 1
+  },
+  {
+   "gold": "落",
+   "pred": "罗",
+   "count": 1
+  },
+  {
+   "gold": "喊",
+   "pred": "含",
+   "count": 1
+  },
+  {
+   "gold": "颈",
+   "pred": "井",
+   "count": 1
+  },
+  {
+   "gold": "毛",
+   "pred": "猫",
+   "count": 1
+  },
+  {
+   "gold": "竖",
+   "pred": "梳",
+   "count": 1
+  },
+  {
+   "gold": "崽",
+   "pred": "再",
+   "count": 1
+  },
+  {
+   "gold": "鬼",
+   "pred": "贵",
+   "count": 1
+  },
+  {
+   "gold": "武",
+   "pred": "无",
+   "count": 1
+  },
+  {
+   "gold": "功",
+   "pred": "工",
+   "count": 1
+  },
+  {
+   "gold": "页",
+   "pred": "液",
+   "count": 1
+  },
+  {
+   "gold": "欠",
+   "pred": "前",
+   "count": 1
+  },
+  {
+   "gold": "礼",
+   "pred": "例",
+   "count": 1
+  },
+  {
+   "gold": "克",
+   "pred": "壳",
+   "count": 1
+  },
+  {
+   "gold": "句",
+   "pred": "菊",
+   "count": 1
+  },
+  {
+   "gold": "话",
+   "pred": "花",
+   "count": 1
+  },
+  {
+   "gold": "知",
+   "pred": "执",
+   "count": 1
+  },
+  {
+   "gold": "众",
+   "pred": "种",
+   "count": 1
+  },
+  {
+   "gold": "净",
+   "pred": "镜",
+   "count": 1
+  },
+  {
+   "gold": "识",
+   "pred": "事",
+   "count": 1
+  },
+  {
+   "gold": "医",
+   "pred": "义",
+   "count": 1
+  },
+  {
+   "gold": "递",
+   "pred": "底",
+   "count": 1
+  },
+  {
+   "gold": "补",
+   "pred": "部",
+   "count": 1
+  },
+  {
+   "gold": "理",
+   "pred": "李",
+   "count": 1
+  },
+  {
+   "gold": "锥",
+   "pred": "坠",
+   "count": 1
+  },
+  {
+   "gold": "桶",
+   "pred": "痛",
+   "count": 1
+  },
+  {
+   "gold": "施",
+   "pred": "师",
+   "count": 1
+  },
+  {
+   "gold": "肥",
+   "pred": "菲",
+   "count": 1
+  },
+  {
+   "gold": "桥",
+   "pred": "乔",
+   "count": 1
+  },
+  {
+   "gold": "升",
+   "pred": "生",
+   "count": 1
+  },
+  {
+   "gold": "多",
+   "pred": "堕",
+   "count": 1
+  },
+  {
+   "gold": "肽",
+   "pred": "胎",
+   "count": 1
+  },
+  {
+   "gold": "曝",
+   "pred": "爆",
+   "count": 1
+  },
+  {
+   "gold": "职",
+   "pred": "治",
+   "count": 1
+  },
+  {
+   "gold": "工",
+   "pred": "供",
+   "count": 1
+  },
+  {
+   "gold": "杨",
+   "pred": "养",
+   "count": 1
+  },
+  {
+   "gold": "长",
+   "pred": "掌",
+   "count": 1
+  },
+  {
+   "gold": "贵",
+   "pred": "柜",
+   "count": 1
+  },
+  {
+   "gold": "创",
+   "pred": "闯",
+   "count": 1
+  },
+  {
+   "gold": "胆",
+   "pred": "弹",
+   "count": 1
+  },
+  {
+   "gold": "留",
+   "pred": "六",
+   "count": 1
+  },
+  {
+   "gold": "以",
+   "pred": "伊",
+   "count": 1
+  },
+  {
+   "gold": "阁",
+   "pred": "哥",
+   "count": 1
+  },
+  {
+   "gold": "学",
+   "pred": "穴",
+   "count": 1
+  },
+  {
+   "gold": "知",
+   "pred": "置",
+   "count": 1
+  },
+  {
+   "gold": "颍",
+   "pred": "营",
+   "count": 1
+  },
+  {
+   "gold": "军",
+   "pred": "郡",
+   "count": 1
+  },
+  {
+   "gold": "汁",
+   "pred": "质",
+   "count": 1
+  },
+  {
+   "gold": "药",
+   "pred": "要",
+   "count": 1
+  },
+  {
+   "gold": "样",
+   "pred": "氧",
+   "count": 1
+  },
+  {
+   "gold": "婴",
+   "pred": "硬",
+   "count": 1
+  },
+  {
+   "gold": "戏",
+   "pred": "系",
+   "count": 1
+  },
+  {
+   "gold": "肚",
+   "pred": "赌",
+   "count": 1
+  },
+  {
+   "gold": "离",
+   "pred": "沥",
+   "count": 1
+  },
+  {
+   "gold": "绪",
+   "pred": "叙",
+   "count": 1
+  },
+  {
+   "gold": "主",
+   "pred": "住",
+   "count": 1
+  },
+  {
+   "gold": "为",
+   "pred": "谓",
+   "count": 1
+  },
+  {
+   "gold": "皆",
+   "pred": "节",
+   "count": 1
+  },
+  {
+   "gold": "曰",
+   "pred": "约",
+   "count": 1
+  },
+  {
+   "gold": "脉",
+   "pred": "买",
+   "count": 1
+  },
+  {
+   "gold": "担",
+   "pred": "弹",
+   "count": 1
+  },
+  {
+   "gold": "爻",
+   "pred": "药",
+   "count": 1
+  },
+  {
+   "gold": "宠",
+   "pred": "冲",
+   "count": 1
+  },
+  {
+   "gold": "活",
+   "pred": "或",
+   "count": 1
+  },
+  {
+   "gold": "安",
+   "pred": "按",
+   "count": 1
+  },
+  {
+   "gold": "出",
+   "pred": "初",
+   "count": 1
+  },
+  {
+   "gold": "世",
+   "pred": "始",
+   "count": 1
+  },
+  {
+   "gold": "圣",
+   "pred": "生",
+   "count": 1
+  },
+  {
+   "gold": "武",
+   "pred": "物",
+   "count": 1
+  },
+  {
+   "gold": "皇",
+   "pred": "黄",
+   "count": 1
+  },
+  {
+   "gold": "集",
+   "pred": "击",
+   "count": 1
+  },
+  {
+   "gold": "宏",
+   "pred": "红",
+   "count": 1
+  },
+  {
+   "gold": "恒",
+   "pred": "横",
+   "count": 1
+  },
+  {
+   "gold": "势",
+   "pred": "时",
+   "count": 1
+  },
+  {
+   "gold": "校",
+   "pred": "消",
+   "count": 1
+  },
+  {
+   "gold": "减",
+   "pred": "见",
+   "count": 1
+  },
+  {
+   "gold": "喜",
+   "pred": "西",
+   "count": 1
+  },
+  {
+   "gold": "禁",
+   "pred": "金",
+   "count": 1
+  },
+  {
+   "gold": "市",
+   "pred": "施",
+   "count": 1
+  },
+  {
+   "gold": "翼",
+   "pred": "遗",
+   "count": 1
+  },
+  {
+   "gold": "向",
+   "pred": "相",
+   "count": 1
+  },
+  {
+   "gold": "佳",
+   "pred": "加",
+   "count": 1
+  },
+  {
+   "gold": "屈",
+   "pred": "去",
+   "count": 1
+  },
+  {
+   "gold": "勋",
+   "pred": "巡",
+   "count": 1
+  },
+  {
+   "gold": "假",
+   "pred": "加",
+   "count": 1
+  },
+  {
+   "gold": "位",
+   "pred": "威",
+   "count": 1
+  },
+  {
+   "gold": "携",
+   "pred": "写",
+   "count": 1
+  },
+  {
+   "gold": "式",
+   "pred": "示",
+   "count": 1
+  },
+  {
+   "gold": "反",
+   "pred": "范",
+   "count": 1
+  },
+  {
+   "gold": "蛙",
+   "pred": "瓦",
+   "count": 1
+  },
+  {
+   "gold": "冬",
+   "pred": "东",
+   "count": 1
+  },
+  {
+   "gold": "亦",
+   "pred": "抑",
+   "count": 1
+  },
+  {
+   "gold": "跳",
+   "pred": "条",
+   "count": 1
+  },
+  {
+   "gold": "跃",
+   "pred": "约",
+   "count": 1
+  },
+  {
+   "gold": "庆",
+   "pred": "青",
+   "count": 1
+  },
+  {
+   "gold": "歇",
+   "pred": "写",
+   "count": 1
+  },
+  {
+   "gold": "星",
+   "pred": "行",
+   "count": 1
+  },
+  {
+   "gold": "雾",
+   "pred": "无",
+   "count": 1
+  },
+  {
+   "gold": "收",
+   "pred": "手",
+   "count": 1
+  },
+  {
+   "gold": "亦",
+   "pred": "以",
+   "count": 1
+  },
+  {
+   "gold": "虚",
+   "pred": "徐",
+   "count": 1
+  },
+  {
+   "gold": "位",
+   "pred": "伟",
+   "count": 1
+  },
+  {
+   "gold": "转",
+   "pred": "砖",
+   "count": 1
+  },
+  {
+   "gold": "把",
+   "pred": "八",
+   "count": 1
+  },
+  {
+   "gold": "纹",
+   "pred": "文",
+   "count": 1
+  },
+  {
+   "gold": "置",
+   "pred": "至",
+   "count": 1
+  },
+  {
+   "gold": "把",
+   "pred": "靶",
+   "count": 1
+  },
+  {
+   "gold": "无",
+   "pred": "屋",
+   "count": 1
+  },
+  {
+   "gold": "偿",
+   "pred": "常",
+   "count": 1
+  },
+  {
+   "gold": "赠",
+   "pred": "增",
+   "count": 1
+  },
+  {
+   "gold": "予",
+   "pred": "与",
+   "count": 1
+  },
+  {
+   "gold": "工",
+   "pred": "共",
+   "count": 1
+  },
+  {
+   "gold": "技",
+   "pred": "级",
+   "count": 1
+  },
+  {
+   "gold": "师",
+   "pred": "时",
+   "count": 1
+  },
+  {
+   "gold": "关",
+   "pred": "馆",
+   "count": 1
+  },
+  {
+   "gold": "戏",
+   "pred": "习",
+   "count": 1
+  },
+  {
+   "gold": "右",
+   "pred": "友",
+   "count": 1
+  },
+  {
+   "gold": "级",
+   "pred": "几",
+   "count": 1
+  },
+  {
+   "gold": "忽",
+   "pred": "乎",
+   "count": 1
+  },
+  {
+   "gold": "悠",
+   "pred": "有",
+   "count": 1
+  },
+  {
+   "gold": "解",
+   "pred": "节",
+   "count": 1
+  },
+  {
+   "gold": "市",
+   "pred": "室",
+   "count": 1
+  },
+  {
+   "gold": "并",
+   "pred": "病",
+   "count": 1
+  },
+  {
+   "gold": "收",
+   "pred": "售",
+   "count": 1
+  },
+  {
+   "gold": "楼",
+   "pred": "漏",
+   "count": 1
+  },
+  {
+   "gold": "给",
+   "pred": "基",
+   "count": 1
+  },
+  {
+   "gold": "时",
+   "pred": "食",
+   "count": 1
+  },
+  {
+   "gold": "遇",
+   "pred": "欲",
+   "count": 1
+  },
+  {
+   "gold": "以",
+   "pred": "意",
+   "count": 1
+  },
+  {
+   "gold": "甲",
+   "pred": "架",
+   "count": 1
+  },
+  {
+   "gold": "履",
+   "pred": "旅",
+   "count": 1
+  },
+  {
+   "gold": "完",
+   "pred": "万",
+   "count": 1
+  },
+  {
+   "gold": "款",
+   "pred": "宽",
+   "count": 1
+  },
+  {
+   "gold": "险",
+   "pred": "现",
+   "count": 1
+  },
+  {
+   "gold": "交",
+   "pred": "缴",
+   "count": 1
+  },
+  {
+   "gold": "受",
+   "pred": "售",
+   "count": 1
+  },
+  {
+   "gold": "愿",
+   "pred": "员",
+   "count": 1
+  },
+  {
+   "gold": "使",
+   "pred": "师",
+   "count": 1
+  },
+  {
+   "gold": "务",
+   "pred": "物",
+   "count": 1
+  },
+  {
+   "gold": "止",
+   "pred": "之",
+   "count": 1
+  },
+  {
+   "gold": "倚",
+   "pred": "一",
+   "count": 1
+  },
+  {
+   "gold": "秘",
+   "pred": "谜",
+   "count": 1
+  },
+  {
+   "gold": "揭",
+   "pred": "解",
+   "count": 1
+  },
+  {
+   "gold": "对",
+   "pred": "堆",
+   "count": 1
+  },
+  {
+   "gold": "破",
+   "pred": "坡",
+   "count": 1
+  },
+  {
+   "gold": "镜",
+   "pred": "敬",
+   "count": 1
+  },
+  {
+   "gold": "翠",
+   "pred": "萃",
+   "count": 1
+  },
+  {
+   "gold": "洛",
+   "pred": "罗",
+   "count": 1
+  },
+  {
+   "gold": "倏",
+   "pred": "疏",
+   "count": 1
+  },
+  {
+   "gold": "岬",
+   "pred": "家",
+   "count": 1
+  },
+  {
+   "gold": "角",
+   "pred": "教",
+   "count": 1
+  },
+  {
+   "gold": "侵",
+   "pred": "禽",
+   "count": 1
+  },
+  {
+   "gold": "横",
+   "pred": "衡",
+   "count": 1
+  },
+  {
+   "gold": "北",
+   "pred": "备",
+   "count": 1
+  },
+  {
+   "gold": "小",
+   "pred": "销",
+   "count": 1
+  },
+  {
+   "gold": "棋",
+   "pred": "器",
+   "count": 1
+  },
+  {
+   "gold": "小",
+   "pred": "肖",
+   "count": 1
+  },
+  {
+   "gold": "芸",
+   "pred": "云",
+   "count": 1
+  },
+  {
+   "gold": "幽",
+   "pred": "有",
+   "count": 1
+  },
+  {
+   "gold": "里",
+   "pred": "力",
+   "count": 1
+  },
+  {
+   "gold": "玄",
+   "pred": "绚",
+   "count": 1
+  },
+  {
+   "gold": "礼",
+   "pred": "丽",
+   "count": 1
+  },
+  {
+   "gold": "钟",
+   "pred": "中",
+   "count": 1
+  },
+  {
+   "gold": "馗",
+   "pred": "窥",
+   "count": 1
+  },
+  {
+   "gold": "像",
+   "pred": "香",
+   "count": 1
+  },
+  {
+   "gold": "殇",
+   "pred": "商",
+   "count": 1
+  },
+  {
+   "gold": "簿",
+   "pred": "不",
+   "count": 1
+  },
+  {
+   "gold": "影",
+   "pred": "英",
+   "count": 1
+  },
+  {
+   "gold": "箭",
+   "pred": "间",
+   "count": 1
+  },
+  {
+   "gold": "弦",
+   "pred": "线",
+   "count": 1
+  },
+  {
+   "gold": "正",
+   "pred": "证",
+   "count": 1
+  },
+  {
+   "gold": "视",
+   "pred": "实",
+   "count": 1
+  },
+  {
+   "gold": "尼",
+   "pred": "拟",
+   "count": 1
+  },
+  {
+   "gold": "丁",
+   "pred": "定",
+   "count": 1
+  },
+  {
+   "gold": "夫",
+   "pred": "复",
+   "count": 1
+  },
+  {
+   "gold": "全",
+   "pred": "拳",
+   "count": 1
+  },
+  {
+   "gold": "前",
+   "pred": "铅",
+   "count": 1
+  },
+  {
+   "gold": "职",
+   "pred": "指",
+   "count": 1
+  },
+  {
+   "gold": "雍",
+   "pred": "用",
+   "count": 1
+  },
+  {
+   "gold": "般",
+   "pred": "班",
+   "count": 1
+  },
+  {
+   "gold": "咂",
+   "pred": "砸",
+   "count": 1
+  },
+  {
+   "gold": "咂",
+   "pred": "杂",
+   "count": 1
+  },
+  {
+   "gold": "启",
+   "pred": "气",
+   "count": 1
+  },
+  {
+   "gold": "静",
+   "pred": "精",
+   "count": 1
+  },
+  {
+   "gold": "谧",
+   "pred": "密",
+   "count": 1
+  },
+  {
+   "gold": "冻",
+   "pred": "动",
+   "count": 1
+  },
+  {
+   "gold": "玉",
+   "pred": "余",
+   "count": 1
+  },
+  {
+   "gold": "眸",
+   "pred": "某",
+   "count": 1
+  },
+  {
+   "gold": "语",
+   "pred": "余",
+   "count": 1
+  },
+  {
+   "gold": "怔",
+   "pred": "正",
+   "count": 1
+  },
+  {
+   "gold": "给",
+   "pred": "及",
+   "count": 1
+  },
+  {
+   "gold": "启",
+   "pred": "企",
+   "count": 1
+  },
+  {
+   "gold": "礼",
+   "pred": "李",
+   "count": 1
+  },
+  {
+   "gold": "卧",
+   "pred": "我",
+   "count": 1
+  },
+  {
+   "gold": "俯",
+   "pred": "抚",
+   "count": 1
+  },
+  {
+   "gold": "仰",
+   "pred": "养",
+   "count": 1
+  },
+  {
+   "gold": "斛",
+   "pred": "胡",
+   "count": 1
+  },
+  {
+   "gold": "为",
+   "pred": "味",
+   "count": 1
+  },
+  {
+   "gold": "斛",
+   "pred": "糊",
+   "count": 1
+  },
+  {
+   "gold": "美",
+   "pred": "梅",
+   "count": 1
+  },
+  {
+   "gold": "甲",
+   "pred": "钾",
+   "count": 1
+  },
+  {
+   "gold": "氯",
+   "pred": "铝",
+   "count": 1
+  },
+  {
+   "gold": "己",
+   "pred": "及",
+   "count": 1
+  },
+  {
+   "gold": "洗",
+   "pred": "烯",
+   "count": 1
+  },
+  {
+   "gold": "灌",
+   "pred": "关",
+   "count": 1
+  },
+  {
+   "gold": "议",
+   "pred": "一",
+   "count": 1
+  },
+  {
+   "gold": "割",
+   "pred": "个",
+   "count": 1
+  },
+  {
+   "gold": "肌",
+   "pred": "机",
+   "count": 1
+  },
+  {
+   "gold": "酶",
+   "pred": "美",
+   "count": 1
+  },
+  {
+   "gold": "及",
+   "pred": "急",
+   "count": 1
+  },
+  {
+   "gold": "搔",
+   "pred": "扫",
+   "count": 1
+  },
+  {
+   "gold": "患",
+   "pred": "缓",
+   "count": 1
+  },
+  {
+   "gold": "化",
+   "pred": "华",
+   "count": 1
+  },
+  {
+   "gold": "搓",
+   "pred": "错",
+   "count": 1
+  },
+  {
+   "gold": "泥",
+   "pred": "你",
+   "count": 1
+  },
+  {
+   "gold": "视",
+   "pred": "室",
+   "count": 1
+  },
+  {
+   "gold": "冲",
+   "pred": "重",
+   "count": 1
+  },
+  {
+   "gold": "科",
+   "pred": "克",
+   "count": 1
+  },
+  {
+   "gold": "魏",
+   "pred": "为",
+   "count": 1
+  },
+  {
+   "gold": "凤",
+   "pred": "缝",
+   "count": 1
+  },
+  {
+   "gold": "途",
+   "pred": "图",
+   "count": 1
+  },
+  {
+   "gold": "吉",
+   "pred": "肌",
+   "count": 1
+  },
+  {
+   "gold": "骑",
+   "pred": "汽",
+   "count": 1
+  },
+  {
+   "gold": "成",
+   "pred": "程",
+   "count": 1
+  },
+  {
+   "gold": "基",
+   "pred": "肌",
+   "count": 1
+  },
+  {
+   "gold": "辅",
+   "pred": "富",
+   "count": 1
+  },
+  {
+   "gold": "围",
+   "pred": "为",
+   "count": 1
+  },
+  {
+   "gold": "婚",
+   "pred": "混",
+   "count": 1
+  },
+  {
+   "gold": "望",
+   "pred": "网",
+   "count": 1
+  },
+  {
+   "gold": "擎",
+   "pred": "晴",
+   "count": 1
+  },
+  {
+   "gold": "打",
+   "pred": "答",
+   "count": 1
+  },
+  {
+   "gold": "赢",
+   "pred": "应",
+   "count": 1
+  },
+  {
+   "gold": "供",
+   "pred": "功",
+   "count": 1
+  },
+  {
+   "gold": "社",
+   "pred": "蛇",
+   "count": 1
+  },
+  {
+   "gold": "竟",
+   "pred": "精",
+   "count": 1
+  },
+  {
+   "gold": "式",
+   "pred": "时",
+   "count": 1
+  },
+  {
+   "gold": "抱",
+   "pred": "包",
+   "count": 1
+  },
+  {
+   "gold": "碗",
+   "pred": "玩",
+   "count": 1
+  },
+  {
+   "gold": "犹",
+   "pred": "由",
+   "count": 1
+  },
+  {
+   "gold": "豫",
+   "pred": "于",
+   "count": 1
+  },
+  {
+   "gold": "乙",
+   "pred": "医",
+   "count": 1
+  },
+  {
+   "gold": "雷",
+   "pred": "磊",
+   "count": 1
+  },
+  {
+   "gold": "府",
+   "pred": "负",
+   "count": 1
+  },
+  {
+   "gold": "缩",
+   "pred": "所",
+   "count": 1
+  },
+  {
+   "gold": "帝",
+   "pred": "地",
+   "count": 1
+  },
+  {
+   "gold": "注",
+   "pred": "住",
+   "count": 1
+  },
+  {
+   "gold": "鱼",
+   "pred": "预",
+   "count": 1
+  },
+  {
+   "gold": "骨",
+   "pred": "估",
+   "count": 1
+  },
+  {
+   "gold": "易",
+   "pred": "伊",
+   "count": 1
+  },
+  {
+   "gold": "朝",
+   "pred": "超",
+   "count": 1
+  },
+  {
+   "gold": "沐",
+   "pred": "穆",
+   "count": 1
+  },
+  {
+   "gold": "技",
+   "pred": "剂",
+   "count": 1
+  },
+  {
+   "gold": "七",
+   "pred": "企",
+   "count": 1
+  },
+  {
+   "gold": "落",
+   "pred": "萝",
+   "count": 1
+  },
+  {
+   "gold": "晶",
+   "pred": "警",
+   "count": 1
+  },
+  {
+   "gold": "阿",
+   "pred": "啊",
+   "count": 1
+  },
+  {
+   "gold": "风",
+   "pred": "疯",
+   "count": 1
+  },
+  {
+   "gold": "生",
+   "pred": "升",
+   "count": 1
+  },
+  {
+   "gold": "疼",
+   "pred": "腾",
+   "count": 1
+  },
+  {
+   "gold": "吐",
+   "pred": "土",
+   "count": 1
+  },
+  {
+   "gold": "尸",
+   "pred": "拾",
+   "count": 1
+  },
+  {
+   "gold": "都",
+   "pred": "豆",
+   "count": 1
+  },
+  {
+   "gold": "早",
+   "pred": "枣",
+   "count": 1
+  },
+  {
+   "gold": "纸",
+   "pred": "知",
+   "count": 1
+  },
+  {
+   "gold": "希",
+   "pred": "洗",
+   "count": 1
+  },
+  {
+   "gold": "柴",
+   "pred": "拆",
+   "count": 1
+  },
+  {
+   "gold": "几",
+   "pred": "机",
+   "count": 1
+  },
+  {
+   "gold": "燕",
+   "pred": "烟",
+   "count": 1
+  },
+  {
+   "gold": "洵",
+   "pred": "熏",
+   "count": 1
+  },
+  {
+   "gold": "世",
+   "pred": "师",
+   "count": 1
+  },
+  {
+   "gold": "拐",
+   "pred": "怪",
+   "count": 1
+  },
+  {
+   "gold": "聊",
+   "pred": "了",
+   "count": 1
+  },
+  {
+   "gold": "恨",
+   "pred": "很",
+   "count": 1
+  },
+  {
+   "gold": "妹",
+   "pred": "美",
+   "count": 1
+  },
+  {
+   "gold": "坝",
+   "pred": "巴",
+   "count": 1
+  },
+  {
+   "gold": "里",
+   "pred": "黎",
+   "count": 1
+  },
+  {
+   "gold": "夜",
+   "pred": "野",
+   "count": 1
+  },
+  {
+   "gold": "想",
+   "pred": "香",
+   "count": 1
+  },
+  {
+   "gold": "挂",
+   "pred": "瓜",
+   "count": 1
+  },
+  {
+   "gold": "获",
+   "pred": "活",
+   "count": 1
+  },
+  {
+   "gold": "芝",
+   "pred": "纸",
+   "count": 1
+  },
+  {
+   "gold": "片",
+   "pred": "骗",
+   "count": 1
+  },
+  {
+   "gold": "演",
+   "pred": "眼",
+   "count": 1
+  },
+  {
+   "gold": "伟",
+   "pred": "微",
+   "count": 1
+  },
+  {
+   "gold": "座",
+   "pred": "作",
+   "count": 1
+  },
+  {
+   "gold": "韵",
+   "pred": "云",
+   "count": 1
+  },
+  {
+   "gold": "几",
+   "pred": "极",
+   "count": 1
+  },
+  {
+   "gold": "支",
+   "pred": "制",
+   "count": 1
+  },
+  {
+   "gold": "万",
+   "pred": "皖",
+   "count": 1
+  },
+  {
+   "gold": "寒",
+   "pred": "含",
+   "count": 1
+  },
+  {
+   "gold": "地",
+   "pred": "递",
+   "count": 1
+  },
+  {
+   "gold": "啥",
+   "pred": "砂",
+   "count": 1
+  },
+  {
+   "gold": "移",
+   "pred": "易",
+   "count": 1
+  },
+  {
+   "gold": "近",
+   "pred": "谨",
+   "count": 1
+  },
+  {
+   "gold": "炉",
+   "pred": "路",
+   "count": 1
+  },
+  {
+   "gold": "羊",
+   "pred": "养",
+   "count": 1
+  },
+  {
+   "gold": "汁",
+   "pred": "只",
+   "count": 1
+  },
+  {
+   "gold": "象",
+   "pred": "想",
+   "count": 1
+  },
+  {
+   "gold": "整",
+   "pred": "证",
+   "count": 1
+  },
+  {
+   "gold": "咋",
+   "pred": "砸",
+   "count": 1
+  },
+  {
+   "gold": "此",
+   "pred": "词",
+   "count": 1
+  },
+  {
+   "gold": "叫",
+   "pred": "较",
+   "count": 1
+  },
+  {
+   "gold": "换",
+   "pred": "缓",
+   "count": 1
+  },
+  {
+   "gold": "符",
+   "pred": "服",
+   "count": 1
+  },
+  {
+   "gold": "试",
+   "pred": "时",
+   "count": 1
+  },
+  {
+   "gold": "值",
+   "pred": "只",
+   "count": 1
+  },
+  {
+   "gold": "是",
+   "pred": "使",
+   "count": 1
+  },
+  {
+   "gold": "行",
+   "pred": "航",
+   "count": 1
+  },
+  {
+   "gold": "闭",
+   "pred": "辟",
+   "count": 1
+  },
+  {
+   "gold": "读",
+   "pred": "毒",
+   "count": 1
+  },
+  {
+   "gold": "隐",
+   "pred": "饮",
+   "count": 1
+  },
+  {
+   "gold": "式",
+   "pred": "食",
+   "count": 1
+  },
+  {
+   "gold": "子",
+   "pred": "自",
+   "count": 1
+  },
+  {
+   "gold": "太",
+   "pred": "台",
+   "count": 1
+  },
+  {
+   "gold": "版",
+   "pred": "板",
+   "count": 1
+  },
+  {
+   "gold": "例",
+   "pred": "里",
+   "count": 1
+  },
+  {
+   "gold": "虾",
+   "pred": "下",
+   "count": 1
+  },
+  {
+   "gold": "突",
+   "pred": "吐",
+   "count": 1
+  },
+  {
+   "gold": "汇",
+   "pred": "会",
+   "count": 1
+  },
+  {
+   "gold": "融",
+   "pred": "容",
+   "count": 1
+  },
+  {
+   "gold": "语",
+   "pred": "与",
+   "count": 1
+  },
+  {
+   "gold": "刁",
+   "pred": "掉",
+   "count": 1
+  },
+  {
+   "gold": "题",
+   "pred": "体",
+   "count": 1
+  },
+  {
+   "gold": "继",
+   "pred": "集",
+   "count": 1
+  },
+  {
+   "gold": "六",
+   "pred": "留",
+   "count": 1
+  },
+  {
+   "gold": "彼",
+   "pred": "比",
+   "count": 1
+  },
+  {
+   "gold": "即",
+   "pred": "记",
+   "count": 1
+  },
+  {
+   "gold": "羁",
+   "pred": "纪",
+   "count": 1
+  },
+  {
+   "gold": "缚",
+   "pred": "夫",
+   "count": 1
+  },
+  {
+   "gold": "弯",
+   "pred": "完",
+   "count": 1
+  },
+  {
+   "gold": "下",
+   "pred": "虾",
+   "count": 1
+  },
+  {
+   "gold": "似",
+   "pred": "使",
+   "count": 1
+  },
+  {
+   "gold": "绿",
+   "pred": "律",
+   "count": 1
+  },
+  {
+   "gold": "完",
+   "pred": "碗",
+   "count": 1
+  },
+  {
+   "gold": "券",
+   "pred": "全",
+   "count": 1
+  },
+  {
+   "gold": "辣",
+   "pred": "啦",
+   "count": 1
+  },
+  {
+   "gold": "火",
+   "pred": "豁",
+   "count": 1
+  },
+  {
+   "gold": "跑",
+   "pred": "泡",
+   "count": 1
+  },
+  {
+   "gold": "鸡",
+   "pred": "机",
+   "count": 1
+  },
+  {
+   "gold": "饭",
+   "pred": "范",
+   "count": 1
+  },
+  {
+   "gold": "里",
+   "pred": "蠡",
+   "count": 1
+  },
+  {
+   "gold": "元",
+   "pred": "圆",
+   "count": 1
+  },
+  {
+   "gold": "自",
+   "pred": "字",
+   "count": 1
+  },
+  {
+   "gold": "提",
+   "pred": "体",
+   "count": 1
+  },
+  {
+   "gold": "杯",
+   "pred": "被",
+   "count": 1
+  },
+  {
+   "gold": "俺",
+   "pred": "按",
+   "count": 1
+  },
+  {
+   "gold": "碗",
+   "pred": "晚",
+   "count": 1
+  },
+  {
+   "gold": "圆",
+   "pred": "园",
+   "count": 1
+  },
+  {
+   "gold": "宝",
+   "pred": "抱",
+   "count": 1
+  },
+  {
+   "gold": "睹",
+   "pred": "堵",
+   "count": 1
+  },
+  {
+   "gold": "池",
+   "pred": "吃",
+   "count": 1
+  },
+  {
+   "gold": "荷",
+   "pred": "和",
+   "count": 1
+  },
+  {
+   "gold": "维",
+   "pred": "未",
+   "count": 1
+  },
+  {
+   "gold": "景",
+   "pred": "经",
+   "count": 1
+  },
+  {
+   "gold": "紫",
+   "pred": "子",
+   "count": 1
+  },
+  {
+   "gold": "糖",
+   "pred": "汤",
+   "count": 1
+  },
+  {
+   "gold": "证",
+   "pred": "症",
+   "count": 1
+  },
+  {
+   "gold": "煞",
+   "pred": "傻",
+   "count": 1
+  },
+  {
+   "gold": "笔",
+   "pred": "逼",
+   "count": 1
+  },
+  {
+   "gold": "妞",
+   "pred": "牛",
+   "count": 1
+  },
+  {
+   "gold": "坐",
+   "pred": "座",
+   "count": 1
+  },
+  {
+   "gold": "本",
+   "pred": "苯",
+   "count": 1
+  },
+  {
+   "gold": "嗨",
+   "pred": "海",
+   "count": 1
+  },
+  {
+   "gold": "怀",
+   "pred": "坏",
+   "count": 1
+  },
+  {
+   "gold": "柔",
+   "pred": "肉",
+   "count": 1
+  },
+  {
+   "gold": "妻",
+   "pred": "气",
+   "count": 1
+  },
+  {
+   "gold": "茶",
+   "pred": "差",
+   "count": 1
+  },
+  {
+   "gold": "顺",
+   "pred": "瞬",
+   "count": 1
+  },
+  {
+   "gold": "镇",
+   "pred": "针",
+   "count": 1
+  },
+  {
+   "gold": "逝",
+   "pred": "失",
+   "count": 1
+  },
+  {
+   "gold": "分",
+   "pred": "份",
+   "count": 1
+  },
+  {
+   "gold": "扶",
+   "pred": "副",
+   "count": 1
+  },
+  {
+   "gold": "拉",
+   "pred": "喇",
+   "count": 1
+  },
+  {
+   "gold": "粑",
+   "pred": "叭",
+   "count": 1
+  },
+  {
+   "gold": "十",
+   "pred": "诗",
+   "count": 1
+  },
+  {
+   "gold": "个",
+   "pred": "歌",
+   "count": 1
+  },
+  {
+   "gold": "是",
+   "pred": "世",
+   "count": 1
+  },
+  {
+   "gold": "事",
+   "pred": "识",
+   "count": 1
+  },
+  {
+   "gold": "慎",
+   "pred": "神",
+   "count": 1
+  },
+  {
+   "gold": "值",
+   "pred": "致",
+   "count": 1
+  },
+  {
+   "gold": "千",
+   "pred": "潜",
+   "count": 1
+  },
+  {
+   "gold": "运",
+   "pred": "孕",
+   "count": 1
+  },
+  {
+   "gold": "冰",
+   "pred": "病",
+   "count": 1
+  },
+  {
+   "gold": "助",
+   "pred": "祝",
+   "count": 1
+  },
+  {
+   "gold": "抑",
+   "pred": "移",
+   "count": 1
+  },
+  {
+   "gold": "危",
+   "pred": "卫",
+   "count": 1
+  },
+  {
+   "gold": "阻",
+   "pred": "租",
+   "count": 1
+  },
+  {
+   "gold": "截",
+   "pred": "界",
+   "count": 1
+  },
+  {
+   "gold": "站",
+   "pred": "战",
+   "count": 1
+  },
+  {
+   "gold": "谈",
+   "pred": "探",
+   "count": 1
+  },
+  {
+   "gold": "昌",
+   "pred": "肠",
+   "count": 1
+  },
+  {
+   "gold": "替",
+   "pred": "提",
+   "count": 1
+  },
+  {
+   "gold": "简",
+   "pred": "建",
+   "count": 1
+  },
+  {
+   "gold": "易",
+   "pred": "议",
+   "count": 1
+  },
+  {
+   "gold": "稀",
+   "pred": "戏",
+   "count": 1
+  },
+  {
+   "gold": "受",
+   "pred": "收",
+   "count": 1
+  },
+  {
+   "gold": "裤",
+   "pred": "库",
+   "count": 1
+  },
+  {
+   "gold": "系",
+   "pred": "希",
+   "count": 1
+  },
+  {
+   "gold": "脖",
+   "pred": "伯",
+   "count": 1
+  },
+  {
+   "gold": "低",
+   "pred": "底",
+   "count": 1
+  },
+  {
+   "gold": "疝",
+   "pred": "山",
+   "count": 1
+  },
+  {
+   "gold": "保",
+   "pred": "饱",
+   "count": 1
+  },
+  {
+   "gold": "饱",
+   "pred": "保",
+   "count": 1
+  },
+  {
+   "gold": "胀",
+   "pred": "障",
+   "count": 1
+  },
+  {
+   "gold": "久",
+   "pred": "就",
+   "count": 1
+  },
+  {
+   "gold": "试",
+   "pred": "食",
+   "count": 1
+  },
+  {
+   "gold": "纸",
+   "pred": "指",
+   "count": 1
+  },
+  {
+   "gold": "样",
+   "pred": "痒",
+   "count": 1
+  },
+  {
+   "gold": "例",
+   "pred": "离",
+   "count": 1
+  },
+  {
+   "gold": "肢",
+   "pred": "只",
+   "count": 1
+  },
+  {
+   "gold": "颈",
+   "pred": "劲",
+   "count": 1
+  },
+  {
+   "gold": "期",
+   "pred": "气",
+   "count": 1
+  },
+  {
+   "gold": "涂",
+   "pred": "吐",
+   "count": 1
+  },
+  {
+   "gold": "些",
+   "pred": "血",
+   "count": 1
+  },
+  {
+   "gold": "脚",
+   "pred": "角",
+   "count": 1
+  },
+  {
+   "gold": "指",
+   "pred": "制",
+   "count": 1
+  },
+  {
+   "gold": "即",
+   "pred": "剂",
+   "count": 1
+  },
+  {
+   "gold": "质",
+   "pred": "制",
+   "count": 1
+  },
+  {
+   "gold": "痔",
+   "pred": "肢",
+   "count": 1
+  },
+  {
+   "gold": "疮",
+   "pred": "创",
+   "count": 1
+  },
+  {
+   "gold": "介",
+   "pred": "节",
+   "count": 1
+  },
+  {
+   "gold": "龟",
+   "pred": "柜",
+   "count": 1
+  },
+  {
+   "gold": "吸",
+   "pred": "稀",
+   "count": 1
+  },
+  {
+   "gold": "食",
+   "pred": "事",
+   "count": 1
+  },
+  {
+   "gold": "靳",
+   "pred": "金",
+   "count": 1
+  },
+  {
+   "gold": "溜",
+   "pred": "六",
+   "count": 1
+  },
+  {
+   "gold": "欲",
+   "pred": "与",
+   "count": 1
+  },
+  {
+   "gold": "盗",
+   "pred": "道",
+   "count": 1
+  },
+  {
+   "gold": "厮",
+   "pred": "四",
+   "count": 1
+  },
+  {
+   "gold": "厅",
+   "pred": "停",
+   "count": 1
+  },
+  {
+   "gold": "插",
+   "pred": "查",
+   "count": 1
+  },
+  {
+   "gold": "趁",
+   "pred": "沉",
+   "count": 1
+  },
+  {
+   "gold": "店",
+   "pred": "淀",
+   "count": 1
+  },
+  {
+   "gold": "机",
+   "pred": "极",
+   "count": 1
+  },
+  {
+   "gold": "追",
+   "pred": "坠",
+   "count": 1
+  },
+  {
+   "gold": "遂",
+   "pred": "随",
+   "count": 1
+  },
+  {
+   "gold": "昭",
+   "pred": "赵",
+   "count": 1
+  },
+  {
+   "gold": "阳",
+   "pred": "样",
+   "count": 1
+  },
+  {
+   "gold": "丰",
+   "pred": "冯",
+   "count": 1
+  },
+  {
+   "gold": "簸",
+   "pred": "波",
+   "count": 1
+  },
+  {
+   "gold": "箕",
+   "pred": "及",
+   "count": 1
+  },
+  {
+   "gold": "湾",
+   "pred": "万",
+   "count": 1
+  },
+  {
+   "gold": "棍",
+   "pred": "滚",
+   "count": 1
+  },
+  {
+   "gold": "逼",
+   "pred": "比",
+   "count": 1
+  },
+  {
+   "gold": "审",
+   "pred": "甚",
+   "count": 1
+  },
+  {
+   "gold": "邙",
+   "pred": "蟒",
+   "count": 1
+  },
+  {
+   "gold": "思",
+   "pred": "死",
+   "count": 1
+  },
+  {
+   "gold": "儿",
+   "pred": "而",
+   "count": 1
+  },
+  {
+   "gold": "被",
+   "pred": "杯",
+   "count": 1
+  },
+  {
+   "gold": "译",
+   "pred": "议",
+   "count": 1
+  },
+  {
+   "gold": "蜘",
+   "pred": "知",
+   "count": 1
+  },
+  {
+   "gold": "蛛",
+   "pred": "主",
+   "count": 1
+  },
+  {
+   "gold": "时",
+   "pred": "施",
+   "count": 1
+  },
+  {
+   "gold": "钗",
+   "pred": "差",
+   "count": 1
+  },
+  {
+   "gold": "姊",
+   "pred": "子",
+   "count": 1
+  },
+  {
+   "gold": "田",
+   "pred": "天",
+   "count": 1
+  },
+  {
+   "gold": "就",
+   "pred": "旧",
+   "count": 1
+  },
+  {
+   "gold": "展",
+   "pred": "战",
+   "count": 1
+  },
+  {
+   "gold": "技",
+   "pred": "计",
+   "count": 1
+  },
+  {
+   "gold": "爸",
+   "pred": "八",
+   "count": 1
+  },
+  {
+   "gold": "惊",
+   "pred": "经",
+   "count": 1
+  },
+  {
+   "gold": "斥",
+   "pred": "吃",
+   "count": 1
+  },
+  {
+   "gold": "刀",
+   "pred": "道",
+   "count": 1
+  },
+  {
+   "gold": "脸",
+   "pred": "镰",
+   "count": 1
+  },
+  {
+   "gold": "雅",
+   "pred": "亚",
+   "count": 1
+  },
+  {
+   "gold": "展",
+   "pred": "占",
+   "count": 1
+  },
+  {
+   "gold": "吸",
+   "pred": "息",
+   "count": 1
+  },
+  {
+   "gold": "艇",
+   "pred": "庭",
+   "count": 1
+  },
+  {
+   "gold": "部",
+   "pred": "补",
+   "count": 1
+  },
+  {
+   "gold": "驶",
+   "pred": "市",
+   "count": 1
+  },
+  {
+   "gold": "矩",
+   "pred": "局",
+   "count": 1
+  },
+  {
+   "gold": "立",
+   "pred": "粒",
+   "count": 1
+  },
+  {
+   "gold": "下",
+   "pred": "辖",
+   "count": 1
+  },
+  {
+   "gold": "格",
+   "pred": "割",
+   "count": 1
+  },
+  {
+   "gold": "立",
+   "pred": "力",
+   "count": 1
+  },
+  {
+   "gold": "讲",
+   "pred": "降",
+   "count": 1
+  },
+  {
+   "gold": "腺",
+   "pred": "线",
+   "count": 1
+  },
+  {
+   "gold": "隐",
+   "pred": "音",
+   "count": 1
+  },
+  {
+   "gold": "约",
+   "pred": "乐",
+   "count": 1
+  },
+  {
+   "gold": "线",
+   "pred": "纤",
+   "count": 1
+  },
+  {
+   "gold": "论",
+   "pred": "轮",
+   "count": 1
+  },
+  {
+   "gold": "承",
+   "pred": "诚",
+   "count": 1
+  },
+  {
+   "gold": "室",
+   "pred": "是",
+   "count": 1
+  },
+  {
+   "gold": "除",
+   "pred": "储",
+   "count": 1
+  },
+  {
+   "gold": "理",
+   "pred": "离",
+   "count": 1
+  },
+  {
+   "gold": "智",
+   "pred": "职",
+   "count": 1
+  },
+  {
+   "gold": "知",
+   "pred": "只",
+   "count": 1
+  },
+  {
+   "gold": "在",
+   "pred": "载",
+   "count": 1
+  },
+  {
+   "gold": "知",
+   "pred": "职",
+   "count": 1
+  },
+  {
+   "gold": "业",
+   "pred": "液",
+   "count": 1
+  },
+  {
+   "gold": "一",
+   "pred": "益",
+   "count": 1
+  },
+  {
+   "gold": "番",
+   "pred": "犯",
+   "count": 1
+  },
+  {
+   "gold": "弯",
+   "pred": "婉",
+   "count": 1
+  },
+  {
+   "gold": "御",
+   "pred": "于",
+   "count": 1
+  },
+  {
+   "gold": "栖",
+   "pred": "气",
+   "count": 1
+  },
+  {
+   "gold": "孳",
+   "pred": "滋",
+   "count": 1
+  },
+  {
+   "gold": "痴",
+   "pred": "吃",
+   "count": 1
+  },
+  {
+   "gold": "鑫",
+   "pred": "信",
+   "count": 1
+  },
+  {
+   "gold": "幅",
+   "pred": "妇",
+   "count": 1
+  },
+  {
+   "gold": "勖",
+   "pred": "旭",
+   "count": 1
+  },
+  {
+   "gold": "笺",
+   "pred": "简",
+   "count": 1
+  },
+  {
+   "gold": "鸡",
+   "pred": "记",
+   "count": 1
+  },
+  {
+   "gold": "一",
+   "pred": "忆",
+   "count": 1
+  },
+  {
+   "gold": "沉",
+   "pred": "衬",
+   "count": 1
+  },
+  {
+   "gold": "抑",
+   "pred": "衣",
+   "count": 1
+  },
+  {
+   "gold": "弘",
+   "pred": "红",
+   "count": 1
+  },
+  {
+   "gold": "绪",
+   "pred": "旭",
+   "count": 1
+  },
+  {
+   "gold": "废",
+   "pred": "非",
+   "count": 1
+  },
+  {
+   "gold": "直",
+   "pred": "指",
+   "count": 1
+  },
+  {
+   "gold": "竖",
+   "pred": "数",
+   "count": 1
+  },
+  {
+   "gold": "诗",
+   "pred": "视",
+   "count": 1
+  },
+  {
+   "gold": "联",
+   "pred": "链",
+   "count": 1
+  },
+  {
+   "gold": "昔",
+   "pred": "系",
+   "count": 1
+  },
+  {
+   "gold": "为",
+   "pred": "喂",
+   "count": 1
+  },
+  {
+   "gold": "胡",
+   "pred": "蝴",
+   "count": 1
+  },
+  {
+   "gold": "贮",
+   "pred": "住",
+   "count": 1
+  },
+  {
+   "gold": "绀",
+   "pred": "感",
+   "count": 1
+  },
+  {
+   "gold": "齐",
+   "pred": "气",
+   "count": 1
+  },
+  {
+   "gold": "相",
+   "pred": "想",
+   "count": 1
+  },
+  {
+   "gold": "良",
+   "pred": "梁",
+   "count": 1
+  },
+  {
+   "gold": "渚",
+   "pred": "柱",
+   "count": 1
+  },
+  {
+   "gold": "遗",
+   "pred": "一",
+   "count": 1
+  },
+  {
+   "gold": "序",
+   "pred": "需",
+   "count": 1
+  },
+  {
+   "gold": "施",
+   "pred": "时",
+   "count": 1
+  },
+  {
+   "gold": "见",
+   "pred": "健",
+   "count": 1
+  },
+  {
+   "gold": "妈",
+   "pred": "码",
+   "count": 1
+  },
+  {
+   "gold": "执",
+   "pred": "质",
+   "count": 1
+  },
+  {
+   "gold": "勤",
+   "pred": "琴",
+   "count": 1
+  },
+  {
+   "gold": "交",
+   "pred": "胶",
+   "count": 1
+  },
+  {
+   "gold": "管",
+   "pred": "灌",
+   "count": 1
+  },
+  {
+   "gold": "协",
+   "pred": "械",
+   "count": 1
+  },
+  {
+   "gold": "茵",
+   "pred": "因",
+   "count": 1
+  },
+  {
+   "gold": "倍",
+   "pred": "贝",
+   "count": 1
+  },
+  {
+   "gold": "可",
+   "pred": "壳",
+   "count": 1
+  },
+  {
+   "gold": "完",
+   "pred": "晚",
+   "count": 1
+  },
+  {
+   "gold": "段",
+   "pred": "端",
+   "count": 1
+  },
+  {
+   "gold": "央",
+   "pred": "洋",
+   "count": 1
+  },
+  {
+   "gold": "京",
+   "pred": "经",
+   "count": 1
+  },
+  {
+   "gold": "抢",
+   "pred": "强",
+   "count": 1
+  },
+  {
+   "gold": "负",
+   "pred": "府",
+   "count": 1
+  },
+  {
+   "gold": "极",
+   "pred": "级",
+   "count": 1
+  },
+  {
+   "gold": "金",
+   "pred": "禁",
+   "count": 1
+  },
+  {
+   "gold": "交",
+   "pred": "较",
+   "count": 1
+  },
+  {
+   "gold": "纹",
+   "pred": "温",
+   "count": 1
+  },
+  {
+   "gold": "侧",
+   "pred": "策",
+   "count": 1
+  },
+  {
+   "gold": "足",
+   "pred": "组",
+   "count": 1
+  },
+  {
+   "gold": "需",
+   "pred": "序",
+   "count": 1
+  },
+  {
+   "gold": "耗",
+   "pred": "号",
+   "count": 1
+  },
+  {
+   "gold": "竹",
+   "pred": "主",
+   "count": 1
+  },
+  {
+   "gold": "包",
+   "pred": "胞",
+   "count": 1
+  },
+  {
+   "gold": "进",
+   "pred": "金",
+   "count": 1
+  },
+  {
+   "gold": "委",
+   "pred": "为",
+   "count": 1
+  },
+  {
+   "gold": "员",
+   "pred": "原",
+   "count": 1
+  },
+  {
+   "gold": "的",
+   "pred": "抵",
+   "count": 1
+  },
+  {
+   "gold": "当",
+   "pred": "挡",
+   "count": 1
+  },
+  {
+   "gold": "核",
+   "pred": "合",
+   "count": 1
+  },
+  {
+   "gold": "以",
+   "pred": "议",
+   "count": 1
+  },
+  {
+   "gold": "时",
+   "pred": "事",
+   "count": 1
+  },
+  {
+   "gold": "肇",
+   "pred": "招",
+   "count": 1
+  },
+  {
+   "gold": "丙",
+   "pred": "并",
+   "count": 1
+  },
+  {
+   "gold": "各",
+   "pred": "搁",
+   "count": 1
+  },
+  {
+   "gold": "资",
+   "pred": "自",
+   "count": 1
+  },
+  {
+   "gold": "货",
+   "pred": "获",
+   "count": 1
+  },
+  {
+   "gold": "于",
+   "pred": "愈",
+   "count": 1
+  },
+  {
+   "gold": "另",
+   "pred": "零",
+   "count": 1
+  },
+  {
+   "gold": "变",
+   "pred": "便",
+   "count": 1
+  },
+  {
+   "gold": "止",
+   "pred": "执",
+   "count": 1
+  },
+  {
+   "gold": "阀",
+   "pred": "法",
+   "count": 1
+  },
+  {
+   "gold": "项",
+   "pred": "向",
+   "count": 1
+  },
+  {
+   "gold": "应",
+   "pred": "影",
+   "count": 1
+  },
+  {
+   "gold": "向",
+   "pred": "响",
+   "count": 1
+  },
+  {
+   "gold": "租",
+   "pred": "祖",
+   "count": 1
+  },
+  {
+   "gold": "出",
+   "pred": "础",
+   "count": 1
+  },
+  {
+   "gold": "际",
+   "pred": "即",
+   "count": 1
+  },
+  {
+   "gold": "既",
+   "pred": "基",
+   "count": 1
+  },
+  {
+   "gold": "没",
+   "pred": "魔",
+   "count": 1
+  },
+  {
+   "gold": "收",
+   "pred": "兽",
+   "count": 1
+  },
+  {
+   "gold": "述",
+   "pred": "属",
+   "count": 1
+  },
+  {
+   "gold": "货",
+   "pred": "或",
+   "count": 1
+  },
+  {
+   "gold": "未",
+   "pred": "围",
+   "count": 1
+  },
+  {
+   "gold": "方",
+   "pred": "访",
+   "count": 1
+  },
+  {
+   "gold": "即",
+   "pred": "激",
+   "count": 1
+  },
+  {
+   "gold": "正",
+   "pred": "征",
+   "count": 1
+  },
+  {
+   "gold": "植",
+   "pred": "蜘",
+   "count": 1
+  },
+  {
+   "gold": "株",
+   "pred": "蛛",
+   "count": 1
+  },
+  {
+   "gold": "枯",
+   "pred": "苦",
+   "count": 1
+  },
+  {
+   "gold": "松",
+   "pred": "送",
+   "count": 1
+  },
+  {
+   "gold": "似",
+   "pred": "式",
+   "count": 1
+  },
+  {
+   "gold": "库",
+   "pred": "苦",
+   "count": 1
+  },
+  {
+   "gold": "右",
+   "pred": "游",
+   "count": 1
+  },
+  {
+   "gold": "栏",
+   "pred": "览",
+   "count": 1
+  },
+  {
+   "gold": "练",
+   "pred": "联",
+   "count": 1
+  },
+  {
+   "gold": "派",
+   "pred": "牌",
+   "count": 1
+  },
+  {
+   "gold": "莫",
+   "pred": "摩",
+   "count": 1
+  },
+  {
+   "gold": "耳",
+   "pred": "尔",
+   "count": 1
+  },
+  {
+   "gold": "远",
+   "pred": "圆",
+   "count": 1
+  },
+  {
+   "gold": "较",
+   "pred": "角",
+   "count": 1
+  },
+  {
+   "gold": "壬",
+   "pred": "人",
+   "count": 1
+  },
+  {
+   "gold": "癸",
+   "pred": "归",
+   "count": 1
+  },
+  {
+   "gold": "戊",
+   "pred": "无",
+   "count": 1
+  },
+  {
+   "gold": "己",
+   "pred": "稽",
+   "count": 1
+  },
+  {
+   "gold": "艳",
+   "pred": "颜",
+   "count": 1
+  },
+  {
+   "gold": "音",
+   "pred": "引",
+   "count": 1
+  },
+  {
+   "gold": "侍",
+   "pred": "失",
+   "count": 1
+  },
+  {
+   "gold": "坐",
+   "pred": "做",
+   "count": 1
+  },
+  {
+   "gold": "徊",
+   "pred": "怀",
+   "count": 1
+  },
+  {
+   "gold": "久",
+   "pred": "旧",
+   "count": 1
+  },
+  {
+   "gold": "镁",
+   "pred": "美",
+   "count": 1
+  },
+  {
+   "gold": "时",
+   "pred": "视",
+   "count": 1
+  },
+  {
+   "gold": "尖",
+   "pred": "减",
+   "count": 1
+  },
+  {
+   "gold": "凋",
+   "pred": "调",
+   "count": 1
+  },
+  {
+   "gold": "萎",
+   "pred": "为",
+   "count": 1
+  },
+  {
+   "gold": "蓄",
+   "pred": "虚",
+   "count": 1
+  },
+  {
+   "gold": "峻",
+   "pred": "菌",
+   "count": 1
+  },
+  {
+   "gold": "拔",
+   "pred": "吧",
+   "count": 1
+  },
+  {
+   "gold": "微",
+   "pred": "为",
+   "count": 1
+  },
+  {
+   "gold": "概",
+   "pred": "改",
+   "count": 1
+  },
+  {
+   "gold": "括",
+   "pred": "扩",
+   "count": 1
+  },
+  {
+   "gold": "十",
+   "pred": "师",
+   "count": 1
+  },
+  {
+   "gold": "笔",
+   "pred": "鄙",
+   "count": 1
+  },
+  {
+   "gold": "势",
+   "pred": "是",
+   "count": 1
+  },
+  {
+   "gold": "迭",
+   "pred": "跌",
+   "count": 1
+  },
+  {
+   "gold": "荡",
+   "pred": "宕",
+   "count": 1
+  },
+  {
+   "gold": "间",
+   "pred": "检",
+   "count": 1
+  },
+  {
+   "gold": "熙",
+   "pred": "希",
+   "count": 1
+  },
+  {
+   "gold": "王",
+   "pred": "望",
+   "count": 1
+  },
+  {
+   "gold": "案",
+   "pred": "安",
+   "count": 1
+  },
+  {
+   "gold": "厉",
+   "pred": "里",
+   "count": 1
+  },
+  {
+   "gold": "纵",
+   "pred": "总",
+   "count": 1
+  },
+  {
+   "gold": "怜",
+   "pred": "联",
+   "count": 1
+  },
+  {
+   "gold": "直",
+   "pred": "制",
+   "count": 1
+  },
+  {
+   "gold": "私",
+   "pred": "死",
+   "count": 1
+  },
+  {
+   "gold": "许",
+   "pred": "叙",
+   "count": 1
+  },
+  {
+   "gold": "起",
+   "pred": "器",
+   "count": 1
+  },
+  {
+   "gold": "悟",
+   "pred": "无",
+   "count": 1
+  },
+  {
+   "gold": "静",
+   "pred": "惊",
+   "count": 1
+  },
+  {
+   "gold": "腥",
+   "pred": "形",
+   "count": 1
+  },
+  {
+   "gold": "扑",
+   "pred": "谱",
+   "count": 1
+  },
+  {
+   "gold": "皆",
+   "pred": "结",
+   "count": 1
+  },
+  {
+   "gold": "是",
+   "pred": "释",
+   "count": 1
+  },
+  {
+   "gold": "死",
+   "pred": "四",
+   "count": 1
+  },
+  {
+   "gold": "寂",
+   "pred": "季",
+   "count": 1
+  },
+  {
+   "gold": "未",
+   "pred": "魏",
+   "count": 1
+  },
+  {
+   "gold": "央",
+   "pred": "杨",
+   "count": 1
+  },
+  {
+   "gold": "巡",
+   "pred": "驯",
+   "count": 1
+  },
+  {
+   "gold": "抚",
+   "pred": "服",
+   "count": 1
+  },
+  {
+   "gold": "岩",
+   "pred": "眼",
+   "count": 1
+  },
+  {
+   "gold": "洞",
+   "pred": "动",
+   "count": 1
+  },
+  {
+   "gold": "孔",
+   "pred": "空",
+   "count": 1
+  },
+  {
+   "gold": "蜀",
+   "pred": "书",
+   "count": 1
+  },
+  {
+   "gold": "军",
+   "pred": "均",
+   "count": 1
+  },
+  {
+   "gold": "至",
+   "pred": "直",
+   "count": 1
+  },
+  {
+   "gold": "祛",
+   "pred": "去",
+   "count": 1
+  },
+  {
+   "gold": "疤",
+   "pred": "巴",
+   "count": 1
+  },
+  {
+   "gold": "鸡",
+   "pred": "肌",
+   "count": 1
+  },
+  {
+   "gold": "肚",
+   "pred": "度",
+   "count": 1
+  },
+  {
+   "gold": "治",
+   "pred": "值",
+   "count": 1
+  },
+  {
+   "gold": "肩",
+   "pred": "件",
+   "count": 1
+  },
+  {
+   "gold": "炎",
+   "pred": "言",
+   "count": 1
+  },
+  {
+   "gold": "解",
+   "pred": "结",
+   "count": 1
+  },
+  {
+   "gold": "痉",
+   "pred": "晶",
+   "count": 1
+  },
+  {
+   "gold": "莨",
+   "pred": "朗",
+   "count": 1
+  },
+  {
+   "gold": "菪",
+   "pred": "挡",
+   "count": 1
+  },
+  {
+   "gold": "机",
+   "pred": "几",
+   "count": 1
+  },
+  {
+   "gold": "期",
+   "pred": "奇",
+   "count": 1
+  },
+  {
+   "gold": "酒",
+   "pred": "救",
+   "count": 1
+  },
+  {
+   "gold": "疏",
+   "pred": "树",
+   "count": 1
+  },
+  {
+   "gold": "消",
+   "pred": "效",
+   "count": 1
+  },
+  {
+   "gold": "干",
+   "pred": "甘",
+   "count": 1
+  },
+  {
+   "gold": "甘",
+   "pred": "干",
+   "count": 1
+  },
+  {
+   "gold": "寒",
+   "pred": "旱",
+   "count": 1
+  },
+  {
+   "gold": "质",
+   "pred": "之",
+   "count": 1
+  },
+  {
+   "gold": "雌",
+   "pred": "刺",
+   "count": 1
+  },
+  {
+   "gold": "瘀",
+   "pred": "语",
+   "count": 1
+  },
+  {
+   "gold": "止",
+   "pred": "治",
+   "count": 1
+  },
+  {
+   "gold": "板",
+   "pred": "办",
+   "count": 1
+  },
+  {
+   "gold": "常",
+   "pred": "场",
+   "count": 1
+  },
+  {
+   "gold": "畅",
+   "pred": "长",
+   "count": 1
+  },
+  {
+   "gold": "颈",
+   "pred": "晶",
+   "count": 1
+  },
+  {
+   "gold": "手",
+   "pred": "瘦",
+   "count": 1
+  },
+  {
+   "gold": "麻",
+   "pred": "码",
+   "count": 1
+  },
+  {
+   "gold": "抬",
+   "pred": "太",
+   "count": 1
+  },
+  {
+   "gold": "状",
+   "pred": "壮",
+   "count": 1
+  },
+  {
+   "gold": "锯",
+   "pred": "橘",
+   "count": 1
+  },
+  {
+   "gold": "手",
+   "pred": "守",
+   "count": 1
+  },
+  {
+   "gold": "没",
+   "pred": "默",
+   "count": 1
+  },
+  {
+   "gold": "话",
+   "pred": "华",
+   "count": 1
+  },
+  {
+   "gold": "卢",
+   "pred": "陆",
+   "count": 1
+  },
+  {
+   "gold": "颜",
+   "pred": "言",
+   "count": 1
+  },
+  {
+   "gold": "楷",
+   "pred": "开",
+   "count": 1
+  },
+  {
+   "gold": "示",
+   "pred": "室",
+   "count": 1
+  },
+  {
+   "gold": "舰",
+   "pred": "建",
+   "count": 1
+  },
+  {
+   "gold": "倾",
+   "pred": "情",
+   "count": 1
+  },
+  {
+   "gold": "米",
+   "pred": "弥",
+   "count": 1
+  },
+  {
+   "gold": "幸",
+   "pred": "性",
+   "count": 1
+  },
+  {
+   "gold": "望",
+   "pred": "王",
+   "count": 1
+  },
+  {
+   "gold": "故",
+   "pred": "古",
+   "count": 1
+  },
+  {
+   "gold": "弃",
+   "pred": "企",
+   "count": 1
+  },
+  {
+   "gold": "恶",
+   "pred": "鹅",
+   "count": 1
+  },
+  {
+   "gold": "绝",
+   "pred": "决",
+   "count": 1
+  },
+  {
+   "gold": "梦",
+   "pred": "孟",
+   "count": 1
+  },
+  {
+   "gold": "泪",
+   "pred": "磊",
+   "count": 1
+  },
+  {
+   "gold": "夹",
+   "pred": "甲",
+   "count": 1
+  },
+  {
+   "gold": "伟",
+   "pred": "围",
+   "count": 1
+  },
+  {
+   "gold": "物",
+   "pred": "武",
+   "count": 1
+  },
+  {
+   "gold": "界",
+   "pred": "街",
+   "count": 1
+  },
+  {
+   "gold": "炮",
+   "pred": "跑",
+   "count": 1
+  },
+  {
+   "gold": "场",
+   "pred": "长",
+   "count": 1
+  },
+  {
+   "gold": "隆",
+   "pred": "龙",
+   "count": 1
+  },
+  {
+   "gold": "肾",
+   "pred": "神",
+   "count": 1
+  },
+  {
+   "gold": "到",
+   "pred": "导",
+   "count": 1
+  },
+  {
+   "gold": "图",
+   "pred": "吐",
+   "count": 1
+  },
+  {
+   "gold": "细",
+   "pred": "系",
+   "count": 1
+  },
+  {
+   "gold": "鲁",
+   "pred": "陆",
+   "count": 1
+  },
+  {
+   "gold": "绪",
+   "pred": "续",
+   "count": 1
+  },
+  {
+   "gold": "剑",
+   "pred": "间",
+   "count": 1
+  },
+  {
+   "gold": "削",
+   "pred": "学",
+   "count": 1
+  },
+  {
+   "gold": "直",
+   "pred": "至",
+   "count": 1
+  },
+  {
+   "gold": "肖",
+   "pred": "小",
+   "count": 1
+  },
+  {
+   "gold": "若",
+   "pred": "弱",
+   "count": 1
+  },
+  {
+   "gold": "器",
+   "pred": "奇",
+   "count": 1
+  },
+  {
+   "gold": "焦",
+   "pred": "脚",
+   "count": 1
+  },
+  {
+   "gold": "淮",
+   "pred": "踝",
+   "count": 1
+  },
+  {
+   "gold": "莲",
+   "pred": "脸",
+   "count": 1
+  },
+  {
+   "gold": "娜",
+   "pred": "那",
+   "count": 1
+  },
+  {
+   "gold": "逼",
+   "pred": "笔",
+   "count": 1
+  },
+  {
+   "gold": "出",
+   "pred": "触",
+   "count": 1
+  },
+  {
+   "gold": "尸",
+   "pred": "是",
+   "count": 1
+  },
+  {
+   "gold": "炼",
+   "pred": "连",
+   "count": 1
+  },
+  {
+   "gold": "制",
+   "pred": "知",
+   "count": 1
+  },
+  {
+   "gold": "尸",
+   "pred": "识",
+   "count": 1
+  },
+  {
+   "gold": "傀",
+   "pred": "贵",
+   "count": 1
+  },
+  {
+   "gold": "羽",
+   "pred": "余",
+   "count": 1
+  },
+  {
+   "gold": "歌",
+   "pred": "个",
+   "count": 1
+  },
+  {
+   "gold": "使",
+   "pred": "士",
+   "count": 1
+  },
+  {
+   "gold": "抛",
+   "pred": "炮",
+   "count": 1
+  },
+  {
+   "gold": "击",
+   "pred": "机",
+   "count": 1
+  },
+  {
+   "gold": "烈",
+   "pred": "裂",
+   "count": 1
+  },
+  {
+   "gold": "风",
+   "pred": "缝",
+   "count": 1
+  },
+  {
+   "gold": "他",
+   "pred": "塌",
+   "count": 1
+  },
+  {
+   "gold": "指",
+   "pred": "只",
+   "count": 1
+  },
+  {
+   "gold": "陆",
+   "pred": "露",
+   "count": 1
+  },
+  {
+   "gold": "菲",
+   "pred": "费",
+   "count": 1
+  },
+  {
+   "gold": "那",
+   "pred": "纳",
+   "count": 1
+  },
+  {
+   "gold": "一",
+   "pred": "宜",
+   "count": 1
+  },
+  {
+   "gold": "庆",
+   "pred": "情",
+   "count": 1
+  },
+  {
+   "gold": "嘻",
+   "pred": "嬉",
+   "count": 1
+  },
+  {
+   "gold": "嘻",
+   "pred": "戏",
+   "count": 1
+  },
+  {
+   "gold": "啥",
+   "pred": "杀",
+   "count": 1
+  },
+  {
+   "gold": "玉",
+   "pred": "鱼",
+   "count": 1
+  },
+  {
+   "gold": "喔",
+   "pred": "哦",
+   "count": 1
+  },
+  {
+   "gold": "里",
+   "pred": "李",
+   "count": 1
+  },
+  {
+   "gold": "弄",
+   "pred": "龙",
+   "count": 1
+  },
+  {
+   "gold": "翰",
+   "pred": "韩",
+   "count": 1
+  },
+  {
+   "gold": "翻",
+   "pred": "饭",
+   "count": 1
+  },
+  {
+   "gold": "七",
+   "pred": "气",
+   "count": 1
+  },
+  {
+   "gold": "夕",
+   "pred": "息",
+   "count": 1
+  },
+  {
+   "gold": "手",
+   "pred": "收",
+   "count": 1
+  },
+  {
+   "gold": "机",
+   "pred": "集",
+   "count": 1
+  },
+  {
+   "gold": "劲",
+   "pred": "进",
+   "count": 1
+  },
+  {
+   "gold": "样",
+   "pred": "养",
+   "count": 1
+  },
+  {
+   "gold": "纸",
+   "pred": "殖",
+   "count": 1
+  },
+  {
+   "gold": "应",
+   "pred": "赢",
+   "count": 1
+  },
+  {
+   "gold": "出",
+   "pred": "畜",
+   "count": 1
+  },
+  {
+   "gold": "执",
+   "pred": "知",
+   "count": 1
+  },
+  {
+   "gold": "导",
+   "pred": "道",
+   "count": 1
+  },
+  {
+   "gold": "猜",
+   "pred": "采",
+   "count": 1
+  },
+  {
+   "gold": "与",
+   "pred": "雨",
+   "count": 1
+  },
+  {
+   "gold": "合",
+   "pred": "何",
+   "count": 1
+  },
+  {
+   "gold": "片",
+   "pred": "篇",
+   "count": 1
+  },
+  {
+   "gold": "映",
+   "pred": "应",
+   "count": 1
+  },
+  {
+   "gold": "城",
+   "pred": "成",
+   "count": 1
+  },
+  {
+   "gold": "影",
+   "pred": "营",
+   "count": 1
+  },
+  {
+   "gold": "吴",
+   "pred": "五",
+   "count": 1
+  },
+  {
+   "gold": "吉",
+   "pred": "几",
+   "count": 1
+  },
+  {
+   "gold": "卜",
+   "pred": "玻",
+   "count": 1
+  },
+  {
+   "gold": "力",
+   "pred": "璃",
+   "count": 1
+  },
+  {
+   "gold": "得",
+   "pred": "德",
+   "count": 1
+  },
+  {
+   "gold": "奇",
+   "pred": "器",
+   "count": 1
+  },
+  {
+   "gold": "才",
+   "pred": "材",
+   "count": 1
+  },
+  {
+   "gold": "冈",
+   "pred": "岗",
+   "count": 1
+  },
+  {
+   "gold": "诡",
+   "pred": "轨",
+   "count": 1
+  },
+  {
+   "gold": "计",
+   "pred": "迹",
+   "count": 1
+  },
+  {
+   "gold": "情",
+   "pred": "青",
+   "count": 1
+  },
+  {
+   "gold": "杀",
+   "pred": "鲨",
+   "count": 1
+  },
+  {
+   "gold": "犯",
+   "pred": "反",
+   "count": 1
+  },
+  {
+   "gold": "搬",
+   "pred": "办",
+   "count": 1
+  },
+  {
+   "gold": "镀",
+   "pred": "读",
+   "count": 1
+  },
+  {
+   "gold": "乃",
+   "pred": "奶",
+   "count": 1
+  },
+  {
+   "gold": "役",
+   "pred": "一",
+   "count": 1
+  },
+  {
+   "gold": "骑",
+   "pred": "起",
+   "count": 1
+  },
+  {
+   "gold": "马",
+   "pred": "码",
+   "count": 1
+  },
+  {
+   "gold": "刮",
+   "pred": "挂",
+   "count": 1
+  },
+  {
+   "gold": "惊",
+   "pred": "敬",
+   "count": 1
+  },
+  {
+   "gold": "警",
+   "pred": "敬",
+   "count": 1
+  },
+  {
+   "gold": "卫",
+   "pred": "畏",
+   "count": 1
+  },
+  {
+   "gold": "搂",
+   "pred": "漏",
+   "count": 1
+  },
+  {
+   "gold": "鞭",
+   "pred": "变",
+   "count": 1
+  },
+  {
+   "gold": "待",
+   "pred": "带",
+   "count": 1
+  },
+  {
+   "gold": "就",
+   "pred": "疚",
+   "count": 1
+  },
+  {
+   "gold": "收",
+   "pred": "熟",
+   "count": 1
+  },
+  {
+   "gold": "率",
+   "pred": "律",
+   "count": 1
+  },
+  {
+   "gold": "是",
+   "pred": "师",
+   "count": 1
+  },
+  {
+   "gold": "为",
+   "pred": "卫",
+   "count": 1
+  },
+  {
+   "gold": "啥",
+   "pred": "沙",
+   "count": 1
+  },
+  {
+   "gold": "该",
+   "pred": "盖",
+   "count": 1
+  },
+  {
+   "gold": "找",
+   "pred": "招",
+   "count": 1
+  },
+  {
+   "gold": "逗",
+   "pred": "都",
+   "count": 1
+  },
+  {
+   "gold": "选",
+   "pred": "旋",
+   "count": 1
+  },
+  {
+   "gold": "数",
+   "pred": "树",
+   "count": 1
+  },
+  {
+   "gold": "栈",
+   "pred": "斩",
+   "count": 1
+  },
+  {
+   "gold": "湿",
+   "pred": "师",
+   "count": 1
+  },
+  {
+   "gold": "解",
+   "pred": "写",
+   "count": 1
+  },
+  {
+   "gold": "文",
+   "pred": "问",
+   "count": 1
+  },
+  {
+   "gold": "首",
+   "pred": "手",
+   "count": 1
+  },
+  {
+   "gold": "链",
+   "pred": "连",
+   "count": 1
+  },
+  {
+   "gold": "挤",
+   "pred": "记",
+   "count": 1
+  },
+  {
+   "gold": "重",
+   "pred": "终",
+   "count": 1
+  },
+  {
+   "gold": "个",
+   "pred": "格",
+   "count": 1
+  },
+  {
+   "gold": "同",
+   "pred": "通",
+   "count": 1
+  },
+  {
+   "gold": "里",
+   "pred": "利",
+   "count": 1
+  },
+  {
+   "gold": "键",
+   "pred": "检",
+   "count": 1
+  },
+  {
+   "gold": "联",
+   "pred": "敛",
+   "count": 1
+  },
+  {
+   "gold": "及",
+   "pred": "给",
+   "count": 1
+  },
+  {
+   "gold": "与",
+   "pred": "予",
+   "count": 1
+  },
+  {
+   "gold": "空",
+   "pred": "孔",
+   "count": 1
+  },
+  {
+   "gold": "夺",
+   "pred": "多",
+   "count": 1
+  },
+  {
+   "gold": "财",
+   "pred": "彩",
+   "count": 1
+  },
+  {
+   "gold": "早",
+   "pred": "造",
+   "count": 1
+  },
+  {
+   "gold": "问",
+   "pred": "文",
+   "count": 1
+  },
+  {
+   "gold": "格",
+   "pred": "各",
+   "count": 1
+  },
+  {
+   "gold": "认",
+   "pred": "人",
+   "count": 1
+  },
+  {
+   "gold": "稠",
+   "pred": "筹",
+   "count": 1
+  },
+  {
+   "gold": "采",
+   "pred": "才",
+   "count": 1
+  },
+  {
+   "gold": "捞",
+   "pred": "佬",
+   "count": 1
+  },
+  {
+   "gold": "为",
+   "pred": "维",
+   "count": 1
+  },
+  {
+   "gold": "堵",
+   "pred": "毒",
+   "count": 1
+  },
+  {
+   "gold": "气",
+   "pred": "器",
+   "count": 1
+  },
+  {
+   "gold": "或",
+   "pred": "豁",
+   "count": 1
+  },
+  {
+   "gold": "延",
+   "pred": "沿",
+   "count": 1
+  },
+  {
+   "gold": "喻",
+   "pred": "域",
+   "count": 1
+  },
+  {
+   "gold": "经",
+   "pred": "惊",
+   "count": 1
+  },
+  {
+   "gold": "写",
+   "pred": "鞋",
+   "count": 1
+  },
+  {
+   "gold": "朵",
+   "pred": "多",
+   "count": 1
+  },
+  {
+   "gold": "节",
+   "pred": "洁",
+   "count": 1
+  },
+  {
+   "gold": "甥",
+   "pred": "生",
+   "count": 1
+  },
+  {
+   "gold": "超",
+   "pred": "吵",
+   "count": 1
+  },
+  {
+   "gold": "晒",
+   "pred": "筛",
+   "count": 1
+  },
+  {
+   "gold": "单",
+   "pred": "蛋",
+   "count": 1
+  },
+  {
+   "gold": "幺",
+   "pred": "要",
+   "count": 1
+  },
+  {
+   "gold": "餐",
+   "pred": "残",
+   "count": 1
+  },
+  {
+   "gold": "孜",
+   "pred": "自",
+   "count": 1
+  },
+  {
+   "gold": "欺",
+   "pred": "气",
+   "count": 1
+  },
+  {
+   "gold": "凉",
+   "pred": "亮",
+   "count": 1
+  },
+  {
+   "gold": "菜",
+   "pred": "猜",
+   "count": 1
+  },
+  {
+   "gold": "肥",
+   "pred": "非",
+   "count": 1
+  },
+  {
+   "gold": "肠",
+   "pred": "常",
+   "count": 1
+  },
+  {
+   "gold": "绝",
+   "pred": "爵",
+   "count": 1
+  },
+  {
+   "gold": "脖",
+   "pred": "博",
+   "count": 1
+  },
+  {
+   "gold": "装",
+   "pred": "壮",
+   "count": 1
+  },
+  {
+   "gold": "爆",
+   "pred": "包",
+   "count": 1
+  },
+  {
+   "gold": "登",
+   "pred": "等",
+   "count": 1
+  },
+  {
+   "gold": "褪",
+   "pred": "腿",
+   "count": 1
+  },
+  {
+   "gold": "色",
+   "pred": "筛",
+   "count": 1
+  },
+  {
+   "gold": "排",
+   "pred": "拍",
+   "count": 1
+  },
+  {
+   "gold": "脸",
+   "pred": "连",
+   "count": 1
+  },
+  {
+   "gold": "姨",
+   "pred": "一",
+   "count": 1
+  },
+  {
+   "gold": "坤",
+   "pred": "昆",
+   "count": 1
+  },
+  {
+   "gold": "繁",
+   "pred": "泛",
+   "count": 1
+  },
+  {
+   "gold": "问",
+   "pred": "闻",
+   "count": 1
+  },
+  {
+   "gold": "一",
+   "pred": "医",
+   "count": 1
+  },
+  {
+   "gold": "厦",
+   "pred": "沙",
+   "count": 1
+  },
+  {
+   "gold": "桥",
+   "pred": "翘",
+   "count": 1
+  },
+  {
+   "gold": "摄",
+   "pred": "蛇",
+   "count": 1
+  },
+  {
+   "gold": "郎",
+   "pred": "狼",
+   "count": 1
+  },
+  {
+   "gold": "爷",
+   "pred": "夜",
+   "count": 1
+  },
+  {
+   "gold": "温",
+   "pred": "稳",
+   "count": 1
+  },
+  {
+   "gold": "衙",
+   "pred": "压",
+   "count": 1
+  },
+  {
+   "gold": "役",
+   "pred": "抑",
+   "count": 1
+  },
+  {
+   "gold": "齐",
+   "pred": "启",
+   "count": 1
+  },
+  {
+   "gold": "折",
+   "pred": "者",
+   "count": 1
+  },
+  {
+   "gold": "蒋",
+   "pred": "将",
+   "count": 1
+  },
+  {
+   "gold": "志",
+   "pred": "职",
+   "count": 1
+  },
+  {
+   "gold": "综",
+   "pred": "总",
+   "count": 1
+  },
+  {
+   "gold": "述",
+   "pred": "数",
+   "count": 1
+  },
+  {
+   "gold": "豫",
+   "pred": "与",
+   "count": 1
+  },
+  {
+   "gold": "吵",
+   "pred": "潮",
+   "count": 1
+  },
+  {
+   "gold": "宝",
+   "pred": "报",
+   "count": 1
+  },
+  {
+   "gold": "室",
+   "pred": "世",
+   "count": 1
+  },
+  {
+   "gold": "劫",
+   "pred": "皆",
+   "count": 1
+  },
+  {
+   "gold": "景",
+   "pred": "敬",
+   "count": 1
+  },
+  {
+   "gold": "精",
+   "pred": "竞",
+   "count": 1
+  },
+  {
+   "gold": "沪",
+   "pred": "互",
+   "count": 1
+  },
+  {
+   "gold": "蓉",
+   "pred": "融",
+   "count": 1
+  },
+  {
+   "gold": "频",
+   "pred": "品",
+   "count": 1
+  },
+  {
+   "gold": "长",
+   "pred": "章",
+   "count": 1
+  },
+  {
+   "gold": "称",
+   "pred": "程",
+   "count": 1
+  },
+  {
+   "gold": "务",
+   "pred": "屋",
+   "count": 1
+  },
+  {
+   "gold": "接",
+   "pred": "节",
+   "count": 1
+  },
+  {
+   "gold": "生",
+   "pred": "省",
+   "count": 1
+  },
+  {
+   "gold": "烨",
+   "pred": "叶",
+   "count": 1
+  },
+  {
+   "gold": "新",
+   "pred": "芯",
+   "count": 1
+  },
+  {
+   "gold": "碳",
+   "pred": "炭",
+   "count": 1
+  },
+  {
+   "gold": "裙",
+   "pred": "群",
+   "count": 1
+  },
+  {
+   "gold": "轴",
+   "pred": "洲",
+   "count": 1
+  },
+  {
+   "gold": "基",
+   "pred": "激",
+   "count": 1
+  },
+  {
+   "gold": "称",
+   "pred": "城",
+   "count": 1
+  },
+  {
+   "gold": "企",
+   "pred": "奇",
+   "count": 1
+  },
+  {
+   "gold": "隆",
+   "pred": "陇",
+   "count": 1
+  },
+  {
+   "gold": "间",
+   "pred": "箭",
+   "count": 1
+  },
+  {
+   "gold": "橱",
+   "pred": "处",
+   "count": 1
+  },
+  {
+   "gold": "之",
+   "pred": "职",
+   "count": 1
+  },
+  {
+   "gold": "基",
+   "pred": "机",
+   "count": 1
+  },
+  {
+   "gold": "水",
+   "pred": "睡",
+   "count": 1
+  },
+  {
+   "gold": "绮",
+   "pred": "其",
+   "count": 1
+  },
+  {
+   "gold": "籍",
+   "pred": "集",
+   "count": 1
+  },
+  {
+   "gold": "韦",
+   "pred": "为",
+   "count": 1
+  },
+  {
+   "gold": "足",
+   "pred": "租",
+   "count": 1
+  },
+  {
+   "gold": "镜",
+   "pred": "劲",
+   "count": 1
+  },
+  {
+   "gold": "膏",
+   "pred": "搞",
+   "count": 1
+  },
+  {
+   "gold": "都",
+   "pred": "读",
+   "count": 1
+  },
+  {
+   "gold": "块",
+   "pred": "快",
+   "count": 1
+  },
+  {
+   "gold": "结",
+   "pred": "接",
+   "count": 1
+  },
+  {
+   "gold": "克",
+   "pred": "可",
+   "count": 1
+  },
+  {
+   "gold": "霉",
+   "pred": "美",
+   "count": 1
+  },
+  {
+   "gold": "唑",
+   "pred": "做",
+   "count": 1
+  },
+  {
+   "gold": "咳",
+   "pred": "可",
+   "count": 1
+  },
+  {
+   "gold": "必",
+   "pred": "比",
+   "count": 1
+  },
+  {
+   "gold": "止",
+   "pred": "枝",
+   "count": 1
+  },
+  {
+   "gold": "服",
+   "pred": "富",
+   "count": 1
+  },
+  {
+   "gold": "毒",
+   "pred": "读",
+   "count": 1
+  },
+  {
+   "gold": "窜",
+   "pred": "篡",
+   "count": 1
+  },
+  {
+   "gold": "轻",
+   "pred": "清",
+   "count": 1
+  },
+  {
+   "gold": "笔",
+   "pred": "壁",
+   "count": 1
+  },
+  {
+   "gold": "录",
+   "pred": "炉",
+   "count": 1
+  },
+  {
+   "gold": "已",
+   "pred": "议",
+   "count": 1
+  },
+  {
+   "gold": "房",
+   "pred": "防",
+   "count": 1
+  },
+  {
+   "gold": "闫",
+   "pred": "严",
+   "count": 1
+  },
+  {
+   "gold": "颜",
+   "pred": "严",
+   "count": 1
+  },
+  {
+   "gold": "戴",
+   "pred": "带",
+   "count": 1
+  },
+  {
+   "gold": "愤",
+   "pred": "氛",
+   "count": 1
+  },
+  {
+   "gold": "表",
+   "pred": "标",
+   "count": 1
+  },
+  {
+   "gold": "枣",
+   "pred": "遭",
+   "count": 1
+  },
+  {
+   "gold": "西",
+   "pred": "细",
+   "count": 1
+  },
+  {
+   "gold": "徐",
+   "pred": "许",
+   "count": 1
+  },
+  {
+   "gold": "押",
+   "pred": "压",
+   "count": 1
+  },
+  {
+   "gold": "属",
+   "pred": "述",
+   "count": 1
+  },
+  {
+   "gold": "剪",
+   "pred": "尖",
+   "count": 1
+  },
+  {
+   "gold": "撬",
+   "pred": "巧",
+   "count": 1
+  },
+  {
+   "gold": "锁",
+   "pred": "所",
+   "count": 1
+  },
+  {
+   "gold": "室",
+   "pred": "实",
+   "count": 1
+  },
+  {
+   "gold": "致",
+   "pred": "指",
+   "count": 1
+  },
+  {
+   "gold": "装",
+   "pred": "撞",
+   "count": 1
+  },
+  {
+   "gold": "慢",
+   "pred": "蛮",
+   "count": 1
+  },
+  {
+   "gold": "媚",
+   "pred": "没",
+   "count": 1
+  },
+  {
+   "gold": "雷",
+   "pred": "类",
+   "count": 1
+  },
+  {
+   "gold": "者",
+   "pred": "遮",
+   "count": 1
+  },
+  {
+   "gold": "眼",
+   "pred": "掩",
+   "count": 1
+  },
+  {
+   "gold": "艘",
+   "pred": "搜",
+   "count": 1
+  },
+  {
+   "gold": "艇",
+   "pred": "听",
+   "count": 1
+  },
+  {
+   "gold": "劳",
+   "pred": "老",
+   "count": 1
+  },
+  {
+   "gold": "引",
+   "pred": "因",
+   "count": 1
+  },
+  {
+   "gold": "动",
+   "pred": "冻",
+   "count": 1
+  },
+  {
+   "gold": "巫",
+   "pred": "误",
+   "count": 1
+  },
+  {
+   "gold": "杀",
+   "pred": "啥",
+   "count": 1
+  },
+  {
+   "gold": "身",
+   "pred": "深",
+   "count": 1
+  },
+  {
+   "gold": "死",
+   "pred": "思",
+   "count": 1
+  },
+  {
+   "gold": "世",
+   "pred": "施",
+   "count": 1
+  },
+  {
+   "gold": "肚",
+   "pred": "独",
+   "count": 1
+  },
+  {
+   "gold": "里",
+   "pred": "立",
+   "count": 1
+  },
+  {
+   "gold": "燕",
+   "pred": "艳",
+   "count": 1
+  },
+  {
+   "gold": "盟",
+   "pred": "梦",
+   "count": 1
+  },
+  {
+   "gold": "掮",
+   "pred": "欠",
+   "count": 1
+  },
+  {
+   "gold": "世",
+   "pred": "史",
+   "count": 1
+  },
+  {
+   "gold": "叔",
+   "pred": "属",
+   "count": 1
+  },
+  {
+   "gold": "沈",
+   "pred": "身",
+   "count": 1
+  },
+  {
+   "gold": "南",
+   "pred": "男",
+   "count": 1
+  },
+  {
+   "gold": "破",
+   "pred": "婆",
+   "count": 1
+  },
+  {
+   "gold": "肚",
+   "pred": "读",
+   "count": 1
+  },
+  {
+   "gold": "莫",
+   "pred": "墨",
+   "count": 1
+  },
+  {
+   "gold": "是",
+   "pred": "始",
+   "count": 1
+  },
+  {
+   "gold": "中",
+   "pred": "终",
+   "count": 1
+  },
+  {
+   "gold": "将",
+   "pred": "奖",
+   "count": 1
+  },
+  {
+   "gold": "里",
+   "pred": "理",
+   "count": 1
+  },
+  {
+   "gold": "离",
+   "pred": "力",
+   "count": 1
+  },
+  {
+   "gold": "捶",
+   "pred": "锤",
+   "count": 1
+  },
+  {
+   "gold": "史",
+   "pred": "实",
+   "count": 1
+  },
+  {
+   "gold": "基",
+   "pred": "际",
+   "count": 1
+  },
+  {
+   "gold": "渥",
+   "pred": "我",
+   "count": 1
+  },
+  {
+   "gold": "避",
+   "pred": "比",
+   "count": 1
+  },
+  {
+   "gold": "著",
+   "pred": "诸",
+   "count": 1
+  },
+  {
+   "gold": "格",
+   "pred": "葛",
+   "count": 1
+  },
+  {
+   "gold": "柏",
+   "pred": "百",
+   "count": 1
+  },
+  {
+   "gold": "骏",
+   "pred": "军",
+   "count": 1
+  },
+  {
+   "gold": "葛",
+   "pred": "格",
+   "count": 1
+  },
+  {
+   "gold": "素",
+   "pred": "苏",
+   "count": 1
+  },
+  {
+   "gold": "势",
+   "pred": "实",
+   "count": 1
+  },
+  {
+   "gold": "及",
+   "pred": "集",
+   "count": 1
+  },
+  {
+   "gold": "涝",
+   "pred": "老",
+   "count": 1
+  },
+  {
+   "gold": "间",
+   "pred": "见",
+   "count": 1
+  },
+  {
+   "gold": "调",
+   "pred": "掉",
+   "count": 1
+  },
+  {
+   "gold": "涌",
+   "pred": "俑",
+   "count": 1
+  },
+  {
+   "gold": "心",
+   "pred": "信",
+   "count": 1
+  },
+  {
+   "gold": "画",
+   "pred": "化",
+   "count": 1
+  },
+  {
+   "gold": "焚",
+   "pred": "粉",
+   "count": 1
+  },
+  {
+   "gold": "尸",
+   "pred": "饰",
+   "count": 1
+  },
+  {
+   "gold": "赌",
+   "pred": "睹",
+   "count": 1
+  },
+  {
+   "gold": "风",
+   "pred": "锋",
+   "count": 1
+  },
+  {
+   "gold": "匿",
+   "pred": "你",
+   "count": 1
+  },
+  {
+   "gold": "节",
+   "pred": "结",
+   "count": 1
+  },
+  {
+   "gold": "深",
+   "pred": "沈",
+   "count": 1
+  },
+  {
+   "gold": "圳",
+   "pred": "镇",
+   "count": 1
+  },
+  {
+   "gold": "垫",
+   "pred": "颠",
+   "count": 1
+  },
+  {
+   "gold": "付",
+   "pred": "覆",
+   "count": 1
+  },
+  {
+   "gold": "橙",
+   "pred": "称",
+   "count": 1
+  },
+  {
+   "gold": "天",
+   "pred": "添",
+   "count": 1
+  },
+  {
+   "gold": "嘉",
+   "pred": "加",
+   "count": 1
+  },
+  {
+   "gold": "禾",
+   "pred": "合",
+   "count": 1
+  },
+  {
+   "gold": "将",
+   "pred": "降",
+   "count": 1
+  },
+  {
+   "gold": "至",
+   "pred": "质",
+   "count": 1
+  },
+  {
+   "gold": "爱",
+   "pred": "暧",
+   "count": 1
+  },
+  {
+   "gold": "美",
+   "pred": "昧",
+   "count": 1
+  },
+  {
+   "gold": "应",
+   "pred": "映",
+   "count": 1
+  },
+  {
+   "gold": "剑",
+   "pred": "建",
+   "count": 1
+  },
+  {
+   "gold": "意",
+   "pred": "议",
+   "count": 1
+  },
+  {
+   "gold": "泻",
+   "pred": "写",
+   "count": 1
+  },
+  {
+   "gold": "阻",
+   "pred": "祖",
+   "count": 1
+  },
+  {
+   "gold": "机",
+   "pred": "迹",
+   "count": 1
+  },
+  {
+   "gold": "眼",
+   "pred": "烟",
+   "count": 1
+  },
+  {
+   "gold": "的",
+   "pred": "滴",
+   "count": 1
+  },
+  {
+   "gold": "浸",
+   "pred": "金",
+   "count": 1
+  },
+  {
+   "gold": "周",
+   "pred": "洲",
+   "count": 1
+  },
+  {
+   "gold": "袋",
+   "pred": "带",
+   "count": 1
+  },
+  {
+   "gold": "牙",
+   "pred": "芽",
+   "count": 1
+  },
+  {
+   "gold": "骨",
+   "pred": "菇",
+   "count": 1
+  },
+  {
+   "gold": "寓",
+   "pred": "与",
+   "count": 1
+  },
+  {
+   "gold": "漳",
+   "pred": "张",
+   "count": 1
+  },
+  {
+   "gold": "生",
+   "pred": "胜",
+   "count": 1
+  },
+  {
+   "gold": "雨",
+   "pred": "鱼",
+   "count": 1
+  },
+  {
+   "gold": "曰",
+   "pred": "月",
+   "count": 1
+  },
+  {
+   "gold": "谄",
+   "pred": "产",
+   "count": 1
+  },
+  {
+   "gold": "邪",
+   "pred": "些",
+   "count": 1
+  },
+  {
+   "gold": "躲",
+   "pred": "多",
+   "count": 1
+  },
+  {
+   "gold": "庭",
+   "pred": "停",
+   "count": 1
+  },
+  {
+   "gold": "归",
+   "pred": "贵",
+   "count": 1
+  },
+  {
+   "gold": "焉",
+   "pred": "言",
+   "count": 1
+  },
+  {
+   "gold": "聚",
+   "pred": "举",
+   "count": 1
+  },
+  {
+   "gold": "物",
+   "pred": "无",
+   "count": 1
+  },
+  {
+   "gold": "生",
+   "pred": "声",
+   "count": 1
+  },
+  {
+   "gold": "诸",
+   "pred": "主",
+   "count": 1
+  },
+  {
+   "gold": "及",
+   "pred": "击",
+   "count": 1
+  },
+  {
+   "gold": "彼",
+   "pred": "必",
+   "count": 1
+  },
+  {
+   "gold": "设",
+   "pred": "舍",
+   "count": 1
+  },
+  {
+   "gold": "抑",
+   "pred": "一",
+   "count": 1
+  },
+  {
+   "gold": "应",
+   "pred": "盈",
+   "count": 1
+  },
+  {
+   "gold": "腐",
+   "pred": "负",
+   "count": 1
+  },
+  {
+   "gold": "对",
+   "pred": "队",
+   "count": 1
+  },
+  {
+   "gold": "伟",
+   "pred": "卫",
+   "count": 1
+  },
+  {
+   "gold": "涝",
+   "pred": "捞",
+   "count": 1
+  },
+  {
+   "gold": "维",
+   "pred": "卫",
+   "count": 1
+  },
+  {
+   "gold": "钰",
+   "pred": "育",
+   "count": 1
+  },
+  {
+   "gold": "衡",
+   "pred": "恒",
+   "count": 1
+  },
+  {
+   "gold": "住",
+   "pred": "助",
+   "count": 1
+  },
+  {
+   "gold": "往",
+   "pred": "网",
+   "count": 1
+  },
+  {
+   "gold": "安",
+   "pred": "案",
+   "count": 1
+  },
+  {
+   "gold": "检",
+   "pred": "件",
+   "count": 1
+  },
+  {
+   "gold": "原",
+   "pred": "愿",
+   "count": 1
+  },
+  {
+   "gold": "侨",
+   "pred": "乔",
+   "count": 1
+  },
+  {
+   "gold": "长",
+   "pred": "涨",
+   "count": 1
+  },
+  {
+   "gold": "姓",
+   "pred": "兴",
+   "count": 1
+  },
+  {
+   "gold": "粮",
+   "pred": "梁",
+   "count": 1
+  },
+  {
+   "gold": "企",
+   "pred": "启",
+   "count": 1
+  },
+  {
+   "gold": "东",
+   "pred": "动",
+   "count": 1
+  },
+  {
+   "gold": "万",
+   "pred": "玩",
+   "count": 1
+  },
+  {
+   "gold": "园",
+   "pred": "院",
+   "count": 1
+  },
+  {
+   "gold": "景",
+   "pred": "精",
+   "count": 1
+  },
+  {
+   "gold": "浩",
+   "pred": "好",
+   "count": 1
+  },
+  {
+   "gold": "以",
+   "pred": "疫",
+   "count": 1
+  },
+  {
+   "gold": "侧",
+   "pred": "测",
+   "count": 1
+  },
+  {
+   "gold": "倾",
+   "pred": "请",
+   "count": 1
+  },
+  {
+   "gold": "或",
+   "pred": "获",
+   "count": 1
+  },
+  {
+   "gold": "士",
+   "pred": "识",
+   "count": 1
+  },
+  {
+   "gold": "血",
+   "pred": "写",
+   "count": 1
+  },
+  {
+   "gold": "试",
+   "pred": "施",
+   "count": 1
+  },
+  {
+   "gold": "按",
+   "pred": "安",
+   "count": 1
+  },
+  {
+   "gold": "叭",
+   "pred": "吧",
+   "count": 1
+  },
+  {
+   "gold": "连",
+   "pred": "练",
+   "count": 1
+  },
+  {
+   "gold": "栽",
+   "pred": "在",
+   "count": 1
+  },
+  {
+   "gold": "前",
+   "pred": "牵",
+   "count": 1
+  },
+  {
+   "gold": "欠",
+   "pred": "钱",
+   "count": 1
+  },
+  {
+   "gold": "还",
+   "pred": "嗨",
+   "count": 1
+  },
+  {
+   "gold": "质",
+   "pred": "脂",
+   "count": 1
+  },
+  {
+   "gold": "咬",
+   "pred": "药",
+   "count": 1
+  },
+  {
+   "gold": "挡",
+   "pred": "当",
+   "count": 1
+  },
+  {
+   "gold": "的",
+   "pred": "第",
+   "count": 1
+  },
+  {
+   "gold": "驱",
+   "pred": "去",
+   "count": 1
+  },
+  {
+   "gold": "应",
+   "pred": "嬴",
+   "count": 1
+  },
+  {
+   "gold": "语",
+   "pred": "于",
+   "count": 1
+  },
+  {
+   "gold": "付",
+   "pred": "服",
+   "count": 1
+  },
+  {
+   "gold": "抵",
+   "pred": "地",
+   "count": 1
+  },
+  {
+   "gold": "偿",
+   "pred": "场",
+   "count": 1
+  },
+  {
+   "gold": "返",
+   "pred": "反",
+   "count": 1
+  },
+  {
+   "gold": "工",
+   "pred": "攻",
+   "count": 1
+  },
+  {
+   "gold": "除",
+   "pred": "处",
+   "count": 1
+  },
+  {
+   "gold": "协",
+   "pred": "写",
+   "count": 1
+  },
+  {
+   "gold": "书",
+   "pred": "术",
+   "count": 1
+  },
+  {
+   "gold": "器",
+   "pred": "气",
+   "count": 1
+  },
+  {
+   "gold": "议",
+   "pred": "以",
+   "count": 1
+  },
+  {
+   "gold": "具",
+   "pred": "局",
+   "count": 1
+  },
+  {
+   "gold": "剂",
+   "pred": "际",
+   "count": 1
+  },
+  {
+   "gold": "各",
+   "pred": "歌",
+   "count": 1
+  },
+  {
+   "gold": "益",
+   "pred": "艺",
+   "count": 1
+  },
+  {
+   "gold": "每",
+   "pred": "没",
+   "count": 1
+  },
+  {
+   "gold": "室",
+   "pred": "式",
+   "count": 1
+  },
+  {
+   "gold": "隔",
+   "pred": "个",
+   "count": 1
+  },
+  {
+   "gold": "被",
+   "pred": "备",
+   "count": 1
+  },
+  {
+   "gold": "甲",
+   "pred": "价",
+   "count": 1
+  },
+  {
+   "gold": "狮",
+   "pred": "市",
+   "count": 1
+  },
+  {
+   "gold": "狮",
+   "pred": "事",
+   "count": 1
+  },
+  {
+   "gold": "危",
+   "pred": "为",
+   "count": 1
+  },
+  {
+   "gold": "配",
+   "pred": "陪",
+   "count": 1
+  },
+  {
+   "gold": "芽",
+   "pred": "亚",
+   "count": 1
+  },
+  {
+   "gold": "艾",
+   "pred": "爱",
+   "count": 1
+  },
+  {
+   "gold": "酒",
+   "pred": "就",
+   "count": 1
+  },
+  {
+   "gold": "现",
+   "pred": "鲜",
+   "count": 1
+  },
+  {
+   "gold": "聚",
+   "pred": "据",
+   "count": 1
+  },
+  {
+   "gold": "己",
+   "pred": "姬",
+   "count": 1
+  },
+  {
+   "gold": "榕",
+   "pred": "荣",
+   "count": 1
+  },
+  {
+   "gold": "匪",
+   "pred": "费",
+   "count": 1
+  },
+  {
+   "gold": "位",
+   "pred": "味",
+   "count": 1
+  },
+  {
+   "gold": "死",
+   "pred": "私",
+   "count": 1
+  },
+  {
+   "gold": "远",
+   "pred": "院",
+   "count": 1
+  },
+  {
+   "gold": "初",
+   "pred": "触",
+   "count": 1
+  },
+  {
+   "gold": "冬",
+   "pred": "动",
+   "count": 1
+  },
+  {
+   "gold": "晕",
+   "pred": "云",
+   "count": 1
+  },
+  {
+   "gold": "越",
+   "pred": "月",
+   "count": 1
+  },
+  {
+   "gold": "申",
+   "pred": "深",
+   "count": 1
+  },
+  {
+   "gold": "琼",
+   "pred": "穷",
+   "count": 1
+  },
+  {
+   "gold": "赚",
+   "pred": "转",
+   "count": 1
+  },
+  {
+   "gold": "痛",
+   "pred": "通",
+   "count": 1
+  },
+  {
+   "gold": "茶",
+   "pred": "叉",
+   "count": 1
+  },
+  {
+   "gold": "菇",
+   "pred": "骨",
+   "count": 1
+  },
+  {
+   "gold": "短",
+   "pred": "断",
+   "count": 1
+  },
+  {
+   "gold": "亚",
+   "pred": "压",
+   "count": 1
+  },
+  {
+   "gold": "光",
+   "pred": "广",
+   "count": 1
+  },
+  {
+   "gold": "涂",
+   "pred": "凸",
+   "count": 1
+  },
+  {
+   "gold": "党",
+   "pred": "档",
+   "count": 1
+  },
+  {
+   "gold": "班",
+   "pred": "般",
+   "count": 1
+  },
+  {
+   "gold": "剪",
+   "pred": "建",
+   "count": 1
+  },
+  {
+   "gold": "裁",
+   "pred": "材",
+   "count": 1
+  },
+  {
+   "gold": "姿",
+   "pred": "字",
+   "count": 1
+  },
+  {
+   "gold": "充",
+   "pred": "重",
+   "count": 1
+  },
+  {
+   "gold": "详",
+   "pred": "象",
+   "count": 1
+  },
+  {
+   "gold": "博",
+   "pred": "播",
+   "count": 1
+  },
+  {
+   "gold": "为",
+   "pred": "位",
+   "count": 1
+  },
+  {
+   "gold": "探",
+   "pred": "弹",
+   "count": 1
+  },
+  {
+   "gold": "方",
+   "pred": "坊",
+   "count": 1
+  },
+  {
+   "gold": "王",
+   "pred": "往",
+   "count": 1
+  },
+  {
+   "gold": "郝",
+   "pred": "好",
+   "count": 1
+  },
+  {
+   "gold": "坚",
+   "pred": "间",
+   "count": 1
+  },
+  {
+   "gold": "福",
+   "pred": "夫",
+   "count": 1
+  },
+  {
+   "gold": "气",
+   "pred": "妻",
+   "count": 1
+  },
+  {
+   "gold": "账",
+   "pred": "张",
+   "count": 1
+  },
+  {
+   "gold": "骨",
+   "pred": "古",
+   "count": 1
+  },
+  {
+   "gold": "为",
+   "pred": "威",
+   "count": 1
+  },
+  {
+   "gold": "担",
+   "pred": "蛋",
+   "count": 1
+  },
+  {
+   "gold": "帖",
+   "pred": "贴",
+   "count": 1
+  },
+  {
+   "gold": "堂",
+   "pred": "汤",
+   "count": 1
+  },
+  {
+   "gold": "木",
+   "pred": "姆",
+   "count": 1
+  },
+  {
+   "gold": "幕",
+   "pred": "母",
+   "count": 1
+  },
+  {
+   "gold": "耶",
+   "pred": "叶",
+   "count": 1
+  },
+  {
+   "gold": "律",
+   "pred": "绿",
+   "count": 1
+  },
+  {
+   "gold": "炎",
+   "pred": "彦",
+   "count": 1
+  },
+  {
+   "gold": "吁",
+   "pred": "续",
+   "count": 1
+  },
+  {
+   "gold": "晨",
+   "pred": "陈",
+   "count": 1
+  },
+  {
+   "gold": "银",
+   "pred": "引",
+   "count": 1
+  },
+  {
+   "gold": "盯",
+   "pred": "顶",
+   "count": 1
+  },
+  {
+   "gold": "烤",
+   "pred": "靠",
+   "count": 1
+  },
+  {
+   "gold": "微",
+   "pred": "位",
+   "count": 1
+  },
+  {
+   "gold": "熹",
+   "pred": "吸",
+   "count": 1
+  },
+  {
+   "gold": "偏",
+   "pred": "片",
+   "count": 1
+  },
+  {
+   "gold": "糕",
+   "pred": "膏",
+   "count": 1
+  },
+  {
+   "gold": "涌",
+   "pred": "用",
+   "count": 1
+  },
+  {
+   "gold": "借",
+   "pred": "界",
+   "count": 1
+  },
+  {
+   "gold": "献",
+   "pred": "限",
+   "count": 1
+  },
+  {
+   "gold": "礼",
+   "pred": "里",
+   "count": 1
+  },
+  {
+   "gold": "之",
+   "pred": "志",
+   "count": 1
+  },
+  {
+   "gold": "嚷",
+   "pred": "让",
+   "count": 1
+  },
+  {
+   "gold": "匣",
+   "pred": "瞎",
+   "count": 1
+  },
+  {
+   "gold": "纤",
+   "pred": "现",
+   "count": 1
+  },
+  {
+   "gold": "长",
+   "pred": "场",
+   "count": 1
+  },
+  {
+   "gold": "歌",
+   "pred": "阁",
+   "count": 1
+  },
+  {
+   "gold": "言",
+   "pred": "眼",
+   "count": 1
+  },
+  {
+   "gold": "还",
+   "pred": "孩",
+   "count": 1
+  },
+  {
+   "gold": "辈",
+   "pred": "被",
+   "count": 1
+  },
+  {
+   "gold": "界",
+   "pred": "戒",
+   "count": 1
+  },
+  {
+   "gold": "孽",
+   "pred": "捏",
+   "count": 1
+  },
+  {
+   "gold": "镫",
+   "pred": "等",
+   "count": 1
+  },
+  {
+   "gold": "支",
+   "pred": "质",
+   "count": 1
+  },
+  {
+   "gold": "可",
+   "pred": "颗",
+   "count": 1
+  },
+  {
+   "gold": "蔻",
+   "pred": "口",
+   "count": 1
+  },
+  {
+   "gold": "钠",
+   "pred": "纳",
+   "count": 1
+  },
+  {
+   "gold": "潴",
+   "pred": "主",
+   "count": 1
+  },
+  {
+   "gold": "留",
+   "pred": "流",
+   "count": 1
+  },
+  {
+   "gold": "使",
+   "pred": "始",
+   "count": 1
+  },
+  {
+   "gold": "勿",
+   "pred": "无",
+   "count": 1
+  },
+  {
+   "gold": "间",
+   "pred": "坚",
+   "count": 1
+  },
+  {
+   "gold": "和",
+   "pred": "或",
+   "count": 1
+  },
+  {
+   "gold": "如",
+   "pred": "乳",
+   "count": 1
+  },
+  {
+   "gold": "角",
+   "pred": "胶",
+   "count": 1
+  },
+  {
+   "gold": "摄",
+   "pred": "社",
+   "count": 1
+  },
+  {
+   "gold": "半",
+   "pred": "伴",
+   "count": 1
+  },
+  {
+   "gold": "动",
+   "pred": "东",
+   "count": 1
+  },
+  {
+   "gold": "牙",
+   "pred": "亚",
+   "count": 1
+  },
+  {
+   "gold": "喝",
+   "pred": "合",
+   "count": 1
+  },
+  {
+   "gold": "胃",
+   "pred": "味",
+   "count": 1
+  },
+  {
+   "gold": "及",
+   "pred": "几",
+   "count": 1
+  },
+  {
+   "gold": "盆",
+   "pred": "喷",
+   "count": 1
+  },
+  {
+   "gold": "或",
+   "pred": "火",
+   "count": 1
+  },
+  {
+   "gold": "医",
+   "pred": "意",
+   "count": 1
+  },
+  {
+   "gold": "师",
+   "pred": "识",
+   "count": 1
+  },
+  {
+   "gold": "炎",
+   "pred": "验",
+   "count": 1
+  },
+  {
+   "gold": "症",
+   "pred": "证",
+   "count": 1
+  },
+  {
+   "gold": "脾",
+   "pred": "皮",
+   "count": 1
+  },
+  {
+   "gold": "衣",
+   "pred": "以",
+   "count": 1
+  },
+  {
+   "gold": "侯",
+   "pred": "后",
+   "count": 1
+  },
+  {
+   "gold": "员",
+   "pred": "院",
+   "count": 1
+  },
+  {
+   "gold": "直",
+   "pred": "质",
+   "count": 1
+  },
+  {
+   "gold": "醋",
+   "pred": "粗",
+   "count": 1
+  },
+  {
+   "gold": "居",
+   "pred": "具",
+   "count": 1
+  },
+  {
+   "gold": "玛",
+   "pred": "马",
+   "count": 1
+  },
+  {
+   "gold": "报",
+   "pred": "保",
+   "count": 1
+  },
+  {
+   "gold": "废",
+   "pred": "费",
+   "count": 1
+  },
+  {
+   "gold": "咪",
+   "pred": "密",
+   "count": 1
+  },
+  {
+   "gold": "刘",
+   "pred": "流",
+   "count": 1
+  },
+  {
+   "gold": "婵",
+   "pred": "产",
+   "count": 1
+  },
+  {
+   "gold": "舞",
+   "pred": "武",
+   "count": 1
+  },
+  {
+   "gold": "鲤",
+   "pred": "里",
+   "count": 1
+  },
+  {
+   "gold": "奇",
+   "pred": "气",
+   "count": 1
+  },
+  {
+   "gold": "撩",
+   "pred": "聊",
+   "count": 1
+  },
+  {
+   "gold": "极",
+   "pred": "忌",
+   "count": 1
+  },
+  {
+   "gold": "咋",
+   "pred": "杂",
+   "count": 1
+  },
+  {
+   "gold": "港",
+   "pred": "钢",
+   "count": 1
+  },
+  {
+   "gold": "晶",
+   "pred": "精",
+   "count": 1
+  },
+  {
+   "gold": "没",
+   "pred": "妹",
+   "count": 1
+  },
+  {
+   "gold": "勒",
+   "pred": "雷",
+   "count": 1
+  },
+  {
+   "gold": "挂",
+   "pred": "括",
+   "count": 1
+  },
+  {
+   "gold": "制",
+   "pred": "之",
+   "count": 1
+  },
+  {
+   "gold": "看",
+   "pred": "刊",
+   "count": 1
+  },
+  {
+   "gold": "败",
+   "pred": "百",
+   "count": 1
+  },
+  {
+   "gold": "余",
+   "pred": "于",
+   "count": 1
+  },
+  {
+   "gold": "九",
+   "pred": "纠",
+   "count": 1
+  },
+  {
+   "gold": "阶",
+   "pred": "结",
+   "count": 1
+  },
+  {
+   "gold": "梯",
+   "pred": "体",
+   "count": 1
+  },
+  {
+   "gold": "凤",
+   "pred": "冯",
+   "count": 1
+  },
+  {
+   "gold": "燚",
+   "pred": "一",
+   "count": 1
+  },
+  {
+   "gold": "喜",
+   "pred": "息",
+   "count": 1
+  },
+  {
+   "gold": "立",
+   "pred": "历",
+   "count": 1
+  },
+  {
+   "gold": "石",
+   "pred": "式",
+   "count": 1
+  },
+  {
+   "gold": "制",
+   "pred": "止",
+   "count": 1
+  },
+  {
+   "gold": "白",
+   "pred": "百",
+   "count": 1
+  },
+  {
+   "gold": "晖",
+   "pred": "灰",
+   "count": 1
+  },
+  {
+   "gold": "剑",
+   "pred": "件",
+   "count": 1
+  },
+  {
+   "gold": "吸",
+   "pred": "戏",
+   "count": 1
+  },
+  {
+   "gold": "连",
+   "pred": "脸",
+   "count": 1
+  },
+  {
+   "gold": "摆",
+   "pred": "掰",
+   "count": 1
+  },
+  {
+   "gold": "摆",
+   "pred": "白",
+   "count": 1
+  },
+  {
+   "gold": "倾",
+   "pred": "轻",
+   "count": 1
+  },
+  {
+   "gold": "伐",
+   "pred": "发",
+   "count": 1
+  },
+  {
+   "gold": "璇",
+   "pred": "轩",
+   "count": 1
+  },
+  {
+   "gold": "眠",
+   "pred": "免",
+   "count": 1
+  },
+  {
+   "gold": "性",
+   "pred": "姓",
+   "count": 1
+  },
+  {
+   "gold": "李",
+   "pred": "利",
+   "count": 1
+  },
+  {
+   "gold": "勇",
+   "pred": "用",
+   "count": 1
+  },
+  {
+   "gold": "眼",
+   "pred": "演",
+   "count": 1
+  },
+  {
+   "gold": "疾",
+   "pred": "技",
+   "count": 1
+  },
+  {
+   "gold": "提",
+   "pred": "踢",
+   "count": 1
+  },
+  {
+   "gold": "宅",
+   "pred": "摘",
+   "count": 1
+  },
+  {
+   "gold": "才",
+   "pred": "猜",
+   "count": 1
+  },
+  {
+   "gold": "郑",
+   "pred": "睁",
+   "count": 1
+  },
+  {
+   "gold": "恺",
+   "pred": "开",
+   "count": 1
+  },
+  {
+   "gold": "木",
+   "pred": "母",
+   "count": 1
+  },
+  {
+   "gold": "剧",
+   "pred": "俱",
+   "count": 1
+  },
+  {
+   "gold": "课",
+   "pred": "可",
+   "count": 1
+  },
+  {
+   "gold": "人",
+   "pred": "任",
+   "count": 1
+  },
+  {
+   "gold": "耍",
+   "pred": "刷",
+   "count": 1
+  },
+  {
+   "gold": "办",
+   "pred": "伴",
+   "count": 1
+  },
+  {
+   "gold": "星",
+   "pred": "型",
+   "count": 1
+  },
+  {
+   "gold": "头",
+   "pred": "投",
+   "count": 1
+  },
+  {
+   "gold": "伯",
+   "pred": "播",
+   "count": 1
+  },
+  {
+   "gold": "主",
+   "pred": "猪",
+   "count": 1
+  },
+  {
+   "gold": "希",
+   "pred": "戏",
+   "count": 1
+  },
+  {
+   "gold": "魔",
+   "pred": "末",
+   "count": 1
+  },
+  {
+   "gold": "映",
+   "pred": "营",
+   "count": 1
+  },
+  {
+   "gold": "魂",
+   "pred": "荤",
+   "count": 1
+  },
+  {
+   "gold": "淡",
+   "pred": "丹",
+   "count": 1
+  },
+  {
+   "gold": "台",
+   "pred": "态",
+   "count": 1
+  },
+  {
+   "gold": "市",
+   "pred": "世",
+   "count": 1
+  },
+  {
+   "gold": "指",
+   "pred": "智",
+   "count": 1
+  },
+  {
+   "gold": "建",
+   "pred": "见",
+   "count": 1
+  },
+  {
+   "gold": "勤",
+   "pred": "秦",
+   "count": 1
+  },
+  {
+   "gold": "师",
+   "pred": "式",
+   "count": 1
+  },
+  {
+   "gold": "瞎",
+   "pred": "下",
+   "count": 1
+  },
+  {
+   "gold": "驶",
+   "pred": "试",
+   "count": 1
+  },
+  {
+   "gold": "厩",
+   "pred": "酒",
+   "count": 1
+  },
+  {
+   "gold": "公",
+   "pred": "共",
+   "count": 1
+  },
+  {
+   "gold": "畅",
+   "pred": "唱",
+   "count": 1
+  },
+  {
+   "gold": "是",
+   "pred": "什",
+   "count": 1
+  },
+  {
+   "gold": "伟",
+   "pred": "为",
+   "count": 1
+  },
+  {
+   "gold": "见",
+   "pred": "件",
+   "count": 1
+  },
+  {
+   "gold": "合",
+   "pred": "喝",
+   "count": 1
+  },
+  {
+   "gold": "挑",
+   "pred": "跳",
+   "count": 1
+  },
+  {
+   "gold": "型",
+   "pred": "性",
+   "count": 1
+  },
+  {
+   "gold": "示",
+   "pred": "实",
+   "count": 1
+  },
+  {
+   "gold": "序",
+   "pred": "须",
+   "count": 1
+  },
+  {
+   "gold": "符",
+   "pred": "负",
+   "count": 1
+  },
+  {
+   "gold": "秃",
+   "pred": "图",
+   "count": 1
+  },
+  {
+   "gold": "实",
+   "pred": "示",
+   "count": 1
+  },
+  {
+   "gold": "至",
+   "pred": "制",
+   "count": 1
+  },
+  {
+   "gold": "左",
+   "pred": "作",
+   "count": 1
+  },
+  {
+   "gold": "依",
+   "pred": "一",
+   "count": 1
+  },
+  {
+   "gold": "乱",
+   "pred": "卵",
+   "count": 1
+  },
+  {
+   "gold": "项",
+   "pred": "箱",
+   "count": 1
+  },
+  {
+   "gold": "误",
+   "pred": "巫",
+   "count": 1
+  },
+  {
+   "gold": "删",
+   "pred": "山",
+   "count": 1
+  },
+  {
+   "gold": "属",
+   "pred": "术",
+   "count": 1
+  },
+  {
+   "gold": "想",
+   "pred": "项",
+   "count": 1
+  },
+  {
+   "gold": "项",
+   "pred": "像",
+   "count": 1
+  },
+  {
+   "gold": "呗",
+   "pred": "被",
+   "count": 1
+  },
+  {
+   "gold": "以",
+   "pred": "义",
+   "count": 1
+  },
+  {
+   "gold": "壮",
+   "pred": "状",
+   "count": 1
+  },
+  {
+   "gold": "泰",
+   "pred": "态",
+   "count": 1
+  },
+  {
+   "gold": "失",
+   "pred": "式",
+   "count": 1
+  },
+  {
+   "gold": "于",
+   "pred": "语",
+   "count": 1
+  },
+  {
+   "gold": "仅",
+   "pred": "今",
+   "count": 1
+  },
+  {
+   "gold": "与",
+   "pred": "域",
+   "count": 1
+  },
+  {
+   "gold": "近",
+   "pred": "今",
+   "count": 1
+  },
+  {
+   "gold": "未",
+   "pred": "猬",
+   "count": 1
+  },
+  {
+   "gold": "语",
+   "pred": "育",
+   "count": 1
+  },
+  {
+   "gold": "苗",
+   "pred": "描",
+   "count": 1
+  },
+  {
+   "gold": "为",
+   "pred": "微",
+   "count": 1
+  },
+  {
+   "gold": "鲜",
+   "pred": "限",
+   "count": 1
+  },
+  {
+   "gold": "哇",
+   "pred": "娃",
+   "count": 1
+  },
+  {
+   "gold": "音",
+   "pred": "印",
+   "count": 1
+  },
+  {
+   "gold": "着",
+   "pred": "者",
+   "count": 1
+  },
+  {
+   "gold": "淋",
+   "pred": "临",
+   "count": 1
+  },
+  {
+   "gold": "湿",
+   "pred": "是",
+   "count": 1
+  },
+  {
+   "gold": "下",
+   "pred": "瑕",
+   "count": 1
+  },
+  {
+   "gold": "次",
+   "pred": "疵",
+   "count": 1
+  },
+  {
+   "gold": "买",
+   "pred": "埋",
+   "count": 1
+  },
+  {
+   "gold": "温",
+   "pred": "闻",
+   "count": 1
+  },
+  {
+   "gold": "烫",
+   "pred": "躺",
+   "count": 1
+  },
+  {
+   "gold": "满",
+   "pred": "慢",
+   "count": 1
+  },
+  {
+   "gold": "致",
+   "pred": "直",
+   "count": 1
+  },
+  {
+   "gold": "四",
+   "pred": "司",
+   "count": 1
+  },
+  {
+   "gold": "干",
+   "pred": "敢",
+   "count": 1
+  },
+  {
+   "gold": "饼",
+   "pred": "病",
+   "count": 1
+  },
+  {
+   "gold": "洒",
+   "pred": "萨",
+   "count": 1
+  },
+  {
+   "gold": "霾",
+   "pred": "买",
+   "count": 1
+  },
+  {
+   "gold": "记",
+   "pred": "几",
+   "count": 1
+  },
+  {
+   "gold": "眉",
+   "pred": "梅",
+   "count": 1
+  },
+  {
+   "gold": "握",
+   "pred": "我",
+   "count": 1
+  },
+  {
+   "gold": "烟",
+   "pred": "演",
+   "count": 1
+  },
+  {
+   "gold": "携",
+   "pred": "些",
+   "count": 1
+  },
+  {
+   "gold": "幸",
+   "pred": "行",
+   "count": 1
+  },
+  {
+   "gold": "挥",
+   "pred": "回",
+   "count": 1
+  },
+  {
+   "gold": "白",
+   "pred": "败",
+   "count": 1
+  },
+  {
+   "gold": "今",
+   "pred": "进",
+   "count": 1
+  },
+  {
+   "gold": "许",
+   "pred": "需",
+   "count": 1
+  },
+  {
+   "gold": "误",
+   "pred": "侮",
+   "count": 1
+  },
+  {
+   "gold": "入",
+   "pred": "辱",
+   "count": 1
+  },
+  {
+   "gold": "军",
+   "pred": "君",
+   "count": 1
+  },
+  {
+   "gold": "事",
+   "pred": "失",
+   "count": 1
+  },
+  {
+   "gold": "潮",
+   "pred": "超",
+   "count": 1
+  },
+  {
+   "gold": "现",
+   "pred": "县",
+   "count": 1
+  },
+  {
+   "gold": "包",
+   "pred": "堡",
+   "count": 1
+  },
+  {
+   "gold": "拔",
+   "pred": "八",
+   "count": 1
+  },
+  {
+   "gold": "筹",
+   "pred": "抽",
+   "count": 1
+  },
+  {
+   "gold": "织",
+   "pred": "植",
+   "count": 1
+  },
+  {
+   "gold": "毛",
+   "pred": "贸",
+   "count": 1
+  },
+  {
+   "gold": "气",
+   "pred": "企",
+   "count": 1
+  },
+  {
+   "gold": "旬",
+   "pred": "驯",
+   "count": 1
+  },
+  {
+   "gold": "夫",
+   "pred": "服",
+   "count": 1
+  },
+  {
+   "gold": "妻",
+   "pred": "器",
+   "count": 1
+  },
+  {
+   "gold": "疑",
+   "pred": "一",
+   "count": 1
+  },
+  {
+   "gold": "误",
+   "pred": "五",
+   "count": 1
+  },
+  {
+   "gold": "摆",
+   "pred": "百",
+   "count": 1
+  },
+  {
+   "gold": "乌",
+   "pred": "五",
+   "count": 1
+  },
+  {
+   "gold": "疑",
+   "pred": "易",
+   "count": 1
+  },
+  {
+   "gold": "合",
+   "pred": "河",
+   "count": 1
+  },
+  {
+   "gold": "葬",
+   "pred": "藏",
+   "count": 1
+  },
+  {
+   "gold": "遗",
+   "pred": "医",
+   "count": 1
+  },
+  {
+   "gold": "愿",
+   "pred": "院",
+   "count": 1
+  },
+  {
+   "gold": "真",
+   "pred": "镇",
+   "count": 1
+  },
+  {
+   "gold": "叔",
+   "pred": "书",
+   "count": 1
+  },
+  {
+   "gold": "吉",
+   "pred": "记",
+   "count": 1
+  },
+  {
+   "gold": "戏",
+   "pred": "西",
+   "count": 1
+  },
+  {
+   "gold": "捞",
+   "pred": "老",
+   "count": 1
+  },
+  {
+   "gold": "市",
+   "pred": "式",
+   "count": 1
+  },
+  {
+   "gold": "批",
+   "pred": "皮",
+   "count": 1
+  },
+  {
+   "gold": "要",
+   "pred": "咬",
+   "count": 1
+  },
+  {
+   "gold": "塌",
+   "pred": "他",
+   "count": 1
+  },
+  {
+   "gold": "将",
+   "pred": "江",
+   "count": 1
+  },
+  {
+   "gold": "互",
+   "pred": "湖",
+   "count": 1
+  },
+  {
+   "gold": "设",
+   "pred": "涉",
+   "count": 1
+  },
+  {
+   "gold": "瑟",
+   "pred": "色",
+   "count": 1
+  },
+  {
+   "gold": "摆",
+   "pred": "拜",
+   "count": 1
+  },
+  {
+   "gold": "硬",
+   "pred": "应",
+   "count": 1
+  },
+  {
+   "gold": "祭",
+   "pred": "及",
+   "count": 1
+  },
+  {
+   "gold": "褶",
+   "pred": "这",
+   "count": 1
+  },
+  {
+   "gold": "裥",
+   "pred": "件",
+   "count": 1
+  },
+  {
+   "gold": "急",
+   "pred": "继",
+   "count": 1
+  },
+  {
+   "gold": "需",
+   "pred": "续",
+   "count": 1
+  },
+  {
+   "gold": "直",
+   "pred": "知",
+   "count": 1
+  },
+  {
+   "gold": "早",
+   "pred": "噪",
+   "count": 1
+  },
+  {
+   "gold": "搏",
+   "pred": "播",
+   "count": 1
+  },
+  {
+   "gold": "道",
+   "pred": "导",
+   "count": 1
+  },
+  {
+   "gold": "服",
+   "pred": "夫",
+   "count": 1
+  },
+  {
+   "gold": "造",
+   "pred": "早",
+   "count": 1
+  },
+  {
+   "gold": "丸",
+   "pred": "晚",
+   "count": 1
+  },
+  {
+   "gold": "次",
+   "pred": "此",
+   "count": 1
+  },
+  {
+   "gold": "苗",
+   "pred": "秒",
+   "count": 1
+  },
+  {
+   "gold": "恢",
+   "pred": "回",
+   "count": 1
+  },
+  {
+   "gold": "喉",
+   "pred": "后",
+   "count": 1
+  },
+  {
+   "gold": "甘",
+   "pred": "肝",
+   "count": 1
+  },
+  {
+   "gold": "治",
+   "pred": "止",
+   "count": 1
+  },
+  {
+   "gold": "度",
+   "pred": "毒",
+   "count": 1
+  },
+  {
+   "gold": "疹",
+   "pred": "振",
+   "count": 1
+  },
+  {
+   "gold": "充",
+   "pred": "虫",
+   "count": 1
+  },
+  {
+   "gold": "丛",
+   "pred": "从",
+   "count": 1
+  },
+  {
+   "gold": "迂",
+   "pred": "预",
+   "count": 1
+  },
+  {
+   "gold": "曲",
+   "pred": "去",
+   "count": 1
+  },
+  {
+   "gold": "始",
+   "pred": "是",
+   "count": 1
+  },
+  {
+   "gold": "痢",
+   "pred": "立",
+   "count": 1
+  },
+  {
+   "gold": "疾",
+   "pred": "即",
+   "count": 1
+  },
+  {
+   "gold": "便",
+   "pred": "辩",
+   "count": 1
+  },
+  {
+   "gold": "等",
+   "pred": "灯",
+   "count": 1
+  },
+  {
+   "gold": "喝",
+   "pred": "和",
+   "count": 1
+  },
+  {
+   "gold": "患",
+   "pred": "环",
+   "count": 1
+  },
+  {
+   "gold": "疗",
+   "pred": "了",
+   "count": 1
+  },
+  {
+   "gold": "炎",
+   "pred": "烟",
+   "count": 1
+  },
+  {
+   "gold": "止",
+   "pred": "制",
+   "count": 1
+  },
+  {
+   "gold": "其",
+   "pred": "七",
+   "count": 1
+  },
+  {
+   "gold": "笔",
+   "pred": "秘",
+   "count": 1
+  },
+  {
+   "gold": "邹",
+   "pred": "走",
+   "count": 1
+  },
+  {
+   "gold": "揭",
+   "pred": "杰",
+   "count": 1
+  },
+  {
+   "gold": "曦",
+   "pred": "西",
+   "count": 1
+  },
+  {
+   "gold": "网",
+   "pred": "王",
+   "count": 1
+  },
+  {
+   "gold": "姜",
+   "pred": "将",
+   "count": 1
+  },
+  {
+   "gold": "腰",
+   "pred": "药",
+   "count": 1
+  },
+  {
+   "gold": "部",
+   "pred": "捕",
+   "count": 1
+  },
+  {
+   "gold": "甲",
+   "pred": "假",
+   "count": 1
+  },
+  {
+   "gold": "物",
+   "pred": "污",
+   "count": 1
+  },
+  {
+   "gold": "以",
+   "pred": "依",
+   "count": 1
+  },
+  {
+   "gold": "罚",
+   "pred": "法",
+   "count": 1
+  },
+  {
+   "gold": "娄",
+   "pred": "楼",
+   "count": 1
+  },
+  {
+   "gold": "青",
+   "pred": "请",
+   "count": 1
+  },
+  {
+   "gold": "原",
+   "pred": "园",
+   "count": 1
+  },
+  {
+   "gold": "丁",
+   "pred": "钉",
+   "count": 1
+  },
+  {
+   "gold": "辩",
+   "pred": "边",
+   "count": 1
+  },
+  {
+   "gold": "解",
+   "pred": "界",
+   "count": 1
+  },
+  {
+   "gold": "因",
+   "pred": "印",
+   "count": 1
+  },
+  {
+   "gold": "堵",
+   "pred": "渡",
+   "count": 1
+  },
+  {
+   "gold": "院",
+   "pred": "源",
+   "count": 1
+  },
+  {
+   "gold": "静",
+   "pred": "景",
+   "count": 1
+  },
+  {
+   "gold": "射",
+   "pred": "涉",
+   "count": 1
+  },
+  {
+   "gold": "至",
+   "pred": "指",
+   "count": 1
+  },
+  {
+   "gold": "进",
+   "pred": "尽",
+   "count": 1
+  },
+  {
+   "gold": "想",
+   "pred": "向",
+   "count": 1
+  },
+  {
+   "gold": "累",
+   "pred": "雷",
+   "count": 1
+  },
+  {
+   "gold": "鼻",
+   "pred": "必",
+   "count": 1
+  },
+  {
+   "gold": "还",
+   "pred": "环",
+   "count": 1
+  },
+  {
+   "gold": "滑",
+   "pred": "画",
+   "count": 1
+  },
+  {
+   "gold": "官",
+   "pred": "观",
+   "count": 1
+  },
+  {
+   "gold": "官",
+   "pred": "关",
+   "count": 1
+  },
+  {
+   "gold": "滦",
+   "pred": "乱",
+   "count": 1
+  },
+  {
+   "gold": "扒",
+   "pred": "把",
+   "count": 1
+  },
+  {
+   "gold": "齿",
+   "pred": "持",
+   "count": 1
+  },
+  {
+   "gold": "罐",
+   "pred": "关",
+   "count": 1
+  },
+  {
+   "gold": "旧",
+   "pred": "酒",
+   "count": 1
+  },
+  {
+   "gold": "章",
+   "pred": "张",
+   "count": 1
+  },
+  {
+   "gold": "均",
+   "pred": "俊",
+   "count": 1
+  },
+  {
+   "gold": "管",
+   "pred": "关",
+   "count": 1
+  },
+  {
+   "gold": "驸",
+   "pred": "伏",
+   "count": 1
+  },
+  {
+   "gold": "府",
+   "pred": "夫",
+   "count": 1
+  },
+  {
+   "gold": "范",
+   "pred": "凡",
+   "count": 1
+  },
+  {
+   "gold": "撇",
+   "pred": "瞥",
+   "count": 1
+  },
+  {
+   "gold": "莫",
+   "pred": "模",
+   "count": 1
+  },
+  {
+   "gold": "金",
+   "pred": "尽",
+   "count": 1
+  },
+  {
+   "gold": "锦",
+   "pred": "金",
+   "count": 1
+  },
+  {
+   "gold": "子",
+   "pred": "资",
+   "count": 1
+  },
+  {
+   "gold": "萧",
+   "pred": "小",
+   "count": 1
+  },
+  {
+   "gold": "虎",
+   "pred": "湖",
+   "count": 1
+  },
+  {
+   "gold": "五",
+   "pred": "乌",
+   "count": 1
+  },
+  {
+   "gold": "剑",
+   "pred": "简",
+   "count": 1
+  },
+  {
+   "gold": "叩",
+   "pred": "抠",
+   "count": 1
+  },
+  {
+   "gold": "甫",
+   "pred": "富",
+   "count": 1
+  },
+  {
+   "gold": "掣",
+   "pred": "车",
+   "count": 1
+  },
+  {
+   "gold": "刀",
+   "pred": "到",
+   "count": 1
+  },
+  {
+   "gold": "锋",
+   "pred": "冯",
+   "count": 1
+  },
+  {
+   "gold": "师",
+   "pred": "世",
+   "count": 1
+  },
+  {
+   "gold": "容",
+   "pred": "荣",
+   "count": 1
+  },
+  {
+   "gold": "玉",
+   "pred": "誉",
+   "count": 1
+  },
+  {
+   "gold": "颈",
+   "pred": "荆",
+   "count": 1
+  },
+  {
+   "gold": "处",
+   "pred": "初",
+   "count": 1
+  },
+  {
+   "gold": "朱",
+   "pred": "祝",
+   "count": 1
+  },
+  {
+   "gold": "帐",
+   "pred": "掌",
+   "count": 1
+  },
+  {
+   "gold": "凤",
+   "pred": "风",
+   "count": 1
+  },
+  {
+   "gold": "姑",
+   "pred": "谷",
+   "count": 1
+  },
+  {
+   "gold": "低",
+   "pred": "地",
+   "count": 1
+  },
+  {
+   "gold": "蔼",
+   "pred": "爱",
+   "count": 1
+  },
+  {
+   "gold": "网",
+   "pred": "往",
+   "count": 1
+  },
+  {
+   "gold": "轮",
+   "pred": "论",
+   "count": 1
+  },
+  {
+   "gold": "蛋",
+   "pred": "淡",
+   "count": 1
+  },
+  {
+   "gold": "也",
+   "pred": "叶",
+   "count": 1
+  },
+  {
+   "gold": "似",
+   "pred": "时",
+   "count": 1
+  },
+  {
+   "gold": "湛",
+   "pred": "詹",
+   "count": 1
+  },
+  {
+   "gold": "非",
+   "pred": "绯",
+   "count": 1
+  },
+  {
+   "gold": "李",
+   "pred": "里",
+   "count": 1
+  },
+  {
+   "gold": "衣",
+   "pred": "易",
+   "count": 1
+  },
+  {
+   "gold": "命",
+   "pred": "明",
+   "count": 1
+  },
+  {
+   "gold": "线",
+   "pred": "显",
+   "count": 1
+  },
+  {
+   "gold": "深",
+   "pred": "甚",
+   "count": 1
+  },
+  {
+   "gold": "洁",
+   "pred": "杰",
+   "count": 1
+  },
+  {
+   "gold": "巫",
+   "pred": "无",
+   "count": 1
+  },
+  {
+   "gold": "术",
+   "pred": "数",
+   "count": 1
+  },
+  {
+   "gold": "帆",
+   "pred": "反",
+   "count": 1
+  },
+  {
+   "gold": "深",
+   "pred": "身",
+   "count": 1
+  },
+  {
+   "gold": "九",
+   "pred": "就",
+   "count": 1
+  },
+  {
+   "gold": "装",
+   "pred": "状",
+   "count": 1
+  },
+  {
+   "gold": "喜",
+   "pred": "锡",
+   "count": 1
+  },
+  {
+   "gold": "温",
+   "pred": "文",
+   "count": 1
+  },
+  {
+   "gold": "席",
+   "pred": "系",
+   "count": 1
+  },
+  {
+   "gold": "党",
+   "pred": "挡",
+   "count": 1
+  },
+  {
+   "gold": "壑",
+   "pred": "合",
+   "count": 1
+  },
+  {
+   "gold": "逾",
+   "pred": "与",
+   "count": 1
+  },
+  {
+   "gold": "助",
+   "pred": "主",
+   "count": 1
+  },
+  {
+   "gold": "棕",
+   "pred": "总",
+   "count": 1
+  },
+  {
+   "gold": "点",
+   "pred": "垫",
+   "count": 1
+  },
+  {
+   "gold": "剂",
+   "pred": "疾",
+   "count": 1
+  },
+  {
+   "gold": "便",
+   "pred": "变",
+   "count": 1
+  },
+  {
+   "gold": "零",
+   "pred": "灵",
+   "count": 1
+  },
+  {
+   "gold": "壶",
+   "pred": "乎",
+   "count": 1
+  },
+  {
+   "gold": "守",
+   "pred": "手",
+   "count": 1
+  },
+  {
+   "gold": "灾",
+   "pred": "在",
+   "count": 1
+  },
+  {
+   "gold": "情",
+   "pred": "请",
+   "count": 1
+  },
+  {
+   "gold": "理",
+   "pred": "例",
+   "count": 1
+  },
+  {
+   "gold": "胰",
+   "pred": "一",
+   "count": 1
+  },
+  {
+   "gold": "主",
+   "pred": "驻",
+   "count": 1
+  },
+  {
+   "gold": "列",
+   "pred": "猎",
+   "count": 1
+  },
+  {
+   "gold": "曲",
+   "pred": "区",
+   "count": 1
+  },
+  {
+   "gold": "源",
+   "pred": "园",
+   "count": 1
+  },
+  {
+   "gold": "域",
+   "pred": "御",
+   "count": 1
+  },
+  {
+   "gold": "置",
+   "pred": "只",
+   "count": 1
+  },
+  {
+   "gold": "婴",
+   "pred": "英",
+   "count": 1
+  },
+  {
+   "gold": "非",
+   "pred": "菲",
+   "count": 1
+  },
+  {
+   "gold": "厨",
+   "pred": "出",
+   "count": 1
+  },
+  {
+   "gold": "养",
+   "pred": "杨",
+   "count": 1
+  },
+  {
+   "gold": "臣",
+   "pred": "晨",
+   "count": 1
+  },
+  {
+   "gold": "街",
+   "pred": "接",
+   "count": 1
+  },
+  {
+   "gold": "亭",
+   "pred": "听",
+   "count": 1
+  },
+  {
+   "gold": "陷",
+   "pred": "现",
+   "count": 1
+  },
+  {
+   "gold": "言",
+   "pred": "烟",
+   "count": 1
+  },
+  {
+   "gold": "纳",
+   "pred": "那",
+   "count": 1
+  },
+  {
+   "gold": "知",
+   "pred": "制",
+   "count": 1
+  },
+  {
+   "gold": "己",
+   "pred": "剂",
+   "count": 1
+  },
+  {
+   "gold": "确",
+   "pred": "却",
+   "count": 1
+  },
+  {
+   "gold": "缘",
+   "pred": "园",
+   "count": 1
+  },
+  {
+   "gold": "勾",
+   "pred": "构",
+   "count": 1
+  },
+  {
+   "gold": "践",
+   "pred": "建",
+   "count": 1
+  }
+ ],
+ "path_same": 4599,
+ "path_diff": 1101,
+ "path_diff_wrong": 1101,
+ "path_diff_edits": 4667,
+ "same_edits": 3847,
+ "total_edits": 8514,
+ "homo": 3846,
+ "nonhomo": 1,
+ "real": 3847,
+ "norm_equiv": 163,
+ "dist": {
+  "6": 138,
+  "3": 532,
+  "0": 2706,
+  "7": 73,
+  "1": 872,
+  "2": 698,
+  "8": 34,
+  "4": 383,
+  "5": 230,
+  "13": 3,
+  "9": 18,
+  "10": 6,
+  "11": 2,
+  "12": 1,
+  "14": 3,
+  "20": 1
+ },
+ "len_ne": 1069,
+ "path_unknown": 0
+}
