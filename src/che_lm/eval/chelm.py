@@ -45,7 +45,7 @@ def tokenize_context(text: str) -> list[str]:
 
 
 class BackboneExecutor:
-    """统一的 backbone 调用接口：embeds [B,64,H] + mask [B,1,1,64] → hidden [B,16,H]（torch, fp32 回传）。"""
+    """统一的 backbone 调用接口：embeds [B,96,H] + mask [B,1,1,96] → hidden [B,32,H]（torch, fp32 回传）。"""
 
     name = "base"
 
@@ -261,7 +261,7 @@ class CheLMRunner:
         input_ids, attn_mask = self.packer.pack_batch(batch)
         py_ids = input_ids[:, self.cfg.sep_pos + 1 :]
         embeds = self.embedder(input_ids)
-        py_hidden = self.executor(embeds, attn_mask)  # [B,16,H] fp32 cpu
+        py_hidden = self.executor(embeds, attn_mask)  # [B,32,H] fp32 cpu
         logits = self.lm_head(py_hidden).float()
         masked = self.criterion.apply_homophone_mask(logits, py_ids)
         log_probs = F.log_softmax(masked, dim=-1)

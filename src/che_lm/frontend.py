@@ -59,6 +59,6 @@ class InputEmbedder(nn.Module):
         self.register_buffer("seg_ids", seg_ids, persistent=False)
 
     def forward(self, input_ids: torch.Tensor) -> torch.Tensor:
-        # [B, 64, H] + [64, H] + [64, H] -> 广播相加得到 [B, 64, H]
+        # [B, 96, H] + [96, H] + [96, H] -> 广播相加得到 [B, 96, H]
         x = self.tok_emb(input_ids) + self.pos_emb(self.pos_ids) + self.seg_emb(self.seg_ids)
         return self.norm(x)

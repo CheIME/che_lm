@@ -220,7 +220,7 @@ class PinyinDataset(Dataset):
             if rng.random() < self.half_tail_prob:
                 py_ids[-1] = self.syl_to_init.get(py_ids[-1], py_ids[-1])
 
-        # 6. 固定 64 槽位打包
+        # 6. 固定 96 槽位打包：0..62 上文、63 SEP、64..95 拼音
         cfg = self.cfg
         input_ids = [cfg.pad_id] * cfg.seq_len
         if c > 0:

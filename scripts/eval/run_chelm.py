@@ -20,8 +20,8 @@
 
 口径：
     - backbone 精度统一 bf16；embedder / lm_head / 同音 mask 在 PyTorch fp32。
-    - max_py_len=16：超过 16 个音节的句子记 skip_too_long（不出候选），不计入 SER/CER 分母，
-      summary 里单列数量。
+    - max_py_len 取自检查点配置（v1 为 16、v2 为 32）：超过上限的句子记 skip_too_long
+      （不出候选），不计入 SER/CER 分母，summary 里单列数量。
 """
 
 from __future__ import annotations
@@ -160,7 +160,7 @@ def main() -> None:
             f"p50 {lat['p50_ms']}ms  p95 {lat['p95_ms']}ms  p99 {lat['p99_ms']}ms  "
             f"peak RSS {summary['memory']['peak_wset_mb']} MB"
         )
-        print(f"  skipped_too_long(>16 syl): {n_skip}  real failures: {real_fail}")
+        print(f"  skipped_too_long(>{runner.cfg.max_py_len} syl): {n_skip}  real failures: {real_fail}")
         if real_fail:
             print(f"  failure reasons: {reasons}")
         print(f"  artifacts: {out_dir}", flush=True)
