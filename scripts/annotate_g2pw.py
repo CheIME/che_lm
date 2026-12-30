@@ -36,13 +36,19 @@ MULTI_SPACE_RE = re.compile(r"[ \t\u3000]+")
 
 
 def quality_reason(
-    text: str, valid_hanzi: set[str], min_cjk: int, min_cjk_ratio: float = 0.65
+    text: str,
+    valid_hanzi: set[str],
+    min_cjk: int,
+    min_cjk_ratio: float = 0.65,
+    reading_less: frozenset[str] = frozenset(),
 ) -> str | None:
     """汉字数 / 汉字占比 / 词表覆盖三项过滤；返回 None 表示通过，否则返回淘汰原因。"""
     n = len(text)
     cjk_total = 0
     cjk_in_vocab = 0
     for ch in text:
+        if ch in reading_less:
+            return "no_reading_char"
         if is_cjk(ch):
             cjk_total += 1
             if ch in valid_hanzi:
@@ -171,6 +177,7 @@ def run_local(conv: FastG2PWConverter, vocab: Vocab, args: argparse.Namespace) -
         in_shards = in_shards[: args.limit_shards]
 
     valid_hanzi = {tok for tok in vocab.id_to_token if len(tok) == 1 and is_cjk(tok)}
+    reading_less = frozenset(vocab.reading_less_hanzi)
     out_dir.mkdir(parents=True, exist_ok=True)
     state_path = out_dir / "state.json"
     state: dict = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
@@ -209,7 +216,9 @@ def run_local(conv: FastG2PWConverter, vocab: Vocab, args: argparse.Namespace) -
         kept_sources: list[str] = []
         kept_docs: list[int] = []
         for text, source, doc_id in zip(texts, sources, doc_ids, strict=True):
-            reason = quality_reason(text, valid_hanzi, args.min_cjk, args.min_cjk_ratio)
+            reason = quality_reason(
+                text, valid_hanzi, args.min_cjk, args.min_cjk_ratio, reading_less
+            )
             if reason is None:
                 kept_texts.append(text)
                 kept_sources.append(source)

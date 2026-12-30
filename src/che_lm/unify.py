@@ -12,6 +12,7 @@
 
 import hashlib
 import re
+import unicodedata
 from collections import Counter
 from dataclasses import dataclass, field
 
@@ -28,6 +29,7 @@ SENT_SPLIT_RE = re.compile(r"(?<=[。！？；\n])|(?<=[.?!])(?=\s|$)")
 CLAUSE_SPLIT_RE = re.compile(r"(?<=[，、,；：;])")
 CJK_RE = re.compile(f"[{HANZI_CLASS}]")
 NORM_STRIP_RE = re.compile(f"[^{HANZI_CLASS}A-Za-z0-9]")
+COMPAT_RE = re.compile(r"[\uf900-\ufaff]")
 SENTENCE_FINAL = frozenset('。！？；…”"』」）)?!.')
 
 LEN_BUCKETS: tuple[tuple[int, int], ...] = (
@@ -43,6 +45,18 @@ LEN_BUCKETS: tuple[tuple[int, int], ...] = (
 
 def count_cjk(text: str) -> int:
     return len(CJK_RE.findall(text))
+
+
+def normalize_compat_ideographs(text: str) -> str:
+    """兼容区汉字（U+F900–FAFF）是同一字的兼容码位，统一成规范码位（不→不、年→年）。
+
+    规范字表里有 7 个字只以兼容码位出现，pypinyin / g2pW 都查不到读音；语料里出现时
+    直接换成规范字，1:1 等长替换，不影响后续按字对齐的注音。"""
+    if not COMPAT_RE.search(text):
+        return text
+    return "".join(
+        unicodedata.normalize("NFKC", ch) if "\uf900" <= ch <= "\ufaff" else ch for ch in text
+    )
 
 
 def norm_key(text: str) -> str:
@@ -207,6 +221,7 @@ class Unifier:
 
     def process(self, text: str, source: str) -> list[tuple[str, int]]:
         """返回保留的 (段文本, doc_id)；同一原始行切出的段共享 doc_id。"""
+        text = normalize_compat_ideographs(text)
         st = self.stats.src(source)
         n = len(text)
         st.in_rows += 1

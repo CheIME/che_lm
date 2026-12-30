@@ -1,5 +1,6 @@
 import sys
 from array import array
+from collections import Counter
 from pathlib import Path
 
 import numpy as np
@@ -10,7 +11,9 @@ from che_lm.unify import doc_id_of  # noqa: E402
 from scripts.encode_dataset import (  # noqa: E402
     UNKNOWN_SOURCE,
     EncodedDataset,
+    build_context,
     check_text_quality,
+    encode_pair,
     split_dataset,
 )
 
@@ -34,6 +37,18 @@ def test_quality_newline_counts_as_punct() -> None:
     assert check_text_quality(text, _pys(text), min_cjk=4) is None
     flat = text.replace("\n", "")
     assert check_text_quality(flat, _pys(flat), min_cjk=4) == "no_punct_long"
+
+
+def test_encode_drops_rows_with_reading_less_hanzi() -> None:
+    ctx = build_context()
+    assert "不" in ctx.reading_less
+    drop: Counter[str] = Counter()
+    # 含兼容区异体字（没有读音）的语段整体丢弃，而不是留一个永远预测不出的上下文 token
+    assert encode_pair("不知道了这件事", "- zhi dao le zhe jian shi", ctx, drop, Counter()) is None
+    assert drop["no_reading_char"] == 1
+    # 正常短行照常通过
+    ok = encode_pair("不知道了这件事", "bu zhi dao le zhe jian shi", ctx, Counter(), Counter())
+    assert ok is not None and len(ok[0]) == 7
 
 
 def _make_dataset(rows: list[tuple[list[int], int, int]]) -> EncodedDataset:

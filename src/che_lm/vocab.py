@@ -36,6 +36,7 @@ class Vocab:
     ) -> None:
         self.id_to_token: list[str] = tokens
         self.token_to_id: dict[str, int] = {tok: i for i, tok in enumerate(tokens)}
+        self._reading_less: set[str] | None = None
 
         # 用音节 ID 做键，方便训练时直接拿 tensor 索引查同音字集合
         self.syl_to_char_ids: dict[int, list[int]] = {
@@ -46,6 +47,20 @@ class Vocab:
 
     def __len__(self) -> int:
         return len(self.id_to_token)
+
+    @property
+    def reading_less_hanzi(self) -> set[str]:
+        """词表里没有任何读音的汉字（如兼容区异体字）：不能被预测，含它们的语段应在注音/编码阶段丢弃。"""
+        if self._reading_less is None:
+            with_reading = set()
+            for char_ids in self.syl_to_char_ids.values():
+                with_reading.update(char_ids)
+            self._reading_less = {
+                tok
+                for tok, tid in self.token_to_id.items()
+                if is_hanzi(tok) and tid not in with_reading
+            }
+        return self._reading_less
 
     def encode(self, token: str, unk_id: int = 1) -> int:
         return self.token_to_id.get(token, unk_id)

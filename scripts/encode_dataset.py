@@ -121,6 +121,7 @@ class EncodeContext:
     char_id_table: list[int]
     min_cjk: int = 4
     source_to_id: dict[str, int] | None = None
+    reading_less: frozenset[str] = frozenset()
 
 
 @dataclass
@@ -232,6 +233,10 @@ def encode_pair(
     reason = check_text_quality(simplified, pys, ctx.min_cjk)
     if reason is not None:
         drop_stats[reason] += 1
+        return None
+    # 没有任何读音的汉字（兼容区异体字）不能被预测，含它们的语段整体丢弃
+    if ctx.reading_less and any(ch in ctx.reading_less for ch in simplified):
+        drop_stats["no_reading_char"] += 1
         return None
 
     changed_positions: set[int] = set()
@@ -405,6 +410,7 @@ def build_context(
         char_id_table=_build_char_id_table(vocab, cfg.unk_id),
         min_cjk=min_cjk,
         source_to_id={name: i for i, name in enumerate(names)},
+        reading_less=frozenset(vocab.reading_less_hanzi),
     )
 
 

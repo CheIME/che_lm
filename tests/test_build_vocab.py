@@ -21,6 +21,17 @@ def test_is_hanzi_covers_extension_blocks() -> None:
     assert not is_hanzi("a") and not is_hanzi("，") and not is_hanzi("ab")
 
 
+def test_reading_less_hanzi_are_exactly_the_compat_ideographs() -> None:
+    from che_lm.vocab import Vocab
+
+    vocab = Vocab.load("data/vocab.json")
+    rl = vocab.reading_less_hanzi
+    assert len(rl) == 7
+    assert all(0xF900 <= ord(c) <= 0xFAFF for c in rl)
+    # 常见字都有读音
+    assert not ({"行", "的", "嗯", "𫓹"} & rl)
+
+
 def test_readings_union_pypinyin_and_g2pw_dictionary() -> None:
     g2pw = bv.g2pw_readings()
     assert "行" in g2pw and "𫓹" in g2pw

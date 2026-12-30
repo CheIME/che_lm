@@ -1,4 +1,12 @@
-from che_lm.unify import MAX_CHARS, Unifier, count_cjk, doc_id_of, norm_key, split_long
+from che_lm.unify import (
+    MAX_CHARS,
+    Unifier,
+    count_cjk,
+    doc_id_of,
+    norm_key,
+    normalize_compat_ideographs,
+    split_long,
+)
 
 
 def test_norm_key_strips_punct_and_case() -> None:
@@ -11,6 +19,14 @@ def test_doc_id_is_int64() -> None:
         v = doc_id_of(text)
         assert -(2**63) <= v < 2**63
         assert isinstance(v, int)
+
+
+def test_compat_ideographs_are_normalized_to_canonical_forms() -> None:
+    # 兼容区异体字（规范字表里 7 个无读音字）→ 规范码位，等长替换
+    assert normalize_compat_ideographs("不是了，行理年") == "不是了，行理年"
+    assert normalize_compat_ideographs("普通文本不变") == "普通文本不变"
+    kept = Unifier().process("不知道了", "s")
+    assert [t for t, _ in kept] == ["不知道了"]
 
 
 def test_split_long_packs_sentences_and_merges_tail() -> None:
