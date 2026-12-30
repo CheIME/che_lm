@@ -242,3 +242,20 @@ uv run python scripts/train.py --train-pt data/v2/train.pt --val-pt data/v2/val.
 - 评估新增按拼音长度分桶（1–4 / 5–8 / 9–16 / 17–32）与按来源的 SentAcc，写进 `metrics.jsonl` 与 TensorBoard。
 - `train.py --device cpu` 可在本地不开独显跑冒烟。
 - checkpoint 每个 161 MB，**务必 `--keep-epochs 3`**。
+
+### 9.3 AutoDL 布局（数据放 /root/autodl-fs，仓库里用软链接）
+
+```bash
+source /etc/network_turbo                                  # github / huggingface 加速
+git clone https://github.com/CheIME/che_lm.git /root/che_lm && cd /root/che_lm
+mkdir -p /root/autodl-fs/che_lm/data /root/autodl-fs/che_lm/checkpoints
+ln -s /root/autodl-fs/che_lm/data /root/che_lm/data        # 含 unified/、vocab.json，输出 annotated_v2/、v2/ 也落在这
+ln -s /root/autodl-fs/che_lm/G2PWModel /root/che_lm/G2PWModel
+ln -s /root/autodl-fs/che_lm/checkpoints /root/che_lm/checkpoints
+curl -LsSf https://astral.sh/uv/install.sh | sh && uv sync
+uv run python scripts/annotate_g2pw.py --smoke-only        # 必须是 CUDA (GPU)
+tmux new -s ann
+TQDM_DISABLE=1 uv run python scripts/annotate_g2pw.py --input-dir data/unified --output-dir data/annotated_v2 --shards 25-90 2>&1 | tee -a /root/autodl-fs/che_lm/ann.log
+```
+
+本地用控制台登录指令里的端口上传：`scp -rP <port> G2PWModel root@<host>:/root/autodl-fs/che_lm/`、`scp -rP <port> data/unified data/vocab.json root@<host>:/root/autodl-fs/che_lm/data/`；停机状态下也能通过网页文件存储 / JupyterLab 往 `/root/autodl-fs` 传东西、取结果。网络盘顺序读写够用：注音每片只读 8 MB 写 8 MB，训练只在启动时把 2.3 GB 的 .pt 读进内存，每 epoch 写 161 MB 检查点（`--keep-epochs 3`）。
