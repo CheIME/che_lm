@@ -125,6 +125,26 @@ def flush_shard(out_dir: Path, shard_idx: int, table: pa.Table) -> Path:
     return final_path
 
 
+def parse_shard_spec(tokens: list[str] | None) -> set[int] | None:
+    """把 `--shards 0-36 40 45-90` 解析成分片下标集合；未给则返回 None（全部）。"""
+    if not tokens:
+        return None
+    picked: set[int] = set()
+    for token in tokens:
+        token = token.strip()
+        if not token:
+            continue
+        if "-" in token:
+            lo, hi = token.split("-", 1)
+            lo_i, hi_i = int(lo), int(hi)
+            if lo_i > hi_i:
+                raise ValueError(f"分片范围写反了: {token}")
+            picked.update(range(lo_i, hi_i + 1))
+        else:
+            picked.add(int(token))
+    return picked
+
+
 def run_smoke_test(conv: G2PWConverter) -> None:
     """开工前先验 3 句经典多音字 + 台普补丁，确认 GPU 与结果都正常"""
     cases = [
@@ -175,13 +195,16 @@ def run_local(conv: FastG2PWConverter, vocab: Vocab, args: argparse.Namespace) -
         raise FileNotFoundError(f"{in_dir} 下没有 shard_*.parquet")
     if args.limit_shards > 0:
         in_shards = in_shards[: args.limit_shards]
+    wanted = parse_shard_spec(args.shards)
 
     valid_hanzi = {tok for tok in vocab.id_to_token if len(tok) == 1 and is_cjk(tok)}
     reading_less = frozenset(vocab.reading_less_hanzi)
     out_dir.mkdir(parents=True, exist_ok=True)
     state_path = out_dir / "state.json"
     state: dict = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
-    done: set[str] = set(state.get("done", []))
+    # 已完成 = state.json 记录的 + 输出目录里已经存在的分片（落盘是原子替换，存在即完整）。
+    # 这样另一台机器跑完的分片直接拷进输出目录就算完成，不会被重算。
+    done: set[str] = set(state.get("done", [])) | {p.stem for p in out_dir.glob("shard_*.parquet")}
     total_done = int(state.get("done_samples", 0))
     drop_stats: dict[str, int] = dict(state.get("drop_stats", {}))
 
@@ -201,11 +224,20 @@ def run_local(conv: FastG2PWConverter, vocab: Vocab, args: argparse.Namespace) -
         )
         tmp.replace(state_path)
 
-    for shard_idx, shard in enumerate(in_shards):
+    todo = [
+        (i, shard)
+        for i, shard in enumerate(in_shards)
+        if (wanted is None or i in wanted) and shard.stem not in done
+    ]
+    print(
+        f"输入分片 {len(in_shards)} 个，本次处理 {len(todo)} 个"
+        + (f"（已有 {len(done)} 个完成，跳过）" if done else "")
+    )
+    if not todo:
+        print("没有需要处理的分片。")
+        return
+    for shard_idx, shard in todo:
         stem = shard.stem
-        if stem in done:
-            print(f"[跳过] {shard} 已完成")
-            continue
         table = pq.read_table(shard)
         has_meta = "source" in table.column_names and "doc_id" in table.column_names
         texts = table.column("text").to_pylist()
@@ -295,6 +327,13 @@ def main() -> None:
     )
     parser.add_argument(
         "--limit-shards", type=int, default=0, help="本地路径：最多处理 N 个输入分片（测速用）"
+    )
+    parser.add_argument(
+        "--shards",
+        nargs="*",
+        default=None,
+        metavar="SPEC",
+        help="只处理这些输入分片，如 --shards 0-36 40 45-90；两台机器可分段并行，输出按分片下标合并",
     )
     parser.add_argument(
         "--cpu", action="store_true", help="强制 g2pW 用 CPU（慢，但不开独显；冒烟测试用）"

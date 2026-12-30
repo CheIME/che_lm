@@ -216,8 +216,10 @@ uv run python -m che_lm.build_vocab --target-total 8960        # -> data/vocab.j
 # 1. 统一（CPU，全量约 2 分钟）
 uv run python scripts/unify_corpus.py                       # -> data/unified/ + stats.json
 # 2. 注音（GPU）。默认 --batch-size 64（库默认只有 8，GPU 利用率低）；断了重跑同一条命令即续跑
+#    两台机器分段并行：各自 --shards 范围不重叠；启动时输出目录里已有的分片也算完成，拷回来合并即可
 uv run python scripts/annotate_g2pw.py --input-dir data/unified --output-dir data/annotated_v2 --limit-shards 1   # 先测 1 个分片
-uv run python scripts/annotate_g2pw.py --input-dir data/unified --output-dir data/annotated_v2
+uv run python scripts/annotate_g2pw.py --input-dir data/unified --output-dir data/annotated_v2 --shards 2-46       # 本地
+uv run python scripts/annotate_g2pw.py --input-dir data/unified --output-dir data/annotated_v2 --shards 47-90     # 云端 2080 Ti
 # 3. 编码 + 文档级切分（CPU，16 workers 约 5 分钟）-> data/v2/train.pt, val.pt
 uv run python scripts/encode_dataset.py --input-dir data/annotated_v2 --train-out data/v2/train.pt --val-out data/v2/val.pt
 # 4. sanity：1 个 epoch 的小子集或直接 --epochs 1，看 loss 下降与探针
