@@ -25,15 +25,19 @@ LOCAL_DEFAULT_OUT_DIR = Path("data/annotated_v2")
 MIN_CHARS = 24
 MAX_CHARS = 200  # g2pW 底层是 BERT(512)，切到 200 字内既防截断又能大幅提升 GPU Batch 吞吐
 MIN_CJK = 4  # 短行（字幕台词等）最少汉字数；v1 的 HF 路径仍按 16 过滤
+MIN_CJK_RATIO = 0.55  # 与 build_datasets_v3 的来源 profile 下限一致，不再二次收紧
 SHARD_SIZE = 50_000
 INFER_CHUNK = 256
+BATCH_SIZE = 64  # g2pW 每个 BERT 前向的 query 数；库默认很小，GPU 利用率低
 
 # 按句末标点切分超长段落，尽量保留完整语义给 g2pW 做多音字消歧
 SENT_SPLIT_RE = re.compile(r"(?<=[。！？；\n])")
 MULTI_SPACE_RE = re.compile(r"[ \t\u3000]+")
 
 
-def quality_reason(text: str, valid_hanzi: set[str], min_cjk: int) -> str | None:
+def quality_reason(
+    text: str, valid_hanzi: set[str], min_cjk: int, min_cjk_ratio: float = 0.65
+) -> str | None:
     """汉字数 / 汉字占比 / 词表覆盖三项过滤；返回 None 表示通过，否则返回淘汰原因。"""
     n = len(text)
     cjk_total = 0
@@ -45,8 +49,8 @@ def quality_reason(text: str, valid_hanzi: set[str], min_cjk: int) -> str | None
                 cjk_in_vocab += 1
     if cjk_total < min_cjk:
         return "cjk_lt_min"
-    if cjk_total / n < 0.65:
-        return "cjk_ratio_lt_0.65"
+    if cjk_total / n < min_cjk_ratio:
+        return "cjk_ratio_lt_min"
     # 繁体字大多不在简体词表里，通过这一行自动剔除繁体文档
     if cjk_in_vocab / cjk_total < 0.96:
         return "vocab_coverage_lt_0.96"
@@ -134,7 +138,9 @@ def run_smoke_test(conv: G2PWConverter) -> None:
     print("-" * 40)
 
 
-def build_converter(force_cpu: bool = False) -> tuple[FastG2PWConverter, bool]:
+def build_converter(
+    force_cpu: bool = False, batch_size: int | None = None
+) -> tuple[FastG2PWConverter, bool]:
     providers = ort.get_available_providers()
     use_cuda = not force_cpu and "CUDAExecutionProvider" in providers and torch.cuda.is_available()
     print(f"ONNX Runtime Providers: {providers}")
@@ -145,6 +151,7 @@ def build_converter(force_cpu: bool = False) -> tuple[FastG2PWConverter, bool]:
         style="pinyin",
         enable_non_tradional_chinese=True,
         use_cuda=use_cuda,
+        batch_size=batch_size,
     )
     # 分词结果仍用 CachedWordTokenizer 包一层：Fast 路径自己会缓存，但极端输入走
     # G2PWConverter 兜底时（如 >510 token）同样能享受缓存；num_workers 已无意义。
@@ -202,7 +209,7 @@ def run_local(conv: FastG2PWConverter, vocab: Vocab, args: argparse.Namespace) -
         kept_sources: list[str] = []
         kept_docs: list[int] = []
         for text, source, doc_id in zip(texts, sources, doc_ids, strict=True):
-            reason = quality_reason(text, valid_hanzi, args.min_cjk)
+            reason = quality_reason(text, valid_hanzi, args.min_cjk, args.min_cjk_ratio)
             if reason is None:
                 kept_texts.append(text)
                 kept_sources.append(source)
@@ -266,6 +273,18 @@ def main() -> None:
     )
     parser.add_argument("--min-cjk", type=int, default=MIN_CJK, help="本地路径：最少汉字数")
     parser.add_argument(
+        "--min-cjk-ratio",
+        type=float,
+        default=MIN_CJK_RATIO,
+        help="本地路径：汉字占比下限（v3 来源 profile 是 0.50–0.55）",
+    )
+    parser.add_argument(
+        "--batch-size",
+        type=int,
+        default=BATCH_SIZE,
+        help="g2pW 每次前向的 query 数，只影响速度不影响结果",
+    )
+    parser.add_argument(
         "--limit-shards", type=int, default=0, help="本地路径：最多处理 N 个输入分片（测速用）"
     )
     parser.add_argument(
@@ -273,7 +292,7 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    conv, _ = build_converter(force_cpu=args.cpu)
+    conv, _ = build_converter(force_cpu=args.cpu, batch_size=args.batch_size)
     run_smoke_test(conv)
     if args.smoke_only:
         return
