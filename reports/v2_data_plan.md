@@ -213,9 +213,9 @@
 # 0. 上传 data/clean_v2、data/clean_v3（约 770 MB）+ 仓库；uv sync
 # 1. 统一（CPU，全量约 2 分钟）
 uv run python scripts/unify_corpus.py                       # -> data/unified/ + stats.json
-# 2. 注音（GPU）。先测速：1 个分片 5 万行，看耗时再决定是否全量
-uv run python scripts/annotate_g2pw.py --input-dir data/unified --output-dir data/annotated_v2 --limit-shards 1
-uv run python scripts/annotate_g2pw.py --input-dir data/unified --output-dir data/annotated_v2   # 断点续跑，重跑同一条命令即可
+# 2. 注音（GPU）。默认 --batch-size 64（库默认只有 8，GPU 利用率低）；断了重跑同一条命令即续跑
+uv run python scripts/annotate_g2pw.py --input-dir data/unified --output-dir data/annotated_v2 --limit-shards 1   # 先测 1 个分片
+uv run python scripts/annotate_g2pw.py --input-dir data/unified --output-dir data/annotated_v2
 # 3. 编码 + 文档级切分（CPU，16 workers 约 5 分钟）-> data/v2/train.pt, val.pt
 uv run python scripts/encode_dataset.py --input-dir data/annotated_v2 --train-out data/v2/train.pt --val-out data/v2/val.pt
 # 4. sanity：1 个 epoch 的小子集或直接 --epochs 1，看 loss 下降与探针
@@ -228,7 +228,8 @@ uv run python scripts/train.py --train-pt data/v2/train.pt --val-pt data/v2/val.
 
 - `CheLMConfig` 默认改为 v2（seq 96 = 63+1+32，6L×384）；`train.py` 新增 `--num-layers/--hidden-size/--num-heads/--ffn-size` 可覆盖。旧 v1 检查点由 `cli_ime`/`export_npu`/eval 从 `ckpt["config"]` 重建，不受影响。
 - `unify_corpus.py`：短行汉字 <4 丢弃、其余原样；>200 按句切分贪心拼 ≤200、尾部并入上一段（≤240）；归一化哈希跨源去重；`doc_id`。输出 `text/source/doc_id`。
-- `annotate_g2pw.py`：`--input-dir` 走本地 parquet，跳过切段；过滤 `cjk≥4 / 汉字占比≥0.65 / 词表覆盖≥0.96`；一个输入分片对应一个输出分片，`state.json` 记录已完成分片。`--cpu` 仅用于冒烟（实测 2.5 s/行，正式必须 GPU）。
+- `annotate_g2pw.py`：`--input-dir` 走本地 parquet，跳过切段；过滤 `cjk≥4 / 汉字占比≥0.55（与 v3 来源 profile 一致）/ 词表覆盖≥0.96`；一个输入分片对应一个输出分片，`state.json` 记录已完成分片。`--cpu` 仅用于冒烟（实测 2.5 s/行，正式必须 GPU）。
+- **注音吞吐（2026-12-30 本地 5060 Laptop 实测，fp32，batch 64）**：按字符约 4.7k 字/s（10 字字幕行 600 行/s，100 字行 48 行/s，190 字行 24 行/s），耗时 96% 在 BERT 前向（按多音字逐个查询，每个 32 字窗口），Python 开销可忽略；GPU 只有 ~50 W（2 GHz），batch 128 不再提速。全池 4.57 亿字 ≈ **26–27 小时**，每个 5 万行分片 3–6 分钟，可随时中断续跑，也可把 `data/annotated_v2/` 连 `state.json` 上传到云机接着跑。fp16 试过：只快 1.36 倍，且 1.55% 读音改变（景→ba 一类明显错误），**不采用**；TensorRT 库未安装。
 - `encode_dataset.py`：`--split doc`（默认）按 `doc_id` 低 32 位模 1000 < 20 切 2% 验证集；短行放行 4 处阈值（`too_short→汉字<4`、`too_much_punct` 仅 `n≥12`、`short_after_encode→汉字<4`、换行计入句读）；`.pt` 新增 `row_source/row_doc/source_names`，兼容无 source/doc_id 的旧注音分片。
 - `PinyinDataset`：`long_end_prob`（默认 0.15）在训练集优先选 13–32 字整句完整词尾；返回 4 元组（多了 `source_id`）。
 - 训练 loss 改走 `CheLMLoss.forward_hidden`：先按有效槽位 gather 主干输出再过 `lm_head`，与原路径逐值等价（有单测），`py_len` 32 时省约 6 倍 lm_head 算量。`AdamW(fused=True)` 在 CUDA 上默认开启。
