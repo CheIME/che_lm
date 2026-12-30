@@ -1,0 +1,1151 @@
+{
+ "1811.03604": {
+  "id": "1811.03604",
+  "title": "Federated Learning for Mobile Keyboard Prediction",
+  "authors": [
+   "Andrew Hard",
+   "Kanishka Rao",
+   "Rajiv Mathews",
+   "Swaroop Ramaswamy",
+   "Françoise Beaufays",
+   "Sean Augenstein",
+   "Hubert Eichner",
+   "Chloé Kiddon",
+   "Daniel Ramage"
+  ],
+  "published": "2018-11-08",
+  "doi": "",
+  "comment": "7 pages, 4 figures",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2005.07421": {
+  "id": "2005.07421",
+  "title": "Spelling Error Correction with Soft-Masked BERT",
+  "authors": [
+   "Shaohua Zhang",
+   "Haoran Huang",
+   "Jicong Liu",
+   "Hang Li"
+  ],
+  "published": "2020-05-15",
+  "doi": "",
+  "comment": "To be published at ACL 2020",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2410.15575": {
+  "id": "2410.15575",
+  "title": "Neural Search Space in Gboard Decoder",
+  "authors": [
+   "Yanxiang Zhang",
+   "Yuanbo Zhang",
+   "Haicheng Sun",
+   "Yun Wang",
+   "Billy Dou",
+   "Gary Sivek",
+   "Shumin Zhai"
+  ],
+  "published": "2024-10-21",
+  "doi": "",
+  "comment": "10 pages, 7 figures, 3 tables",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2406.16858": {
+  "id": "2406.16858",
+  "title": "EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees",
+  "authors": [
+   "Yuhui Li",
+   "Fangyun Wei",
+   "Chao Zhang",
+   "Hongyang Zhang"
+  ],
+  "published": "2024-06-24",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2604.14159": {
+  "id": "2604.14159",
+  "title": "HUOZIIME: An On-Device LLM-enhanced Input Method for Deep Personalization",
+  "authors": [
+   "Baocai Shan",
+   "Yuzhuang Xu",
+   "Wanxiang Che"
+  ],
+  "published": "2026-03-23",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2502.11508": {
+  "id": "2502.11508",
+  "title": "Chinese Spelling Correction: A Comprehensive Survey of Progress, Challenges, and Opportunities",
+  "authors": [
+   "Changchun Liu",
+   "Kai Zhang",
+   "Junzhe Jiang",
+   "Zixiao Kong",
+   "Qi Liu",
+   "Enhong Chen"
+  ],
+  "published": "2025-02-17",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2612.23074": {
+  "id": "2612.23074",
+  "title": "Sub-Millisecond Causal Transformer Reranking for Mobile Pinyin Input",
+  "authors": [
+   "Mike Sun"
+  ],
+  "published": "2026-12-13",
+  "doi": "",
+  "comment": "6 pages, 3 figures, 4 tables",
+  "journal_ref": "",
+  "category": "cs.AR"
+ },
+ "1905.11006": {
+  "id": "1905.11006",
+  "title": "Levenshtein Transformer",
+  "authors": [
+   "Jiatao Gu",
+   "Changhan Wang",
+   "Jake Zhao"
+  ],
+  "published": "2019-05-27",
+  "doi": "",
+  "comment": "17 pages (6 pages appendix). Camera ready, accepted by NeurIPS 2019",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2204.09269": {
+  "id": "2204.09269",
+  "title": "A Survey on Non-Autoregressive Generation for Neural Machine Translation and Beyond",
+  "authors": [
+   "Yisheng Xiao",
+   "Lijun Wu",
+   "Junliang Guo",
+   "Juntao Li",
+   "Min Zhang",
+   "Tao Qin",
+   "Tie-yan Liu"
+  ],
+  "published": "2022-04-20",
+  "doi": "",
+  "comment": "31 pages, 10 figures, 5 tables",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2304.00717": {
+  "id": "2304.00717",
+  "title": "MiniRBT: A Two-stage Distilled Small Chinese Pre-trained Model",
+  "authors": [
+   "Xin Yao",
+   "Ziqing Yang",
+   "Yiming Cui",
+   "Shijin Wang"
+  ],
+  "published": "2023-04-03",
+  "doi": "",
+  "comment": "4 pages",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "1711.02281": {
+  "id": "1711.02281",
+  "title": "Non-Autoregressive Neural Machine Translation",
+  "authors": [
+   "Jiatao Gu",
+   "James Bradbury",
+   "Caiming Xiong",
+   "Victor O. K. Li",
+   "Richard Socher"
+  ],
+  "published": "2017-11-07",
+  "doi": "",
+  "comment": "Accepted by ICLR 2018",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2503.01840": {
+  "id": "2503.01840",
+  "title": "EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test",
+  "authors": [
+   "Yuhui Li",
+   "Fangyun Wei",
+   "Chao Zhang",
+   "Hongyang Zhang"
+  ],
+  "published": "2025-03-03",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "1812.02903": {
+  "id": "1812.02903",
+  "title": "Applied Federated Learning: Improving Google Keyboard Query Suggestions",
+  "authors": [
+   "Timothy Yang",
+   "Galen Andrew",
+   "Hubert Eichner",
+   "Haicheng Sun",
+   "Wei Li",
+   "Nicholas Kong",
+   "Daniel Ramage",
+   "Françoise Beaufays"
+  ],
+  "published": "2018-12-07",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.LG"
+ },
+ "2311.01166": {
+  "id": "2311.01166",
+  "title": "Generative Input: Towards Next-Generation Input Methods Paradigm",
+  "authors": [
+   "Keyu Ding",
+   "Yongcan Wang",
+   "Zihang Xu",
+   "Zhenzhen Jia",
+   "Shijin Wang",
+   "Cong Liu",
+   "Enhong Chen"
+  ],
+  "published": "2023-11-02",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2203.10430": {
+  "id": "2203.10430",
+  "title": "g2pW: A Conditional Weighted Softmax BERT for Polyphone Disambiguation in Mandarin",
+  "authors": [
+   "Yi-Chang Chen",
+   "Yu-Chuan Chang",
+   "Yen-Cheng Chang",
+   "Yi-Ren Yeh"
+  ],
+  "published": "2022-03-20",
+  "doi": "",
+  "comment": "Accepted in INTERSPEECH 2022",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "1904.09324": {
+  "id": "1904.09324",
+  "title": "Mask-Predict: Parallel Decoding of Conditional Masked Language Models",
+  "authors": [
+   "Marjan Ghazvininejad",
+   "Omer Levy",
+   "Yinhan Liu",
+   "Luke Zettlemoyer"
+  ],
+  "published": "2019-04-19",
+  "doi": "",
+  "comment": "EMNLP 2019",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "1911.02727": {
+  "id": "1911.02727",
+  "title": "Understanding Knowledge Distillation in Non-autoregressive Machine Translation",
+  "authors": [
+   "Chunting Zhou",
+   "Graham Neubig",
+   "Jiatao Gu"
+  ],
+  "published": "2019-11-07",
+  "doi": "",
+  "comment": "fix a typo; accepted by ICLR 2020",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2401.15077": {
+  "id": "2401.15077",
+  "title": "EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty",
+  "authors": [
+   "Yuhui Li",
+   "Fangyun Wei",
+   "Chao Zhang",
+   "Hongyang Zhang"
+  ],
+  "published": "2024-01-26",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.LG"
+ },
+ "2106.16038": {
+  "id": "2106.16038",
+  "title": "ChineseBERT: Chinese Pretraining Enhanced by Glyph and Pinyin Information",
+  "authors": [
+   "Zijun Sun",
+   "Xiaoya Li",
+   "Xiaofei Sun",
+   "Yuxian Meng",
+   "Guoyin Wang",
+   "Xiang Ao",
+   "Qing He",
+   "Fei Wu",
+   "Jiwei Li"
+  ],
+  "published": "2021-06-30",
+  "doi": "",
+  "comment": "To appear at ACL2021",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2608.25343": {
+  "id": "2608.25343",
+  "title": "GUIDE: Generative Unsupervised Chinese Query Correction via Phonetic and Visual Shared-ID Encoding",
+  "authors": [
+   "Lei Yang",
+   "Binbin Huang",
+   "Jiwei Tan",
+   "Xuhui Sui",
+   "Chang Tu",
+   "Yi Wang",
+   "Han Li"
+  ],
+  "published": "2026-08-26",
+  "doi": "",
+  "comment": "Accepted to EMNLP 2026 Industry Track; 7 pages, 3 figures, 8 tables",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "1902.08153": {
+  "id": "1902.08153",
+  "title": "Learned Step Size Quantization",
+  "authors": [
+   "Steven K. Esser",
+   "Jeffrey L. McKinstry",
+   "Deepika Bablani",
+   "Rathinakumar Appuswamy",
+   "Dharmendra S. Modha"
+  ],
+  "published": "2019-02-21",
+  "doi": "",
+  "comment": "International Conference on Learning Representations (2020)",
+  "journal_ref": "",
+  "category": "cs.LG"
+ },
+ "2404.06395": {
+  "id": "2404.06395",
+  "title": "MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies",
+  "authors": [
+   "Shengding Hu",
+   "Yuge Tu",
+   "Xu Han",
+   "Chaoqun He",
+   "Ganqu Cui",
+   "Xiang Long",
+   "Zhi Zheng",
+   "Yewei Fang",
+   "Yuxiang Huang",
+   "Weilin Zhao",
+   "Xinrong Zhang",
+   "Zheng Leng Thai",
+   "Kaihuo Zhang",
+   "Chongyi Wang",
+   "Yuan Yao",
+   "Chenyang Zhao",
+   "Jie Zhou",
+   "Jie Cai",
+   "Zhongwu Zhai",
+   "Ning Ding",
+   "Chao Jia",
+   "Guoyang Zeng",
+   "Dahai Li",
+   "Zhiyuan Liu",
+   "Maosong Sun"
+  ],
+  "published": "2024-04-09",
+  "doi": "",
+  "comment": "revise according to peer review",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2309.08168": {
+  "id": "2309.08168",
+  "title": "Draft & Verify: Lossless Large Language Model Acceleration via Self-Speculative Decoding",
+  "authors": [
+   "Jun Zhang",
+   "Jue Wang",
+   "Huan Li",
+   "Lidan Shou",
+   "Ke Chen",
+   "Gang Chen",
+   "Sharad Mehrotra"
+  ],
+  "published": "2023-09-15",
+  "doi": "10.18653/v1/2024.acl-long.607",
+  "comment": "Accepted to ACL 2024",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2510.15312": {
+  "id": "2510.15312",
+  "title": "Accelerating Mobile Language Model via Speculative Decoding and NPU-Coordinated Execution",
+  "authors": [
+   "Zhiyang Chen",
+   "Daliang Xu",
+   "Haiyang Shen",
+   "Chiheng Lou",
+   "Mengwei Xu",
+   "Shangguang Wang",
+   "Xin Jin",
+   "Yun Ma"
+  ],
+  "published": "2025-10-17",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2402.02057": {
+  "id": "2402.02057",
+  "title": "Break the Sequential Dependency of LLM Inference Using Lookahead Decoding",
+  "authors": [
+   "Yichao Fu",
+   "Peter Bailis",
+   "Ion Stoica",
+   "Hao Zhang"
+  ],
+  "published": "2024-02-03",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.LG"
+ },
+ "2402.13720": {
+  "id": "2402.13720",
+  "title": "Ouroboros: Generating Longer Drafts Phrase by Phrase for Faster Speculative Decoding",
+  "authors": [
+   "Weilin Zhao",
+   "Yuxiang Huang",
+   "Xu Han",
+   "Wang Xu",
+   "Chaojun Xiao",
+   "Xinrong Zhang",
+   "Yewei Fang",
+   "Kaihuo Zhang",
+   "Zhiyuan Liu",
+   "Maosong Sun"
+  ],
+  "published": "2024-02-21",
+  "doi": "",
+  "comment": "EMNLP 2024",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2407.05858": {
+  "id": "2407.05858",
+  "title": "Fast On-device LLM Inference with NPUs",
+  "authors": [
+   "Daliang Xu",
+   "Hao Zhang",
+   "Liming Yang",
+   "Ruiqi Liu",
+   "Gang Huang",
+   "Mengwei Xu",
+   "Xuanzhe Liu"
+  ],
+  "published": "2024-07-08",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.AI"
+ },
+ "2311.08252": {
+  "id": "2311.08252",
+  "title": "REST: Retrieval-Based Speculative Decoding",
+  "authors": [
+   "Zhenyu He",
+   "Zexuan Zhong",
+   "Tianle Cai",
+   "Jason D. Lee",
+   "Di He"
+  ],
+  "published": "2023-11-14",
+  "doi": "",
+  "comment": "NAACL 2024, camera ready",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2401.10774": {
+  "id": "2401.10774",
+  "title": "Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads",
+  "authors": [
+   "Tianle Cai",
+   "Yuhong Li",
+   "Zhengyang Geng",
+   "Hongwu Peng",
+   "Jason D. Lee",
+   "Deming Chen",
+   "Tri Dao"
+  ],
+  "published": "2024-01-19",
+  "doi": "",
+  "comment": "The code for this implementation is available at https://github.com/FasterDecoding/Medusa",
+  "journal_ref": "",
+  "category": "cs.LG"
+ },
+ "1712.05877": {
+  "id": "1712.05877",
+  "title": "Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference",
+  "authors": [
+   "Benoit Jacob",
+   "Skirmantas Kligys",
+   "Bo Chen",
+   "Menglong Zhu",
+   "Matthew Tang",
+   "Andrew Howard",
+   "Hartwig Adam",
+   "Dmitry Kalenichenko"
+  ],
+  "published": "2017-12-15",
+  "doi": "",
+  "comment": "14 pages, 12 figures",
+  "journal_ref": "",
+  "category": "cs.LG"
+ },
+ "2402.17764": {
+  "id": "2402.17764",
+  "title": "The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits",
+  "authors": [
+   "Shuming Ma",
+   "Hongyu Wang",
+   "Lingxiao Ma",
+   "Lei Wang",
+   "Wenhui Wang",
+   "Shaohan Huang",
+   "Li Dong",
+   "Ruiping Wang",
+   "Jilong Xue",
+   "Furu Wei"
+  ],
+  "published": "2024-02-27",
+  "doi": "",
+  "comment": "Work in progress",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2305.09781": {
+  "id": "2305.09781",
+  "title": "SpecInfer: Accelerating Generative Large Language Model Serving with Tree-based Speculative Inference and Verification",
+  "authors": [
+   "Xupeng Miao",
+   "Gabriele Oliaro",
+   "Zhihao Zhang",
+   "Xinhao Cheng",
+   "Zeyu Wang",
+   "Zhengxin Zhang",
+   "Rae Ying Yee Wong",
+   "Alan Zhu",
+   "Lijie Yang",
+   "Xiaoxiang Shi",
+   "Chunan Shi",
+   "Zhuoming Chen",
+   "Daiyaan Arfeen",
+   "Reyna Abhyankar",
+   "Zhihao Jia"
+  ],
+  "published": "2023-05-16",
+  "doi": "10.1145/3620666.3651335",
+  "comment": "ASPLOS'24",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2211.10438": {
+  "id": "2211.10438",
+  "title": "SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models",
+  "authors": [
+   "Guangxuan Xiao",
+   "Ji Lin",
+   "Mickael Seznec",
+   "Hao Wu",
+   "Julien Demouth",
+   "Song Han"
+  ],
+  "published": "2022-11-18",
+  "doi": "",
+  "comment": "ICML 2023. First two authors contributed equally to this work",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2103.13630": {
+  "id": "2103.13630",
+  "title": "A Survey of Quantization Methods for Efficient Neural Network Inference",
+  "authors": [
+   "Amir Gholami",
+   "Sehoon Kim",
+   "Zhen Dong",
+   "Zhewei Yao",
+   "Michael W. Mahoney",
+   "Kurt Keutzer"
+  ],
+  "published": "2021-03-25",
+  "doi": "",
+  "comment": "Book Chapter: Low-Power Computer Vision: Improving the Efficiency of Artificial Intelligence",
+  "journal_ref": "",
+  "category": "cs.CV"
+ },
+ "2106.08295": {
+  "id": "2106.08295",
+  "title": "A White Paper on Neural Network Quantization",
+  "authors": [
+   "Markus Nagel",
+   "Marios Fournarakis",
+   "Rana Ali Amjad",
+   "Yelysei Bondarenko",
+   "Mart van Baalen",
+   "Tijmen Blankevoort"
+  ],
+  "published": "2021-06-15",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.LG"
+ },
+ "2402.14905": {
+  "id": "2402.14905",
+  "title": "MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases",
+  "authors": [
+   "Zechun Liu",
+   "Changsheng Zhao",
+   "Forrest Iandola",
+   "Chen Lai",
+   "Yuandong Tian",
+   "Igor Fedorov",
+   "Yunyang Xiong",
+   "Ernie Chang",
+   "Yangyang Shi",
+   "Raghuraman Krishnamoorthi",
+   "Liangzhen Lai",
+   "Vikas Chandra"
+  ],
+  "published": "2024-02-22",
+  "doi": "",
+  "comment": "ICML 2024. Code is available at https://github.com/facebookresearch/MobileLLM",
+  "journal_ref": "",
+  "category": "cs.LG"
+ },
+ "2611.39870": {
+  "id": "2611.39870",
+  "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
+  "authors": [
+   "Changsheng Zhao",
+   "Ernie Chang",
+   "Zechun Liu",
+   "Dylan R. Ashley",
+   "Matteo Paltenghi",
+   "Vikas Chandra",
+   "Yangyang Shi",
+   "Raghuraman Krishnamoorthi"
+  ],
+  "published": "2026-11-29",
+  "doi": "",
+  "comment": "Model checkpoints are available at https://huggingface.co/facebook/MobileLLM-R2-2.5B",
+  "journal_ref": "",
+  "category": "cs.AI"
+ },
+ "2505.17052": {
+  "id": "2505.17052",
+  "title": "SpecEdge: Scalable Edge-Assisted Serving Framework for Interactive LLMs",
+  "authors": [
+   "Jinwoo Park",
+   "Seunggeun Cho",
+   "Dongsu Han"
+  ],
+  "published": "2025-05-16",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2502.19732": {
+  "id": "2502.19732",
+  "title": "Speculative Decoding and Beyond: An In-Depth Survey of Techniques",
+  "authors": [
+   "Yunhai Hu",
+   "Zining Liu",
+   "Zhenyuan Dong",
+   "Tianfan Peng",
+   "Bradley McDanel",
+   "Sai Qian Zhang"
+  ],
+  "published": "2025-02-27",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2312.12456": {
+  "id": "2312.12456",
+  "title": "PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU",
+  "authors": [
+   "Yixin Song",
+   "Zeyu Mi",
+   "Haotong Xie",
+   "Haibo Chen"
+  ],
+  "published": "2023-12-16",
+  "doi": "",
+  "comment": "SOSP 2024",
+  "journal_ref": "",
+  "category": "cs.LG"
+ },
+ "2002.10957": {
+  "id": "2002.10957",
+  "title": "MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers",
+  "authors": [
+   "Wenhui Wang",
+   "Furu Wei",
+   "Li Dong",
+   "Hangbo Bao",
+   "Nan Yang",
+   "Ming Zhou"
+  ],
+  "published": "2020-02-25",
+  "doi": "",
+  "comment": "Code and models: https://github.com/microsoft/unilm/tree/master/minilm",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2610.31646": {
+  "id": "2610.31646",
+  "title": "Low-Bit N-Gram Embeddings for Language Models",
+  "authors": [
+   "Stephen Chung",
+   "Wenyu Du"
+  ],
+  "published": "2026-10-22",
+  "doi": "",
+  "comment": "24 pages, 10 figures, 10 tables",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2606.05271": {
+  "id": "2606.05271",
+  "title": "BIDENT: Heterogeneous Operator-level Mapping for Efficient Edge Inference",
+  "authors": [
+   "Hoseok Kim",
+   "Arghadip Das",
+   "Soumendu Ghosh",
+   "Arnab Raha",
+   "Vijay Raghunathan"
+  ],
+  "published": "2026-06-03",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.AR"
+ },
+ "1702.01806": {
+  "id": "1702.01806",
+  "title": "Beam Search Strategies for Neural Machine Translation",
+  "authors": [
+   "Markus Freitag",
+   "Yaser Al-Onaizan"
+  ],
+  "published": "2017-02-06",
+  "doi": "10.18653/v1/W17-3207",
+  "comment": "First Workshop on Neural Machine Translation, 2017",
+  "journal_ref": "Proceedings of the First Workshop on Neural Machine Translation, 2017",
+  "category": "cs.CL"
+ },
+ "2608.05813": {
+  "id": "2608.05813",
+  "title": "Cautious Context Steering for Language Model Personalization",
+  "authors": [
+   "Gihoon Kim",
+   "Jeyoung Lee",
+   "Suhan Woo",
+   "Jangwon Oh",
+   "Sekwon Oh",
+   "Minsu Jeon",
+   "Euntai Kim"
+  ],
+  "published": "2026-08-06",
+  "doi": "",
+  "comment": "26 pages, 9 figures",
+  "journal_ref": "",
+  "category": "cs.AI"
+ },
+ "2306.17806": {
+  "id": "2306.17806",
+  "title": "Stay on topic with Classifier-Free Guidance",
+  "authors": [
+   "Guillaume Sanchez",
+   "Honglu Fan",
+   "Alexander Spangher",
+   "Elad Levi",
+   "Pawan Sasanka Ammanamanchi",
+   "Stella Biderman"
+  ],
+  "published": "2023-06-30",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2307.08750": {
+  "id": "2307.08750",
+  "title": "Dynamical localization transition in the non-Hermitian lattice gauge theory",
+  "authors": [
+   "Jun-Qing Cheng",
+   "Shuai Yin",
+   "Dao-Xin Yao"
+  ],
+  "published": "2023-07-17",
+  "doi": "10.1038/s42005-024-01544-6",
+  "comment": "11+4pages, 6+4 figures; accepted by Communications Physics",
+  "journal_ref": "Communications Physics 7,58 (2024)",
+  "category": "cond-mat.dis-nn"
+ },
+ "1909.10351": {
+  "id": "1909.10351",
+  "title": "TinyBERT: Distilling BERT for Natural Language Understanding",
+  "authors": [
+   "Xiaoqi Jiao",
+   "Yichun Yin",
+   "Lifeng Shang",
+   "Xin Jiang",
+   "Xiao Chen",
+   "Linlin Li",
+   "Fang Wang",
+   "Qun Liu"
+  ],
+  "published": "2019-09-23",
+  "doi": "",
+  "comment": "Findings of EMNLP 2020; results have been updated; code and model: https://github.com/huawei-noah/Pretrained-Language-Model/tree/master/TinyBERT",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2312.11514": {
+  "id": "2312.11514",
+  "title": "LLM in a flash: Efficient Large Language Model Inference with Limited Memory",
+  "authors": [
+   "Keivan Alizadeh",
+   "Iman Mirzadeh",
+   "Dmitry Belenko",
+   "Karen Khatamifard",
+   "Minsik Cho",
+   "Carlo C Del Mundo",
+   "Mohammad Rastegari",
+   "Mehrdad Farajtabar"
+  ],
+  "published": "2023-12-12",
+  "doi": "",
+  "comment": "ACL 2024",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2411.00027": {
+  "id": "2411.00027",
+  "title": "Personalization of Large Language Models: A Survey",
+  "authors": [
+   "Zhehao Zhang",
+   "Ryan A. Rossi",
+   "Branislav Kveton",
+   "Yijia Shao",
+   "Diyi Yang",
+   "Hamed Zamani",
+   "Franck Dernoncourt",
+   "Joe Barrow",
+   "Tong Yu",
+   "Sungchul Kim",
+   "Ruiyi Zhang",
+   "Jiuxiang Gu",
+   "Tyler Derr",
+   "Hongjie Chen",
+   "Junda Wu",
+   "Xiang Chen",
+   "Zichao Wang",
+   "Subrata Mitra",
+   "Nedim Lipka",
+   "Nesreen Ahmed",
+   "Yu Wang"
+  ],
+  "published": "2024-10-29",
+  "doi": "",
+  "comment": "Accepted at the Transactions on Machine Learning Research (TMLR) journal",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2609.35695": {
+  "id": "2609.35695",
+  "title": "Rethinking Personalized Generation: Test-Time Alignment via Factorized Ranking Models",
+  "authors": [
+   "Qiyao Ma",
+   "Junshan Zhang",
+   "Zhe Zhao"
+  ],
+  "published": "2026-09-28",
+  "doi": "",
+  "comment": "Accepted to NeurIPS 2026",
+  "journal_ref": "",
+  "category": "cs.LG"
+ },
+ "2302.07324": {
+  "id": "2302.07324",
+  "title": "READIN: A Chinese Multi-Task Benchmark with Realistic and Diverse Input Noises",
+  "authors": [
+   "Chenglei Si",
+   "Zhengyan Zhang",
+   "Yingfa Chen",
+   "Xiaozhi Wang",
+   "Zhiyuan Liu",
+   "Maosong Sun"
+  ],
+  "published": "2023-02-14",
+  "doi": "",
+  "comment": "ACL 2023",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2612.08874": {
+  "id": "2612.08874",
+  "title": "LoopTransX: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs",
+  "authors": [
+   "Taehwan Park",
+   "Joonha Park",
+   "Jaeyun Shim",
+   "Seonjin Na",
+   "Taesik Gong"
+  ],
+  "published": "2026-12-05",
+  "doi": "",
+  "comment": "14 pages, 13 figures",
+  "journal_ref": "",
+  "category": "cs.AI"
+ },
+ "2612.05572": {
+  "id": "2612.05572",
+  "title": "LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs",
+  "authors": [
+   "Zhe Dong",
+   "Guanyu Cai",
+   "Jiliang Wang"
+  ],
+  "published": "2026-12-03",
+  "doi": "",
+  "comment": "16 pages, 14 figures",
+  "journal_ref": "",
+  "category": "cs.AR"
+ },
+ "2612.40521": {
+  "id": "2612.40521",
+  "title": "PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs",
+  "authors": [
+   "Ahmet Emin Yetkin",
+   "Huang Zijun",
+   "Li Jinxi"
+  ],
+  "published": "2026-12-24",
+  "doi": "",
+  "comment": "18 pages, 7 figures, 11 tables (8 main, 3 appendix). Code and kernels submitted upstream to vllm-project/vllm-ascend (PR #23879, PR #23880, RFC #23931)",
+  "journal_ref": "",
+  "category": "cs.DC"
+ },
+ "2203.00249": {
+  "id": "2203.00249",
+  "title": "Exploring and Adapting Chinese GPT to Pinyin Input Method",
+  "authors": [
+   "Minghuan Tan",
+   "Yong Dai",
+   "Duyu Tang",
+   "Zhangyin Feng",
+   "Guoping Huang",
+   "Jing Jiang",
+   "Jiwei Li",
+   "Shuming Shi"
+  ],
+  "published": "2022-03-01",
+  "doi": "",
+  "comment": "To appear in ACL 2022",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2611.32269": {
+  "id": "2611.32269",
+  "title": "Pando: Noise-Coupled Parallel Draft Trees for Efficient Edge Speculative Decoding",
+  "authors": [
+   "Joren Dumoulin",
+   "Hyoukjun Kwon",
+   "Subhankar Pal",
+   "Steven Li",
+   "Vignesh Vivekraja",
+   "Marian Verhelst"
+  ],
+  "published": "2026-11-24",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.LG"
+ },
+ "2612.15798": {
+  "id": "2612.15798",
+  "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
+  "authors": [
+   "Haoran Wu",
+   "Can Xiao",
+   "Hanzhang Shen",
+   "Keran Zheng",
+   "Youhe Jiang",
+   "Zeyu Cao",
+   "Kevin Wong",
+   "Cheuk Hang Lau",
+   "Zhiwen Mo",
+   "Yu Gao",
+   "Songqi Wang",
+   "Jiayi Nie",
+   "Jianyi Cheng",
+   "Robert Mullins",
+   "Ilia Shumailov",
+   "Aaron Zhao"
+  ],
+  "published": "2026-12-09",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.DC"
+ },
+ "2612.06227": {
+  "id": "2612.06227",
+  "title": "HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding",
+  "authors": [
+   "Disha Maheshwari",
+   "Yong Liu",
+   "Yingyan Celine Lin"
+  ],
+  "published": "2026-12-03",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.LG"
+ },
+ "2611.39994": {
+  "id": "2611.39994",
+  "title": "Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding",
+  "authors": [
+   "Chao Fang",
+   "Xiaodong Liu",
+   "Robin Geens",
+   "Xiaoling Yi",
+   "Arne Symons",
+   "Yuqi Jiang",
+   "Marian Verhelst"
+  ],
+  "published": "2026-11-29",
+  "doi": "",
+  "comment": "To appear in 2027 IEEE International Symposium on High-Performance Computer Architecture (HPCA 2027)",
+  "journal_ref": "",
+  "category": "cs.AR"
+ },
+ "2612.34918": {
+  "id": "2612.34918",
+  "title": "Enabling DRAM- and Energy-Efficient Pipelined Self-Speculative Decoding of Looped Transformers on an Edge GPU",
+  "authors": [
+   "Stef Cuyckens",
+   "Robin Geens",
+   "Chao Fang",
+   "Marian Verhelst"
+  ],
+  "published": "2026-12-21",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.AR"
+ },
+ "2612.32117": {
+  "id": "2612.32117",
+  "title": "Loop.xpu: Efficient Looped Language Model Inference on Heterogeneous Mobile SoCs",
+  "authors": [
+   "Hailong Zou",
+   "Taohong Han",
+   "Maoliang Li",
+   "Yuze Lei",
+   "Jiayu Chen",
+   "Zihao Zheng",
+   "Jiawei Yang",
+   "Xiang Chen"
+  ],
+  "published": "2026-12-19",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.AR"
+ },
+ "1712.04158": {
+  "id": "1712.04158",
+  "title": "Tracing a Loose Wordhood for Chinese Input Method Engine",
+  "authors": [
+   "Xihu Zhang",
+   "Chu Wei",
+   "Hai Zhao"
+  ],
+  "published": "2017-12-12",
+  "doi": "",
+  "comment": "",
+  "journal_ref": "",
+  "category": "cs.CL"
+ },
+ "2612.18604": {
+  "id": "2612.18604",
+  "title": "How Far Can Draft Trees Go? Establishing and Approaching the Throughput Oracle in Speculative Decoding",
+  "authors": [
+   "Chang Han",
+   "Yijie Hu",
+   "Wenhan Yu",
+   "Songtao Guo",
+   "Ziyu Cheng",
+   "Jingling Liu"
+  ],
+  "published": "2026-12-11",
+  "doi": "",
+  "comment": "This paper has been accepted to the Main Track of the 41st AAAI Conference on Artificial Intelligence (AAAI-27) (acceptance rate: 13.2%)",
+  "journal_ref": "",
+  "category": "cs.AI"
+ },
+ "2611.35587": {
+  "id": "2611.35587",
+  "title": "Tree Speculative Decoding with In-Call KV Repair on a Commercial Static-Graph NPU",
+  "authors": [
+   "Sungwon Woo",
+   "Seyeon Kim"
+  ],
+  "published": "2026-11-26",
+  "doi": "",
+  "comment": "7 pages, 4 figures, 2 tables",
+  "journal_ref": "",
+  "category": "cs.DC"
+ },
+ "1805.00741": {
+  "id": "1805.00741",
+  "title": "KNPTC: Knowledge and Neural Machine Translation Powered Chinese Pinyin Typo Correction",
+  "authors": [
+   "Hengyi Cai",
+   "Xingguang Ji",
+   "Yonghao Song",
+   "Yan Jin",
+   "Yang Zhang",
+   "Mairgup Mansur",
+   "Xiaofang Zhao"
+  ],
+  "published": "2018-05-02",
+  "doi": "",
+  "comment": "7 pages, 3 figures",
+  "journal_ref": "",
+  "category": "cs.CL"
+ }
+}

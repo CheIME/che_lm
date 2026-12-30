@@ -1,0 +1,1454 @@
+TY  - UNPD
+TI  - Sub-Millisecond Causal Transformer Reranking for Mobile Pinyin Input
+AU  - Sun, Mike
+PY  - 2026
+DA  - 2026/12/13/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2612.23074
+DO  - 10.48550/arXiv.2612.23074
+UR  - https://arxiv.org/abs/2612.23074
+KW  - che_lm
+KW  - theme:A
+KW  - priority:2
+N1  - [★★ 拼音输入法 / 端侧 IME] 直接撞题：候选池 + 因果字级 LM 重排，INT8 mmap，每字一次量化行点积替代全词表 softmax，0.14ms/键。与 docs/01 的 CPU 切片打分、docs/03 的 Verify 路线 A 几乎同题（差异：ARM NEON、无 NPU）。
+ER  - 
+
+TY  - UNPD
+TI  - HUOZIIME: An On-Device LLM-enhanced Input Method for Deep Personalization
+AU  - Shan, Baocai
+AU  - Xu, Yuzhuang
+AU  - Che, Wanxiang
+PY  - 2026
+DA  - 2026/03/23/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2604.14159
+DO  - 10.48550/arXiv.2604.14159
+UR  - https://arxiv.org/abs/2604.14159
+KW  - che_lm
+KW  - theme:A
+KW  - priority:2
+N1  - [★★ 拼音输入法 / 端侧 IME] 端侧 LLM 驱动的个人化输入法 HUOZIIME：后训练注入个性化数据 + 本地向量记忆库（Retrieval@4）。与 docs/04 的个人记忆库、docs/01 的动态学习目标重叠，需正面对比。
+ER  - 
+
+TY  - CONF
+TI  - GUIDE: Generative Unsupervised Chinese Query Correction via Phonetic and Visual Shared-ID Encoding
+AU  - Yang, Lei
+AU  - Huang, Binbin
+AU  - Tan, Jiwei
+AU  - Sui, Xuhui
+AU  - Tu, Chang
+AU  - Wang, Yi
+AU  - Li, Han
+PY  - 2026
+DA  - 2026/08/26/
+T2  - Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track
+DB  - arXiv
+AN  - arXiv:2608.25343
+DO  - 10.48550/arXiv.2608.25343
+UR  - https://arxiv.org/abs/2608.25343
+KW  - che_lm
+KW  - theme:A
+KW  - priority:2
+N1  - [★★ 拼音输入法 / 端侧 IME] EMNLP 2026 Industry：生产环境输入法查询纠错（GUIDE），音形共享 ID 的生成式无监督方案，含在线 A/B。输入法产品侧纠错的最新产业基线。
+ER  - 
+
+TY  - CONF
+TI  - Exploring Conditional Variational Mechanism to Pinyin Input Method for Addressing One-to-Many Mappings in Low-Resource Scenarios
+AU  - Sun, Bin
+AU  - Li, Jianfeng
+AU  - Zhou, Hao
+AU  - Meng, Fandong
+AU  - Li, Kan
+AU  - Zhou, Jie
+PY  - 2024
+T2  - Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)
+PB  - Association for Computational Linguistics
+SP  - 616
+EP  - 629
+DO  - 10.18653/v1/2024.acl-short.56
+UR  - https://aclanthology.org/2024.acl-short.56/
+KW  - che_lm
+KW  - theme:A
+KW  - priority:1
+N1  - [● 拼音输入法 / 端侧 IME] ACL 2024 短文：条件变分机制 CV-IME，≤32MB / ≤30ms 的端侧 PinyinIME 约束，PD 基准（全拼/简拼，9 键/26 键）。与 V1 的 NAR 候选生成 + 低资源约束直接可比。
+ER  - 
+
+TY  - CONF
+TI  - Neural Search Space in Gboard Decoder
+AU  - Zhang, Yanxiang
+AU  - Zhang, Yuanbo
+AU  - Sun, Haicheng
+AU  - Wang, Yun
+AU  - Dou, Billy
+AU  - Sivek, Gary
+AU  - Zhai, Shumin
+PY  - 2024
+DA  - 2024/10/21/
+T2  - Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing: Industry Track
+PB  - Association for Computational Linguistics
+SP  - 1245
+EP  - 1254
+DB  - arXiv
+AN  - arXiv:2410.15575
+DO  - 10.18653/v1/2024.emnlp-industry.93
+UR  - https://arxiv.org/abs/2410.15575
+KW  - che_lm
+KW  - theme:A
+KW  - priority:1
+N1  - [● 拼音输入法 / 端侧 IME] EMNLP 2024 Industry：Gboard 解码器把 NN-LM 输出在运行时转成 FST 搜索空间（Neural Search Space）。产业界的『神经 LM + lattice 搜索』范式，对应 docs/01 的 N-gram Beam Search 重排设计。
+ER  - 
+
+TY  - CONF
+TI  - Exploring and Adapting Chinese GPT to Pinyin Input Method
+AU  - Tan, Minghuan
+AU  - Dai, Yong
+AU  - Tang, Duyu
+AU  - Feng, Zhangyin
+AU  - Huang, Guoping
+AU  - Jiang, Jing
+AU  - Li, Jiwei
+AU  - Shi, Shuming
+PY  - 2022
+DA  - 2022/03/01/
+T2  - Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)
+PB  - Association for Computational Linguistics
+DB  - arXiv
+AN  - arXiv:2203.00249
+DO  - 10.48550/arXiv.2203.00249
+UR  - https://arxiv.org/abs/2203.00249
+KW  - che_lm
+KW  - theme:A
+KW  - priority:1
+N1  - [● 拼音输入法 / 端侧 IME] ACL 2022：把中文 GPT 改造为拼音输入法（PinyinGPT），系统研究冻结/微调、拼接入方式的精度-延迟权衡。自回归 Verify LM（docs/03 路线 A）最直接的中文先例。
+ER  - 
+
+TY  - UNPD
+TI  - Generative Input: Towards Next-Generation Input Methods Paradigm
+AU  - Ding, Keyu
+AU  - Wang, Yongcan
+AU  - Xu, Zihang
+AU  - Jia, Zhenzhen
+AU  - Wang, Shijin
+AU  - Liu, Cong
+AU  - Chen, Enhong
+PY  - 2023
+DA  - 2023/11/02/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2311.01166
+DO  - 10.48550/arXiv.2311.01166
+UR  - https://arxiv.org/abs/2311.01166
+KW  - che_lm
+KW  - theme:A
+KW  - priority:1
+N1  - [● 拼音输入法 / 端侧 IME] 『Generative Input』范式：不假设拼音正确、利用用户反馈做个性化。与 docs/04 的反馈驱动个性化目标一致。
+ER  - 
+
+TY  - UNPD
+TI  - Tracing a Loose Wordhood for Chinese Input Method Engine
+AU  - Zhang, Xihu
+AU  - Wei, Chu
+AU  - Zhao, Hai
+PY  - 2017
+DA  - 2017/12/12/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:1712.04158
+DO  - 10.48550/arXiv.1712.04158
+UR  - https://arxiv.org/abs/1712.04158
+KW  - che_lm
+KW  - theme:A
+KW  - priority:0
+N1  - [○ 拼音输入法 / 端侧 IME] 为输入法定义『松散词界』（loose wordhood）以缓解词组割裂——对应 docs/01 第四.1 节的『词组割裂』问题。
+ER  - 
+
+TY  - UNPD
+TI  - KNPTC: Knowledge and Neural Machine Translation Powered Chinese Pinyin Typo Correction
+AU  - Cai, Hengyi
+AU  - Ji, Xingguang
+AU  - Song, Yonghao
+AU  - Jin, Yan
+AU  - Zhang, Yang
+AU  - Mansur, Mairgup
+AU  - Zhao, Xiaofang
+PY  - 2018
+DA  - 2018/05/02/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:1805.00741
+DO  - 10.48550/arXiv.1805.00741
+UR  - https://arxiv.org/abs/1805.00741
+KW  - che_lm
+KW  - theme:A
+KW  - priority:0
+N1  - [○ 拼音输入法 / 端侧 IME] KNPTC：知识 + NMT 的中文拼音打字纠错，含模糊音/切分噪声建模，可参考其噪声注入策略。
+ER  - 
+
+TY  - CONF
+TI  - READIN: A Chinese Multi-Task Benchmark with Realistic and Diverse Input Noises
+AU  - Si, Chenglei
+AU  - Zhang, Zhengyan
+AU  - Chen, Yingfa
+AU  - Wang, Xiaozhi
+AU  - Liu, Zhiyuan
+AU  - Sun, Maosong
+PY  - 2023
+DA  - 2023/02/14/
+T2  - Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)
+PB  - Association for Computational Linguistics
+DB  - arXiv
+AN  - arXiv:2302.07324
+DO  - 10.48550/arXiv.2302.07324
+UR  - https://arxiv.org/abs/2302.07324
+KW  - che_lm
+KW  - theme:A
+KW  - priority:0
+N1  - [○ 拼音输入法 / 端侧 IME] ACL 2023：READIN，带真实输入噪声（拼音/语音/OCR）的中文多任务基准，可用于鲁棒性评测。
+ER  - 
+
+TY  - UNPD
+TI  - Federated Learning for Mobile Keyboard Prediction
+AU  - Hard, Andrew
+AU  - Rao, Kanishka
+AU  - Mathews, Rajiv
+AU  - Ramaswamy, Swaroop
+AU  - Beaufays, Françoise
+AU  - Augenstein, Sean
+AU  - Eichner, Hubert
+AU  - Kiddon, Chloé
+AU  - Ramage, Daniel
+PY  - 2018
+DA  - 2018/11/08/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:1811.03604
+DO  - 10.48550/arXiv.1811.03604
+UR  - https://arxiv.org/abs/1811.03604
+KW  - che_lm
+KW  - theme:A
+KW  - priority:0
+N1  - [○ 拼音输入法 / 端侧 IME] Gboard 联邦学习键盘预测（RNN LM，FederatedAveraging）。端侧个性化学习的产业起点。
+ER  - 
+
+TY  - UNPD
+TI  - Applied Federated Learning: Improving Google Keyboard Query Suggestions
+AU  - Yang, Timothy
+AU  - Andrew, Galen
+AU  - Eichner, Hubert
+AU  - Sun, Haicheng
+AU  - Li, Wei
+AU  - Kong, Nicholas
+AU  - Ramage, Daniel
+AU  - Beaufays, Françoise
+PY  - 2018
+DA  - 2018/12/07/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:1812.02903
+DO  - 10.48550/arXiv.1812.02903
+UR  - https://arxiv.org/abs/1812.02903
+KW  - che_lm
+KW  - theme:A
+KW  - priority:0
+N1  - [○ 拼音输入法 / 端侧 IME] Applied Federated Learning：Gboard 查询建议的联邦学习落地经验。
+ER  - 
+
+TY  - UNPD
+TI  - AttnInput: Advancing Context-Aware Pinyin Input with Efficient Language Model Integration
+PY  - 2026
+PB  - OpenReview
+UR  - https://openreview.net/pdf?id=Q3ypqU89Js
+KW  - che_lm
+KW  - theme:A
+KW  - priority:1
+N1  - [● 拼音输入法 / 端侧 IME] OpenReview 预印本（Q3ypqU89Js）：AttnInput，用参数高效侧网络把拼音特征接入 LM 推理做上下文感知拼音输入，含约束训练/推理保证音节对齐。与 docs/03 路线 B / 侧网络思路相关。作者与发表状态未核实。
+ER  - 
+
+TY  - UNPD
+TI  - Chinese Spelling Correction: A Comprehensive Survey of Progress, Challenges, and Opportunities
+AU  - Liu, Changchun
+AU  - Zhang, Kai
+AU  - Jiang, Junzhe
+AU  - Kong, Zixiao
+AU  - Liu, Qi
+AU  - Chen, Enhong
+PY  - 2025
+DA  - 2025/02/17/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2502.11508
+DO  - 10.48550/arXiv.2502.11508
+UR  - https://arxiv.org/abs/2502.11508
+KW  - che_lm
+KW  - theme:B
+KW  - priority:1
+N1  - [● 中文拼写纠错 / 字音字形预训练 / G2P] CSC 综述（2025）：错误主要来源于拼音输入法同音字。理解同音消歧任务谱系的入口。
+ER  - 
+
+TY  - CONF
+TI  - Spelling Error Correction with Soft-Masked BERT
+AU  - Zhang, Shaohua
+AU  - Huang, Haoran
+AU  - Liu, Jicong
+AU  - Li, Hang
+PY  - 2020
+DA  - 2020/05/15/
+T2  - Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics
+PB  - Association for Computational Linguistics
+DB  - arXiv
+AN  - arXiv:2005.07421
+DO  - 10.48550/arXiv.2005.07421
+UR  - https://arxiv.org/abs/2005.07421
+KW  - che_lm
+KW  - theme:B
+KW  - priority:1
+N1  - [● 中文拼写纠错 / 字音字形预训练 / G2P] ACL 2020：Soft-Masked BERT（检测网络软掩码纠正网络）。专利 CN115437511A 用它做拼音→汉字；其『检测-纠正』双头思路可迁移到音节子集打分。
+ER  - 
+
+TY  - CONF
+TI  - FASPell: A Fast, Adaptable, Simple, Powerful Chinese Spell Checker Based On DAE-Decoder Paradigm
+AU  - Hong, Yuzhong
+AU  - Yu, Xianguo
+AU  - He, Neng
+AU  - Liu, Nan
+AU  - Liu, Junhui
+PY  - 2019
+T2  - Proceedings of the 5th Workshop on Noisy User-generated Text (W-NUT 2019)
+PB  - Association for Computational Linguistics
+SP  - 160
+EP  - 169
+DO  - 10.18653/v1/D19-5522
+UR  - https://aclanthology.org/D19-5522/
+KW  - che_lm
+KW  - theme:B
+KW  - priority:0
+N1  - [○ 中文拼写纠错 / 字音字形预训练 / G2P] W-NUT 2019：FASPell，DAE + 置信度-相似度解码器，不用混淆集。同音/形近候选过滤的经典做法。
+ER  - 
+
+TY  - CONF
+TI  - Read, Listen, and See: Leveraging Multimodal Information Helps Chinese Spell Checking
+AU  - Xu, Heng-Da
+AU  - Li, Zhongli
+AU  - Zhou, Qingyu
+AU  - Li, Chao
+AU  - Wang, Zizhen
+AU  - Cao, Yunbo
+AU  - Huang, Heyan
+AU  - Mao, Xian-Ling
+PY  - 2021
+T2  - Findings of the Association for Computational Linguistics: ACL-IJCNLP 2021
+PB  - Association for Computational Linguistics
+SP  - 716
+EP  - 728
+DB  - arXiv
+AN  - arXiv:2105.12306
+DO  - 10.18653/v1/2021.findings-acl.64
+UR  - https://aclanthology.org/2021.findings-acl.64/
+KW  - che_lm
+KW  - theme:B
+KW  - priority:0
+N1  - [○ 中文拼写纠错 / 字音字形预训练 / G2P] ACL Findings 2021：ReaLiSe，融合字音/字形多模态信息的 CSC。音节嵌入如何与字嵌入联合训练的参考。
+ER  - 
+
+TY  - CONF
+TI  - PLOME: Pre-training with Misspelled Knowledge for Chinese Spelling Correction
+AU  - Liu, Shulin
+AU  - Yang, Tao
+AU  - Yue, Tianchi
+AU  - Zhang, Feng
+AU  - Wang, Di
+PY  - 2021
+T2  - Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers)
+PB  - Association for Computational Linguistics
+SP  - 2991
+EP  - 3000
+DO  - 10.18653/v1/2021.acl-long.233
+UR  - https://aclanthology.org/2021.acl-long.233/
+KW  - che_lm
+KW  - theme:B
+KW  - priority:0
+N1  - [○ 中文拼写纠错 / 字音字形预训练 / G2P] ACL 2021：PLOME，用拼错知识（字音/字形混淆）做预训练。同音子集监督信号的预训练化思路。
+ER  - 
+
+TY  - CONF
+TI  - ChineseBERT: Chinese Pretraining Enhanced by Glyph and Pinyin Information
+AU  - Sun, Zijun
+AU  - Li, Xiaoya
+AU  - Sun, Xiaofei
+AU  - Meng, Yuxian
+AU  - Wang, Guoyin
+AU  - Ao, Xiang
+AU  - He, Qing
+AU  - Wu, Fei
+AU  - Li, Jiwei
+PY  - 2021
+DA  - 2021/06/30/
+T2  - Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers)
+PB  - Association for Computational Linguistics
+DB  - arXiv
+AN  - arXiv:2106.16038
+DO  - 10.48550/arXiv.2106.16038
+UR  - https://arxiv.org/abs/2106.16038
+KW  - che_lm
+KW  - theme:B
+KW  - priority:1
+N1  - [● 中文拼写纠错 / 字音字形预训练 / G2P] ACL 2021：ChineseBERT，把字形与拼音嵌入融合进预训练。V2 热启动候选（若要拼音感知初始化）。
+ER  - 
+
+TY  - CONF
+TI  - g2pW: A Conditional Weighted Softmax BERT for Polyphone Disambiguation in Mandarin
+AU  - Chen, Yi-Chang
+AU  - Chang, Yu-Chuan
+AU  - Chang, Yen-Cheng
+AU  - Yeh, Yi-Ren
+PY  - 2022
+DA  - 2022/03/20/
+T2  - Proceedings of Interspeech 2022
+PB  - ISCA
+DB  - arXiv
+AN  - arXiv:2203.10430
+DO  - 10.48550/arXiv.2203.10430
+UR  - https://arxiv.org/abs/2203.10430
+KW  - che_lm
+KW  - theme:B
+KW  - priority:1
+N1  - [● 中文拼写纠错 / 字音字形预训练 / G2P] Interspeech 2022：g2pW，条件加权 softmax BERT 做多音字消歧——docs/01 指定的离线注音工具，必引。
+ER  - 
+
+TY  - UNPD
+TI  - A Survey on Non-Autoregressive Generation for Neural Machine Translation and Beyond
+AU  - Xiao, Yisheng
+AU  - Wu, Lijun
+AU  - Guo, Junliang
+AU  - Li, Juntao
+AU  - Zhang, Min
+AU  - Qin, Tao
+AU  - Liu, Tie-yan
+PY  - 2022
+DA  - 2022/04/20/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2204.09269
+DO  - 10.48550/arXiv.2204.09269
+UR  - https://arxiv.org/abs/2204.09269
+KW  - che_lm
+KW  - theme:C
+KW  - priority:1
+N1  - [● 非自回归生成与解码搜索] NAR 生成综述：理解 V1 条件独立缺陷与迭代精化路线的框架。
+ER  - 
+
+TY  - CONF
+TI  - Non-Autoregressive Neural Machine Translation
+AU  - Gu, Jiatao
+AU  - Bradbury, James
+AU  - Xiong, Caiming
+AU  - Li, Victor O. K.
+AU  - Socher, Richard
+PY  - 2017
+DA  - 2017/11/07/
+T2  - International Conference on Learning Representations (ICLR)
+DB  - arXiv
+AN  - arXiv:1711.02281
+DO  - 10.48550/arXiv.1711.02281
+UR  - https://arxiv.org/abs/1711.02281
+KW  - che_lm
+KW  - theme:C
+KW  - priority:1
+N1  - [● 非自回归生成与解码搜索] ICLR 2018：非自回归 NMT 奠基文（知识蒸馏 + 长度预测）。V1 的理论源头。
+ER  - 
+
+TY  - CONF
+TI  - Mask-Predict: Parallel Decoding of Conditional Masked Language Models
+AU  - Ghazvininejad, Marjan
+AU  - Levy, Omer
+AU  - Liu, Yinhan
+AU  - Zettlemoyer, Luke
+PY  - 2019
+DA  - 2019/04/19/
+T2  - Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing (EMNLP)
+PB  - Association for Computational Linguistics
+DB  - arXiv
+AN  - arXiv:1904.09324
+DO  - 10.48550/arXiv.1904.09324
+UR  - https://arxiv.org/abs/1904.09324
+KW  - che_lm
+KW  - theme:C
+KW  - priority:1
+N1  - [● 非自回归生成与解码搜索] EMNLP 2019：Mask-Predict，迭代掩码-重预测的并行解码，可作为 V1 多轮精化的替代方案。
+ER  - 
+
+TY  - CONF
+TI  - Levenshtein Transformer
+AU  - Gu, Jiatao
+AU  - Wang, Changhan
+AU  - Zhao, Jake
+PY  - 2019
+DA  - 2019/05/27/
+T2  - Advances in Neural Information Processing Systems 32 (NeurIPS)
+DB  - arXiv
+AN  - arXiv:1905.11006
+DO  - 10.48550/arXiv.1905.11006
+UR  - https://arxiv.org/abs/1905.11006
+KW  - che_lm
+KW  - theme:C
+KW  - priority:0
+N1  - [○ 非自回归生成与解码搜索] NeurIPS 2019：Levenshtein Transformer，插入/删除式部分自回归精化。
+ER  - 
+
+TY  - CONF
+TI  - Understanding Knowledge Distillation in Non-autoregressive Machine Translation
+AU  - Zhou, Chunting
+AU  - Neubig, Graham
+AU  - Gu, Jiatao
+PY  - 2019
+DA  - 2019/11/07/
+T2  - International Conference on Learning Representations (ICLR)
+DB  - arXiv
+AN  - arXiv:1911.02727
+DO  - 10.48550/arXiv.1911.02727
+UR  - https://arxiv.org/abs/1911.02727
+KW  - che_lm
+KW  - theme:C
+KW  - priority:1
+N1  - [● 非自回归生成与解码搜索] ICLR 2020：解释为何 NAR 依赖蒸馏（降低数据复杂度）。V1 用 AR 教师蒸馏时的依据。
+ER  - 
+
+TY  - CONF
+TI  - Beam Search Strategies for Neural Machine Translation
+AU  - Freitag, Markus
+AU  - Al-Onaizan, Yaser
+PY  - 2017
+DA  - 2017/02/06/
+T2  - Proceedings of the First Workshop on Neural Machine Translation
+PB  - Association for Computational Linguistics
+DB  - arXiv
+AN  - arXiv:1702.01806
+DO  - 10.18653/v1/W17-3207
+UR  - https://arxiv.org/abs/1702.01806
+KW  - che_lm
+KW  - theme:C
+KW  - priority:0
+N1  - [○ 非自回归生成与解码搜索] Beam Search 策略实证（长度惩罚、覆盖）。CPU 侧 Beam=6~8 重排时的调参依据。
+ER  - 
+
+TY  - CONF
+TI  - EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty
+AU  - Li, Yuhui
+AU  - Wei, Fangyun
+AU  - Zhang, Chao
+AU  - Zhang, Hongyang
+PY  - 2024
+DA  - 2024/01/26/
+T2  - Proceedings of the 41th International Conference on Machine Learning (ICML)
+DB  - arXiv
+AN  - arXiv:2401.15077
+DO  - 10.48550/arXiv.2401.15077
+UR  - https://arxiv.org/abs/2401.15077
+KW  - che_lm
+KW  - theme:D
+KW  - priority:1
+N1  - [● 投机解码：通用机制] EAGLE：在特征层（倒数第二层）做自回归外推起草。Verify 隐状态复用的理论基础。
+ER  - 
+
+TY  - CONF
+TI  - EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees
+AU  - Li, Yuhui
+AU  - Wei, Fangyun
+AU  - Zhang, Chao
+AU  - Zhang, Hongyang
+PY  - 2024
+DA  - 2024/06/24/
+T2  - Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing
+PB  - Association for Computational Linguistics
+DB  - arXiv
+AN  - arXiv:2406.16858
+DO  - 10.18653/v1/2024.emnlp-main.422
+UR  - https://arxiv.org/abs/2406.16858
+KW  - che_lm
+KW  - theme:D
+KW  - priority:2
+N1  - [★★ 投机解码：通用机制] EMNLP 2024：EAGLE-2，上下文感知的动态草稿树——与 docs/03 的静态 Tree-Mask 多候选并行验证思路直接相关。
+ER  - 
+
+TY  - UNPD
+TI  - EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test
+AU  - Li, Yuhui
+AU  - Wei, Fangyun
+AU  - Zhang, Chao
+AU  - Zhang, Hongyang
+PY  - 2025
+DA  - 2025/03/03/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2503.01840
+DO  - 10.48550/arXiv.2503.01840
+UR  - https://arxiv.org/abs/2503.01840
+KW  - che_lm
+KW  - theme:D
+KW  - priority:0
+N1  - [○ 投机解码：通用机制] EAGLE-3：放弃特征预测、直接做 token 预测 + 训练时测试扩展。
+ER  - 
+
+TY  - CONF
+TI  - Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads
+AU  - Cai, Tianle
+AU  - Li, Yuhong
+AU  - Geng, Zhengyang
+AU  - Peng, Hongwu
+AU  - Lee, Jason D.
+AU  - Chen, Deming
+AU  - Dao, Tri
+PY  - 2024
+DA  - 2024/01/19/
+T2  - Proceedings of the 41th International Conference on Machine Learning (ICML)
+DB  - arXiv
+AN  - arXiv:2401.10774
+DO  - 10.48550/arXiv.2401.10774
+UR  - https://arxiv.org/abs/2401.10774
+KW  - che_lm
+KW  - theme:D
+KW  - priority:1
+N1  - [● 投机解码：通用机制] Medusa：多解码头 + 树状注意力，无需独立草稿模型。
+ER  - 
+
+TY  - CONF
+TI  - SpecInfer: Accelerating Generative Large Language Model Serving with Tree-based Speculative Inference and Verification
+AU  - Miao, Xupeng
+AU  - Oliaro, Gabriele
+AU  - Zhang, Zhihao
+AU  - Cheng, Xinhao
+AU  - Wang, Zeyu
+AU  - Zhang, Zhengxin
+AU  - Wong, Rae Ying Yee
+AU  - Zhu, Alan
+AU  - Yang, Lijie
+AU  - Shi, Xiaoxiang
+AU  - Shi, Chunan
+AU  - Chen, Zhuoming
+AU  - Arfeen, Daiyaan
+AU  - Abhyankar, Reyna
+AU  - Jia, Zhihao
+PY  - 2023
+DA  - 2023/05/16/
+T2  - Proceedings of the 29th ACM Symposium on Operating Systems Principles (SOSP)
+DB  - arXiv
+AN  - arXiv:2305.09781
+DO  - 10.1145/3620666.3651335
+UR  - https://arxiv.org/abs/2305.09781
+KW  - che_lm
+KW  - theme:D
+KW  - priority:2
+N1  - [★★ 投机解码：通用机制] ASPLOS 2024：SpecInfer，小模型草稿组成 token 树、一次前向树状验证。docs/03 的 Tree-Mask 验证机制源头。
+ER  - 
+
+TY  - CONF
+TI  - Draft & Verify: Lossless Large Language Model Acceleration via Self-Speculative Decoding
+AU  - Zhang, Jun
+AU  - Wang, Jue
+AU  - Li, Huan
+AU  - Shou, Lidan
+AU  - Chen, Ke
+AU  - Chen, Gang
+AU  - Mehrotra, Sharad
+PY  - 2023
+DA  - 2023/09/15/
+T2  - Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)
+PB  - Association for Computational Linguistics
+DB  - arXiv
+AN  - arXiv:2309.08168
+DO  - 10.18653/v1/2024.acl-long.607
+UR  - https://arxiv.org/abs/2309.08168
+KW  - che_lm
+KW  - theme:D
+KW  - priority:0
+N1  - [○ 投机解码：通用机制] ACL 2024：Draft & Verify，跳层自投机解码，无需辅助模型。
+ER  - 
+
+TY  - CONF
+TI  - Break the Sequential Dependency of LLM Inference Using Lookahead Decoding
+AU  - Fu, Yichao
+AU  - Bailis, Peter
+AU  - Stoica, Ion
+AU  - Zhang, Hao
+PY  - 2024
+DA  - 2024/02/03/
+T2  - Proceedings of the 41th International Conference on Machine Learning (ICML)
+DB  - arXiv
+AN  - arXiv:2402.02057
+DO  - 10.48550/arXiv.2402.02057
+UR  - https://arxiv.org/abs/2402.02057
+KW  - che_lm
+KW  - theme:D
+KW  - priority:1
+N1  - [● 投机解码：通用机制] ICML 2024：Lookahead Decoding，无草稿模型、无数据存储的精确并行解码。
+ER  - 
+
+TY  - CONF
+TI  - REST: Retrieval-Based Speculative Decoding
+AU  - He, Zhenyu
+AU  - Zhong, Zexuan
+AU  - Cai, Tianle
+AU  - Lee, Jason D.
+AU  - He, Di
+PY  - 2023
+DA  - 2023/11/14/
+T2  - Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics (NAACL)
+PB  - Association for Computational Linguistics
+DB  - arXiv
+AN  - arXiv:2311.08252
+DO  - 10.48550/arXiv.2311.08252
+UR  - https://arxiv.org/abs/2311.08252
+KW  - che_lm
+KW  - theme:D
+KW  - priority:2
+N1  - [★★ 投机解码：通用机制] NAACL 2024：REST，用检索（近似后缀匹配）构造草稿 Trie 再验证——与『CPU n-gram/检索草稿 → NPU 验证』同构。
+ER  - 
+
+TY  - CONF
+TI  - Ouroboros: Generating Longer Drafts Phrase by Phrase for Faster Speculative Decoding
+AU  - Zhao, Weilin
+AU  - Huang, Yuxiang
+AU  - Han, Xu
+AU  - Xu, Wang
+AU  - Xiao, Chaojun
+AU  - Zhang, Xinrong
+AU  - Fang, Yewei
+AU  - Zhang, Kaihuo
+AU  - Liu, Zhiyuan
+AU  - Sun, Maosong
+PY  - 2024
+DA  - 2024/02/21/
+T2  - Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing
+PB  - Association for Computational Linguistics
+DB  - arXiv
+AN  - arXiv:2402.13720
+DO  - 10.48550/arXiv.2402.13720
+UR  - https://arxiv.org/abs/2402.13720
+KW  - che_lm
+KW  - theme:D
+KW  - priority:1
+N1  - [● 投机解码：通用机制] EMNLP 2024：Ouroboros，短语级起草 + 目标模型复审短语池。词级草稿的思路来源。
+ER  - 
+
+TY  - UNPD
+TI  - Speculative Decoding and Beyond: An In-Depth Survey of Techniques
+AU  - Hu, Yunhai
+AU  - Liu, Zining
+AU  - Dong, Zhenyuan
+AU  - Peng, Tianfan
+AU  - McDanel, Bradley
+AU  - Zhang, Sai Qian
+PY  - 2025
+DA  - 2025/02/27/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2502.19732
+DO  - 10.48550/arXiv.2502.19732
+UR  - https://arxiv.org/abs/2502.19732
+KW  - che_lm
+KW  - theme:D
+KW  - priority:0
+N1  - [○ 投机解码：通用机制] 投机解码与生成精化框架综述（n-gram 草稿到草稿模型、单次/迭代验证）。
+ER  - 
+
+TY  - UNPD
+TI  - SpecEdge: Scalable Edge-Assisted Serving Framework for Interactive LLMs
+AU  - Park, Jinwoo
+AU  - Cho, Seunggeun
+AU  - Han, Dongsu
+PY  - 2025
+DA  - 2025/05/16/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2505.17052
+DO  - 10.48550/arXiv.2505.17052
+UR  - https://arxiv.org/abs/2505.17052
+KW  - che_lm
+KW  - theme:D
+KW  - priority:0
+N1  - [○ 投机解码：通用机制] SpecEdge：边缘起草、云端验证的解耦式投机服务框架（与本机 CPU+NPU 异构同构但跨设备）。
+ER  - 
+
+TY  - UNPD
+TI  - Accelerating Mobile Language Model via Speculative Decoding and NPU-Coordinated Execution
+AU  - Chen, Zhiyang
+AU  - Xu, Daliang
+AU  - Shen, Haiyang
+AU  - Lou, Chiheng
+AU  - Xu, Mengwei
+AU  - Wang, Shangguang
+AU  - Jin, Xin
+AU  - Ma, Yun
+PY  - 2025
+DA  - 2025/10/17/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2510.15312
+DO  - 10.48550/arXiv.2510.15312
+UR  - https://arxiv.org/abs/2510.15312
+KW  - che_lm
+KW  - theme:E
+KW  - priority:2
+N1  - [★★ 投机解码 × NPU / 端侧异构] sd.npu：商用手机 NPU 上的投机解码 + 流水线 chunked prefill（面向端侧 RAG）。『把空闲 NPU 周期转化为有效 token 吞吐』与 docs/03 的功耗/利用率论证同题。
+ER  - 
+
+TY  - UNPD
+TI  - Tree Speculative Decoding with In-Call KV Repair on a Commercial Static-Graph NPU
+AU  - Woo, Sungwon
+AU  - Kim, Seyeon
+PY  - 2026
+DA  - 2026/11/26/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2611.35587
+DO  - 10.48550/arXiv.2611.35587
+UR  - https://arxiv.org/abs/2611.35587
+KW  - che_lm
+KW  - theme:E
+KW  - priority:2
+N1  - [★★ 投机解码 × NPU / 端侧异构] 2026-11：在商用静态图 NPU 上做树状投机解码 + 调用内 KV 修复。与 docs/03『静态图 Tree-Mask 单次并行验证』直接撞题，必须正面引用。
+ER  - 
+
+TY  - UNPD
+TI  - PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs
+AU  - Yetkin, Ahmet Emin
+AU  - Zijun, Huang
+AU  - Jinxi, Li
+PY  - 2026
+DA  - 2026/12/24/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2612.40521
+DO  - 10.48550/arXiv.2612.40521
+UR  - https://arxiv.org/abs/2612.40521
+KW  - che_lm
+KW  - theme:E
+KW  - priority:2
+N1  - [★★ 投机解码 × NPU / 端侧异构] 2026-12：PlateauTree，按硬件 tile 对齐的草稿树投机解码（昇腾 NPU）。草稿树形状与 NPU 计算单元对齐——与 L=128 静态布局设计同题。
+ER  - 
+
+TY  - CONF
+TI  - Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding
+AU  - Fang, Chao
+AU  - Liu, Xiaodong
+AU  - Geens, Robin
+AU  - Yi, Xiaoling
+AU  - Symons, Arne
+AU  - Jiang, Yuqi
+AU  - Verhelst, Marian
+PY  - 2026
+DA  - 2026/11/29/
+T2  - 2027 IEEE International Symposium on High-Performance Computer Architecture (HPCA)
+PB  - IEEE
+DB  - arXiv
+AN  - arXiv:2611.39994
+DO  - 10.48550/arXiv.2611.39994
+UR  - https://arxiv.org/abs/2611.39994
+KW  - che_lm
+KW  - theme:E
+KW  - priority:1
+N1  - [● 投机解码 × NPU / 端侧异构] HPCA 2027：Glimpse，复用草稿阶段注意力做带宽高效验证（移动边缘投机解码）。
+ER  - 
+
+TY  - UNPD
+TI  - LoopTransX: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs
+AU  - Park, Taehwan
+AU  - Park, Joonha
+AU  - Shim, Jaeyun
+AU  - Na, Seonjin
+AU  - Gong, Taesik
+PY  - 2026
+DA  - 2026/12/05/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2612.08874
+DO  - 10.48550/arXiv.2612.08874
+UR  - https://arxiv.org/abs/2612.08874
+KW  - che_lm
+KW  - theme:E
+KW  - priority:0
+N1  - [○ 投机解码 × NPU / 端侧异构] LoopTransX：移动 NPU 上循环 Transformer 的无损加速。
+ER  - 
+
+TY  - UNPD
+TI  - LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs
+AU  - Dong, Zhe
+AU  - Cai, Guanyu
+AU  - Wang, Jiliang
+PY  - 2026
+DA  - 2026/12/03/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2612.05572
+DO  - 10.48550/arXiv.2612.05572
+UR  - https://arxiv.org/abs/2612.05572
+KW  - che_lm
+KW  - theme:E
+KW  - priority:0
+N1  - [○ 投机解码 × NPU / 端侧异构] LOON：移动 NPU 上循环语言模型的自投机解码。
+ER  - 
+
+TY  - UNPD
+TI  - Pando: Noise-Coupled Parallel Draft Trees for Efficient Edge Speculative Decoding
+AU  - Dumoulin, Joren
+AU  - Kwon, Hyoukjun
+AU  - Pal, Subhankar
+AU  - Li, Steven
+AU  - Vivekraja, Vignesh
+AU  - Verhelst, Marian
+PY  - 2026
+DA  - 2026/11/24/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2611.32269
+DO  - 10.48550/arXiv.2611.32269
+UR  - https://arxiv.org/abs/2611.32269
+KW  - che_lm
+KW  - theme:E
+KW  - priority:0
+N1  - [○ 投机解码 × NPU / 端侧异构] Pando：噪声耦合并行草稿树用于边缘投机解码。
+ER  - 
+
+TY  - CONF
+TI  - How Far Can Draft Trees Go? Establishing and Approaching the Throughput Oracle in Speculative Decoding
+AU  - Han, Chang
+AU  - Hu, Yijie
+AU  - Yu, Wenhan
+AU  - Guo, Songtao
+AU  - Cheng, Ziyu
+AU  - Liu, Jingling
+PY  - 2026
+DA  - 2026/12/11/
+T2  - Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI)
+PB  - AAAI Press
+DB  - arXiv
+AN  - arXiv:2612.18604
+DO  - 10.48550/arXiv.2612.18604
+UR  - https://arxiv.org/abs/2612.18604
+KW  - che_lm
+KW  - theme:E
+KW  - priority:0
+N1  - [○ 投机解码 × NPU / 端侧异构] AAAI 2027：草稿树吞吐上界（oracle）分析。评估 K 条候选并行验证收益时的理论参照。
+ER  - 
+
+TY  - UNPD
+TI  - HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding
+AU  - Maheshwari, Disha
+AU  - Liu, Yong
+AU  - Lin, Yingyan Celine
+PY  - 2026
+DA  - 2026/12/03/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2612.06227
+DO  - 10.48550/arXiv.2612.06227
+UR  - https://arxiv.org/abs/2612.06227
+KW  - che_lm
+KW  - theme:E
+KW  - priority:0
+N1  - [○ 投机解码 × NPU / 端侧异构] HeadStart：验证器引导的并行起草。
+ER  - 
+
+TY  - CONF
+TI  - Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference
+AU  - Jacob, Benoit
+AU  - Kligys, Skirmantas
+AU  - Chen, Bo
+AU  - Zhu, Menglong
+AU  - Tang, Matthew
+AU  - Howard, Andrew
+AU  - Adam, Hartwig
+AU  - Kalenichenko, Dmitry
+PY  - 2017
+DA  - 2017/12/15/
+T2  - Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)
+PB  - IEEE
+DB  - arXiv
+AN  - arXiv:1712.05877
+DO  - 10.1109/CVPR.2018.00286
+UR  - https://arxiv.org/abs/1712.05877
+KW  - che_lm
+KW  - theme:F
+KW  - priority:1
+N1  - [● 量化 QAT / 端侧小模型 / NPU 推理系统] CVPR 2018：整数-only 推理 + QAT 训练流程（STE 雏形）。INT8 QAT 的起点。
+ER  - 
+
+TY  - CONF
+TI  - Learned Step Size Quantization
+AU  - Esser, Steven K.
+AU  - McKinstry, Jeffrey L.
+AU  - Bablani, Deepika
+AU  - Appuswamy, Rathinakumar
+AU  - Modha, Dharmendra S.
+PY  - 2019
+DA  - 2019/02/21/
+T2  - International Conference on Learning Representations (ICLR)
+DB  - arXiv
+AN  - arXiv:1902.08153
+DO  - 10.48550/arXiv.1902.08153
+UR  - https://arxiv.org/abs/1902.08153
+KW  - che_lm
+KW  - theme:F
+KW  - priority:1
+N1  - [● 量化 QAT / 端侧小模型 / NPU 推理系统] ICLR 2020：LSQ，可学习的量化步长。尾段 QAT 调参（尤其输出头）的依据。
+ER  - 
+
+TY  - UNPD
+TI  - A White Paper on Neural Network Quantization
+AU  - Nagel, Markus
+AU  - Fournarakis, Marios
+AU  - Amjad, Rana Ali
+AU  - Bondarenko, Yelysei
+AU  - Baalen, Mart van
+AU  - Blankevoort, Tijmen
+PY  - 2021
+DA  - 2021/06/15/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2106.08295
+DO  - 10.48550/arXiv.2106.08295
+UR  - https://arxiv.org/abs/2106.08295
+KW  - che_lm
+KW  - theme:F
+KW  - priority:1
+N1  - [● 量化 QAT / 端侧小模型 / NPU 推理系统] Qualcomm 量化白皮书：PTQ/QAT 流水线与 8-bit 实践。docs/01『BF16 + 尾段 QAT』配方的直接参考。
+ER  - 
+
+TY  - CHAP
+TI  - A Survey of Quantization Methods for Efficient Neural Network Inference
+AU  - Gholami, Amir
+AU  - Kim, Sehoon
+AU  - Dong, Zhen
+AU  - Yao, Zhewei
+AU  - Mahoney, Michael W.
+AU  - Keutzer, Kurt
+PY  - 2021
+DA  - 2021/03/25/
+T2  - Low-Power Computer Vision: Improving the Efficiency of Artificial Intelligence (book chapter)
+DB  - arXiv
+AN  - arXiv:2103.13630
+DO  - 10.48550/arXiv.2103.13630
+UR  - https://arxiv.org/abs/2103.13630
+KW  - che_lm
+KW  - theme:F
+KW  - priority:0
+N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] 量化方法综述（书章）。
+ER  - 
+
+TY  - CONF
+TI  - SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models
+AU  - Xiao, Guangxuan
+AU  - Lin, Ji
+AU  - Seznec, Mickael
+AU  - Wu, Hao
+AU  - Demouth, Julien
+AU  - Han, Song
+PY  - 2022
+DA  - 2022/11/18/
+T2  - Proceedings of the 40th International Conference on Machine Learning (ICML)
+DB  - arXiv
+AN  - arXiv:2211.10438
+DO  - 10.48550/arXiv.2211.10438
+UR  - https://arxiv.org/abs/2211.10438
+KW  - che_lm
+KW  - theme:F
+KW  - priority:0
+N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] ICML 2023：SmoothQuant，激活离群值迁移到权重以做 W8A8。规避 NPU INT8 掉点的对照方法。
+ER  - 
+
+TY  - UNPD
+TI  - The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits
+AU  - Ma, Shuming
+AU  - Wang, Hongyu
+AU  - Ma, Lingxiao
+AU  - Wang, Lei
+AU  - Wang, Wenhui
+AU  - Huang, Shaohan
+AU  - Dong, Li
+AU  - Wang, Ruiping
+AU  - Xue, Jilong
+AU  - Wei, Furu
+PY  - 2024
+DA  - 2024/02/27/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2402.17764
+DO  - 10.48550/arXiv.2402.17764
+UR  - https://arxiv.org/abs/2402.17764
+KW  - che_lm
+KW  - theme:F
+KW  - priority:0
+N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] BitNet b1.58：三值权重。docs/01『为何不上 INT2』论证的对照对象。
+ER  - 
+
+TY  - CONF
+TI  - MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases
+AU  - Liu, Zechun
+AU  - Zhao, Changsheng
+AU  - Iandola, Forrest
+AU  - Lai, Chen
+AU  - Tian, Yuandong
+AU  - Fedorov, Igor
+AU  - Xiong, Yunyang
+AU  - Chang, Ernie
+AU  - Shi, Yangyang
+AU  - Krishnamoorthi, Raghuraman
+AU  - Lai, Liangzhen
+AU  - Chandra, Vikas
+PY  - 2024
+DA  - 2024/02/22/
+T2  - Proceedings of the 41th International Conference on Machine Learning (ICML)
+DB  - arXiv
+AN  - arXiv:2402.14905
+DO  - 10.48550/arXiv.2402.14905
+UR  - https://arxiv.org/abs/2402.14905
+KW  - che_lm
+KW  - theme:F
+KW  - priority:0
+N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] ICML 2024：MobileLLM，深窄架构 + 嵌入共享。端侧亚十亿模型的架构经验。
+ER  - 
+
+TY  - UNPD
+TI  - MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents
+AU  - Zhao, Changsheng
+AU  - Chang, Ernie
+AU  - Liu, Zechun
+AU  - Ashley, Dylan R.
+AU  - Paltenghi, Matteo
+AU  - Chandra, Vikas
+AU  - Shi, Yangyang
+AU  - Krishnamoorthi, Raghuraman
+PY  - 2026
+DA  - 2026/11/29/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2611.39870
+DO  - 10.48550/arXiv.2611.39870
+UR  - https://arxiv.org/abs/2611.39870
+KW  - che_lm
+KW  - theme:F
+KW  - priority:0
+N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] MobileLLM-R2：从推理到 Agent 的端侧小模型全链路训练配方（2026-11）。
+ER  - 
+
+TY  - UNPD
+TI  - MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies
+AU  - Hu, Shengding
+AU  - Tu, Yuge
+AU  - Han, Xu
+AU  - He, Chaoqun
+AU  - Cui, Ganqu
+AU  - Long, Xiang
+AU  - Zheng, Zhi
+AU  - Fang, Yewei
+AU  - Huang, Yuxiang
+AU  - Zhao, Weilin
+AU  - Zhang, Xinrong
+AU  - Thai, Zheng Leng
+AU  - Zhang, Kaihuo
+AU  - Wang, Chongyi
+AU  - Yao, Yuan
+AU  - Zhao, Chenyang
+AU  - Zhou, Jie
+AU  - Cai, Jie
+AU  - Zhai, Zhongwu
+AU  - Ding, Ning
+AU  - Jia, Chao
+AU  - Zeng, Guoyang
+AU  - Li, Dahai
+AU  - Liu, Zhiyuan
+AU  - Sun, Maosong
+PY  - 2024
+DA  - 2024/04/09/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2404.06395
+DO  - 10.48550/arXiv.2404.06395
+UR  - https://arxiv.org/abs/2404.06395
+KW  - che_lm
+KW  - theme:F
+KW  - priority:0
+N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] MiniCPM：小模型可扩展训练策略（WSD 学习率）。V2 训练调度参考。
+ER  - 
+
+TY  - UNPD
+TI  - Fast On-device LLM Inference with NPUs
+AU  - Xu, Daliang
+AU  - Zhang, Hao
+AU  - Yang, Liming
+AU  - Liu, Ruiqi
+AU  - Huang, Gang
+AU  - Xu, Mengwei
+AU  - Liu, Xuanzhe
+PY  - 2024
+DA  - 2024/07/08/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2407.05858
+DO  - 10.48550/arXiv.2407.05858
+UR  - https://arxiv.org/abs/2407.05858
+KW  - che_lm
+KW  - theme:F
+KW  - priority:1
+N1  - [● 量化 QAT / 端侧小模型 / NPU 推理系统] mllm-NPU：首个利用端侧 NPU 卸载的 LLM 推理系统，提示/模型三级重构以适配静态图。与 docs/01 三段式切分（CPU 嵌入 + NPU 主干 + CPU 输出头）的动机一致。
+ER  - 
+
+TY  - CONF
+TI  - PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU
+AU  - Song, Yixin
+AU  - Mi, Zeyu
+AU  - Xie, Haotong
+AU  - Chen, Haibo
+PY  - 2023
+DA  - 2023/12/16/
+T2  - Proceedings of the 29th ACM Symposium on Operating Systems Principles (SOSP)
+DB  - arXiv
+AN  - arXiv:2312.12456
+DO  - 10.48550/arXiv.2312.12456
+UR  - https://arxiv.org/abs/2312.12456
+KW  - che_lm
+KW  - theme:F
+KW  - priority:0
+N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] SOSP 2024：PowerInfer，激活稀疏驱动的 CPU/GPU 协同推理。
+ER  - 
+
+TY  - CONF
+TI  - LLM in a flash: Efficient Large Language Model Inference with Limited Memory
+AU  - Alizadeh, Keivan
+AU  - Mirzadeh, Iman
+AU  - Belenko, Dmitry
+AU  - Khatamifard, Karen
+AU  - Cho, Minsik
+AU  - Mundo, Carlo C Del
+AU  - Rastegari, Mohammad
+AU  - Farajtabar, Mehrdad
+PY  - 2023
+DA  - 2023/12/12/
+T2  - Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)
+PB  - Association for Computational Linguistics
+DB  - arXiv
+AN  - arXiv:2312.11514
+DO  - 10.48550/arXiv.2312.11514
+UR  - https://arxiv.org/abs/2312.11514
+KW  - che_lm
+KW  - theme:F
+KW  - priority:0
+N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] ACL 2024：LLM in a flash，闪存按需加载推理。
+ER  - 
+
+TY  - UNPD
+TI  - BIDENT: Heterogeneous Operator-level Mapping for Efficient Edge Inference
+AU  - Kim, Hoseok
+AU  - Das, Arghadip
+AU  - Ghosh, Soumendu
+AU  - Raha, Arnab
+AU  - Raghunathan, Vijay
+PY  - 2026
+DA  - 2026/06/03/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2606.05271
+DO  - 10.48550/arXiv.2606.05271
+UR  - https://arxiv.org/abs/2606.05271
+KW  - che_lm
+KW  - theme:F
+KW  - priority:2
+N1  - [★★ 量化 QAT / 端侧小模型 / NPU 推理系统] BIDENT（2026-06）：Intel Core Ultra（Lunar Lake）上 CPU/iGPU/NPU 算子级异构映射，OpenVINO + NNCF INT8。与 docs/01『CPU 算两端、NPU 算主干』在同一硬件栈上撞题，需引用并说明差异。
+ER  - 
+
+TY  - CONF
+TI  - TinyBERT: Distilling BERT for Natural Language Understanding
+AU  - Jiao, Xiaoqi
+AU  - Yin, Yichun
+AU  - Shang, Lifeng
+AU  - Jiang, Xin
+AU  - Chen, Xiao
+AU  - Li, Linlin
+AU  - Wang, Fang
+AU  - Liu, Qun
+PY  - 2019
+DA  - 2019/09/23/
+T2  - Findings of the Association for Computational Linguistics: EMNLP 2020
+PB  - Association for Computational Linguistics
+DB  - arXiv
+AN  - arXiv:1909.10351
+DO  - 10.48550/arXiv.1909.10351
+UR  - https://arxiv.org/abs/1909.10351
+KW  - che_lm
+KW  - theme:F
+KW  - priority:0
+N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] Findings EMNLP 2020：TinyBERT，两阶段 Transformer 蒸馏。
+ER  - 
+
+TY  - UNPD
+TI  - MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers
+AU  - Wang, Wenhui
+AU  - Wei, Furu
+AU  - Dong, Li
+AU  - Bao, Hangbo
+AU  - Yang, Nan
+AU  - Zhou, Ming
+PY  - 2020
+DA  - 2020/02/25/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2002.10957
+DO  - 10.48550/arXiv.2002.10957
+UR  - https://arxiv.org/abs/2002.10957
+KW  - che_lm
+KW  - theme:F
+KW  - priority:0
+N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] MiniLM：深层自注意力蒸馏。
+ER  - 
+
+TY  - UNPD
+TI  - MiniRBT: A Two-stage Distilled Small Chinese Pre-trained Model
+AU  - Yao, Xin
+AU  - Yang, Ziqing
+AU  - Cui, Yiming
+AU  - Wang, Shijin
+PY  - 2023
+DA  - 2023/04/03/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2304.00717
+DO  - 10.48550/arXiv.2304.00717
+UR  - https://arxiv.org/abs/2304.00717
+KW  - che_lm
+KW  - theme:F
+KW  - priority:1
+N1  - [● 量化 QAT / 端侧小模型 / NPU 推理系统] MiniRBT：两阶段蒸馏的小中文预训练模型——docs/01 指定的 V1/V2 热启动权重，必引。
+ER  - 
+
+TY  - UNPD
+TI  - Stay on topic with Classifier-Free Guidance
+AU  - Sanchez, Guillaume
+AU  - Fan, Honglu
+AU  - Spangher, Alexander
+AU  - Levi, Elad
+AU  - Ammanamanchi, Pawan Sasanka
+AU  - Biderman, Stella
+PY  - 2023
+DA  - 2023/06/30/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2306.17806
+DO  - 10.48550/arXiv.2306.17806
+UR  - https://arxiv.org/abs/2306.17806
+KW  - che_lm
+KW  - theme:G
+KW  - priority:1
+N1  - [● Logit 空间个性化 / 记忆表 / 平滑] Classifier-Free Guidance 用于纯语言建模的推理时技术。logit 空间加性调制的最简形式之一。
+ER  - 
+
+TY  - JOUR
+TI  - Personalization of Large Language Models: A Survey
+AU  - Zhang, Zhehao
+AU  - Rossi, Ryan A.
+AU  - Kveton, Branislav
+AU  - Shao, Yijia
+AU  - Yang, Diyi
+AU  - Zamani, Hamed
+AU  - Dernoncourt, Franck
+AU  - Barrow, Joe
+AU  - Yu, Tong
+AU  - Kim, Sungchul
+AU  - Zhang, Ruiyi
+AU  - Gu, Jiuxiang
+AU  - Derr, Tyler
+AU  - Chen, Hongjie
+AU  - Wu, Junda
+AU  - Chen, Xiang
+AU  - Wang, Zichao
+AU  - Mitra, Subrata
+AU  - Lipka, Nedim
+AU  - Ahmed, Nesreen
+AU  - Wang, Yu
+PY  - 2024
+DA  - 2024/10/29/
+T2  - Transactions on Machine Learning Research (TMLR)
+DB  - arXiv
+AN  - arXiv:2411.00027
+DO  - 10.48550/arXiv.2411.00027
+UR  - https://arxiv.org/abs/2411.00027
+KW  - che_lm
+KW  - theme:G
+KW  - priority:0
+N1  - [○ Logit 空间个性化 / 记忆表 / 平滑] 个性化 LLM 综述（TMLR）：术语与分类，写相关工作时的框架。
+ER  - 
+
+TY  - CONF
+TI  - Rethinking Personalized Generation: Test-Time Alignment via Factorized Ranking Models
+AU  - Ma, Qiyao
+AU  - Zhang, Junshan
+AU  - Zhao, Zhe
+PY  - 2026
+DA  - 2026/09/28/
+T2  - Advances in Neural Information Processing Systems 39 (NeurIPS)
+DB  - arXiv
+AN  - arXiv:2609.35695
+DO  - 10.48550/arXiv.2609.35695
+UR  - https://arxiv.org/abs/2609.35695
+KW  - che_lm
+KW  - theme:G
+KW  - priority:2
+N1  - [★★ Logit 空间个性化 / 记忆表 / 平滑] NeurIPS 2026：用分解排序模型做测试时对齐，把隐藏空间方向投影到词表做 steering——与 docs/04 的『优势偏置投影到音节子集』同属 logit 空间测试时适配，需对比。
+ER  - 
+
+TY  - UNPD
+TI  - Cautious Context Steering for Language Model Personalization
+AU  - Kim, Gihoon
+AU  - Lee, Jeyoung
+AU  - Woo, Suhan
+AU  - Oh, Jangwon
+AU  - Oh, Sekwon
+AU  - Jeon, Minsu
+AU  - Kim, Euntai
+PY  - 2026
+DA  - 2026/08/06/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2608.05813
+DO  - 10.48550/arXiv.2608.05813
+UR  - https://arxiv.org/abs/2608.05813
+KW  - che_lm
+KW  - theme:G
+KW  - priority:2
+N1  - [★★ Logit 空间个性化 / 记忆表 / 平滑] Cautious Context Steering（2026-08）：按历史条件 LM 相对基线的优势 A_t 决定在哪些位置、以多强 steering——与 docs/04 的『仅在正负候选分歧的首个字位写入』+ 硬截断信任域高度同构。
+ER  - 
+
+TY  - UNPD
+TI  - Low-Bit N-Gram Embeddings for Language Models
+AU  - Chung, Stephen
+AU  - Du, Wenyu
+PY  - 2026
+DA  - 2026/10/22/
+PB  - arXiv
+DB  - arXiv
+AN  - arXiv:2610.31646
+DO  - 10.48550/arXiv.2610.31646
+UR  - https://arxiv.org/abs/2610.31646
+KW  - che_lm
+KW  - theme:G
+KW  - priority:1
+N1  - [● Logit 空间个性化 / 记忆表 / 平滑] 低比特 n-gram 嵌入表（2026-10）：哈希 n-gram 表压缩到 1–2 bit 仍保留大部分收益。若引入哈希记忆表时的压缩参考。
+ER  - 
+
+TY  - CONF
+TI  - An Empirical Study of Smoothing Techniques for Language Modeling
+AU  - Chen, Stanley F.
+AU  - Goodman, Joshua
+PY  - 1996
+T2  - 34th Annual Meeting of the Association for Computational Linguistics
+PB  - Association for Computational Linguistics
+SP  - 310
+EP  - 318
+DO  - 10.3115/981863.981904
+UR  - https://aclanthology.org/P96-1041/
+KW  - che_lm
+KW  - theme:G
+KW  - priority:1
+N1  - [● Logit 空间个性化 / 记忆表 / 平滑] ACL 1996：平滑技术实证研究（含 Kneser-Ney）。CPU 侧三元 Draft 的平滑与回退设计依据。
+ER  -
