@@ -243,19 +243,31 @@ uv run python scripts/train.py --train-pt data/v2/train.pt --val-pt data/v2/val.
 - `train.py --device cpu` 可在本地不开独显跑冒烟。
 - checkpoint 每个 161 MB，**务必 `--keep-epochs 3`**。
 
-### 9.3 AutoDL 布局（数据放 /root/autodl-fs，仓库里用软链接）
+### 9.3 AutoDL 布局（网盘存正本与输出，本地盘放训练数据）
+
+`/root/autodl-fs` 是网络盘：关机/重置都在、网页能操作，但并发读慢。分工：**正本 + 所有输出放网盘；encode 的输入副本和 `.pt` 放本地盘**（`/root/autodl-tmp` 数据盘或系统盘，都是本地 SSD；`.pt` 几分钟可重生成，丢了不心疼）。训练只在启动时把 2.3 GB `.pt` 读进内存，之后不碰盘；检查点每 epoch 写 161 MB 到网盘。
 
 ```bash
 source /etc/network_turbo                                  # github / huggingface 加速
 git clone https://github.com/CheIME/che_lm.git /root/che_lm && cd /root/che_lm
 mkdir -p /root/autodl-fs/che_lm/data /root/autodl-fs/che_lm/checkpoints
-ln -s /root/autodl-fs/che_lm/data /root/che_lm/data        # 含 unified/、vocab.json，输出 annotated_v2/、v2/ 也落在这
-ln -s /root/autodl-fs/che_lm/G2PWModel /root/che_lm/G2PWModel
-ln -s /root/autodl-fs/che_lm/checkpoints /root/che_lm/checkpoints
+LOCAL=/root/autodl-tmp/che_lm                               # 没有 autodl-tmp 就用 /root/che_lm_local
+mkdir -p $LOCAL/data/v2
+ln -s /root/autodl-fs/che_lm/G2PWModel G2PWModel             # 启动时读一次 635 MB，网盘够用
+ln -s /root/autodl-fs/che_lm/data/vocab.json data/vocab.json
+ln -s /root/autodl-fs/che_lm/data/unified data/unified       # 注音输入：每片一次顺序读 8 MB
+ln -s /root/autodl-fs/che_lm/data/annotated_v2 data/annotated_v2   # 注音输出直接落网盘
+ln -s /root/autodl-fs/che_lm/checkpoints checkpoints
 curl -LsSf https://astral.sh/uv/install.sh | sh && uv sync
 uv run python scripts/annotate_g2pw.py --smoke-only        # 必须是 CUDA (GPU)
 tmux new -s ann
 TQDM_DISABLE=1 uv run python scripts/annotate_g2pw.py --input-dir data/unified --output-dir data/annotated_v2 --shards 25-90 2>&1 | tee -a /root/autodl-fs/che_lm/ann.log
+
+# 注音齐了（本地 3-24 片也传到网盘 annotated_v2/）：复制到本地盘再 encode，.pt 写本地
+cp -r /root/autodl-fs/che_lm/data/annotated_v2 $LOCAL/data/
+uv run python scripts/encode_dataset.py --input-dir $LOCAL/data/annotated_v2 --train-out $LOCAL/data/v2/train.pt --val-out $LOCAL/data/v2/val.pt
+cp $LOCAL/data/v2/*.pt /root/autodl-fs/che_lm/data/v2/      # 可选：网盘留一份，重置实例后不用重 encode
+uv run python scripts/train.py --train-pt $LOCAL/data/v2/train.pt --val-pt $LOCAL/data/v2/val.pt --out-dir checkpoints/v2 --epochs 80 --keep-epochs 3 --num-workers 8 2>&1 | tee -a /root/autodl-fs/che_lm/train.log
 ```
 
-本地用控制台登录指令里的端口上传：`scp -rP <port> G2PWModel root@<host>:/root/autodl-fs/che_lm/`、`scp -rP <port> data/unified data/vocab.json root@<host>:/root/autodl-fs/che_lm/data/`；停机状态下也能通过网页文件存储 / JupyterLab 往 `/root/autodl-fs` 传东西、取结果。网络盘顺序读写够用：注音每片只读 8 MB 写 8 MB，训练只在启动时把 2.3 GB 的 .pt 读进内存，每 epoch 写 161 MB 检查点（`--keep-epochs 3`）。
+注意 `data/` 目录本身是仓库里的真实目录（.gitignore 已忽略），只对子项做软链接；仓库里不要再 `ln -s ... data` 整目录。本地用控制台登录指令里的端口上传：`scp -rP <port> G2PWModel root@<host>:/root/autodl-fs/che_lm/`、`scp -rP <port> data/unified data/vocab.json root@<host>:/root/autodl-fs/che_lm/data/`。
