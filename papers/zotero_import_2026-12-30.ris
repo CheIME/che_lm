@@ -11,6 +11,8 @@ UR  - https://arxiv.org/abs/2612.23074
 KW  - che_lm
 KW  - theme:A
 KW  - priority:2
+KW  - component:verify
+KW  - component:deploy
 N1  - [★★ 拼音输入法 / 端侧 IME] 直接撞题：候选池 + 因果字级 LM 重排，INT8 mmap，每字一次量化行点积替代全词表 softmax，0.14ms/键。与 docs/01 的 CPU 切片打分、docs/03 的 Verify 路线 A 几乎同题（差异：ARM NEON、无 NPU）。
 ER  - 
 
@@ -29,6 +31,8 @@ UR  - https://arxiv.org/abs/2604.14159
 KW  - che_lm
 KW  - theme:A
 KW  - priority:2
+KW  - component:personal
+KW  - component:system
 N1  - [★★ 拼音输入法 / 端侧 IME] 端侧 LLM 驱动的个人化输入法 HUOZIIME：后训练注入个性化数据 + 本地向量记忆库（Retrieval@4）。与 docs/04 的个人记忆库、docs/01 的动态学习目标重叠，需正面对比。
 ER  - 
 
@@ -51,6 +55,8 @@ UR  - https://arxiv.org/abs/2608.25343
 KW  - che_lm
 KW  - theme:A
 KW  - priority:2
+KW  - component:system
+KW  - component:draft
 N1  - [★★ 拼音输入法 / 端侧 IME] EMNLP 2026 Industry：生产环境输入法查询纠错（GUIDE），音形共享 ID 的生成式无监督方案，含在线 A/B。输入法产品侧纠错的最新产业基线。
 ER  - 
 
@@ -72,6 +78,8 @@ UR  - https://aclanthology.org/2024.acl-short.56/
 KW  - che_lm
 KW  - theme:A
 KW  - priority:1
+KW  - component:nar
+KW  - component:eval
 N1  - [● 拼音输入法 / 端侧 IME] ACL 2024 短文：条件变分机制 CV-IME，≤32MB / ≤30ms 的端侧 PinyinIME 约束，PD 基准（全拼/简拼，9 键/26 键）。与 V1 的 NAR 候选生成 + 低资源约束直接可比。
 ER  - 
 
@@ -97,6 +105,8 @@ UR  - https://arxiv.org/abs/2410.15575
 KW  - che_lm
 KW  - theme:A
 KW  - priority:1
+KW  - component:draft
+KW  - component:system
 N1  - [● 拼音输入法 / 端侧 IME] EMNLP 2024 Industry：Gboard 解码器把 NN-LM 输出在运行时转成 FST 搜索空间（Neural Search Space）。产业界的『神经 LM + lattice 搜索』范式，对应 docs/01 的 N-gram Beam Search 重排设计。
 ER  - 
 
@@ -121,6 +131,7 @@ UR  - https://arxiv.org/abs/2203.00249
 KW  - che_lm
 KW  - theme:A
 KW  - priority:1
+KW  - component:verify
 N1  - [● 拼音输入法 / 端侧 IME] ACL 2022：把中文 GPT 改造为拼音输入法（PinyinGPT），系统研究冻结/微调、拼接入方式的精度-延迟权衡。自回归 Verify LM（docs/03 路线 A）最直接的中文先例。
 ER  - 
 
@@ -143,6 +154,8 @@ UR  - https://arxiv.org/abs/2311.01166
 KW  - che_lm
 KW  - theme:A
 KW  - priority:1
+KW  - component:personal
+KW  - component:system
 N1  - [● 拼音输入法 / 端侧 IME] 『Generative Input』范式：不假设拼音正确、利用用户反馈做个性化。与 docs/04 的反馈驱动个性化目标一致。
 ER  - 
 
@@ -161,6 +174,7 @@ UR  - https://arxiv.org/abs/1712.04158
 KW  - che_lm
 KW  - theme:A
 KW  - priority:0
+KW  - component:draft
 N1  - [○ 拼音输入法 / 端侧 IME] 为输入法定义『松散词界』（loose wordhood）以缓解词组割裂——对应 docs/01 第四.1 节的『词组割裂』问题。
 ER  - 
 
@@ -183,6 +197,8 @@ UR  - https://arxiv.org/abs/1805.00741
 KW  - che_lm
 KW  - theme:A
 KW  - priority:0
+KW  - component:draft
+KW  - component:eval
 N1  - [○ 拼音输入法 / 端侧 IME] KNPTC：知识 + NMT 的中文拼音打字纠错，含模糊音/切分噪声建模，可参考其噪声注入策略。
 ER  - 
 
@@ -205,6 +221,7 @@ UR  - https://arxiv.org/abs/2302.07324
 KW  - che_lm
 KW  - theme:A
 KW  - priority:0
+KW  - component:eval
 N1  - [○ 拼音输入法 / 端侧 IME] ACL 2023：READIN，带真实输入噪声（拼音/语音/OCR）的中文多任务基准，可用于鲁棒性评测。
 ER  - 
 
@@ -229,6 +246,7 @@ UR  - https://arxiv.org/abs/1811.03604
 KW  - che_lm
 KW  - theme:A
 KW  - priority:0
+KW  - component:personal
 N1  - [○ 拼音输入法 / 端侧 IME] Gboard 联邦学习键盘预测（RNN LM，FederatedAveraging）。端侧个性化学习的产业起点。
 ER  - 
 
@@ -252,6 +270,7 @@ UR  - https://arxiv.org/abs/1812.02903
 KW  - che_lm
 KW  - theme:A
 KW  - priority:0
+KW  - component:personal
 N1  - [○ 拼音输入法 / 端侧 IME] Applied Federated Learning：Gboard 查询建议的联邦学习落地经验。
 ER  - 
 
@@ -263,6 +282,8 @@ UR  - https://openreview.net/pdf?id=Q3ypqU89Js
 KW  - che_lm
 KW  - theme:A
 KW  - priority:1
+KW  - component:verify
+KW  - component:model
 N1  - [● 拼音输入法 / 端侧 IME] OpenReview 预印本（Q3ypqU89Js）：AttnInput，用参数高效侧网络把拼音特征接入 LM 推理做上下文感知拼音输入，含约束训练/推理保证音节对齐。与 docs/03 路线 B / 侧网络思路相关。作者与发表状态未核实。
 ER  - 
 
@@ -284,6 +305,7 @@ UR  - https://arxiv.org/abs/2502.11508
 KW  - che_lm
 KW  - theme:B
 KW  - priority:1
+KW  - component:nar
 N1  - [● 中文拼写纠错 / 字音字形预训练 / G2P] CSC 综述（2025）：错误主要来源于拼音输入法同音字。理解同音消歧任务谱系的入口。
 ER  - 
 
@@ -304,6 +326,7 @@ UR  - https://arxiv.org/abs/2005.07421
 KW  - che_lm
 KW  - theme:B
 KW  - priority:1
+KW  - component:nar
 N1  - [● 中文拼写纠错 / 字音字形预训练 / G2P] ACL 2020：Soft-Masked BERT（检测网络软掩码纠正网络）。专利 CN115437511A 用它做拼音→汉字；其『检测-纠正』双头思路可迁移到音节子集打分。
 ER  - 
 
@@ -324,6 +347,8 @@ UR  - https://aclanthology.org/D19-5522/
 KW  - che_lm
 KW  - theme:B
 KW  - priority:0
+KW  - component:nar
+KW  - component:draft
 N1  - [○ 中文拼写纠错 / 字音字形预训练 / G2P] W-NUT 2019：FASPell，DAE + 置信度-相似度解码器，不用混淆集。同音/形近候选过滤的经典做法。
 ER  - 
 
@@ -349,6 +374,7 @@ UR  - https://aclanthology.org/2021.findings-acl.64/
 KW  - che_lm
 KW  - theme:B
 KW  - priority:0
+KW  - component:nar
 N1  - [○ 中文拼写纠错 / 字音字形预训练 / G2P] ACL Findings 2021：ReaLiSe，融合字音/字形多模态信息的 CSC。音节嵌入如何与字嵌入联合训练的参考。
 ER  - 
 
@@ -369,6 +395,7 @@ UR  - https://aclanthology.org/2021.acl-long.233/
 KW  - che_lm
 KW  - theme:B
 KW  - priority:0
+KW  - component:nar
 N1  - [○ 中文拼写纠错 / 字音字形预训练 / G2P] ACL 2021：PLOME，用拼错知识（字音/字形混淆）做预训练。同音子集监督信号的预训练化思路。
 ER  - 
 
@@ -394,6 +421,7 @@ UR  - https://arxiv.org/abs/2106.16038
 KW  - che_lm
 KW  - theme:B
 KW  - priority:1
+KW  - component:model
 N1  - [● 中文拼写纠错 / 字音字形预训练 / G2P] ACL 2021：ChineseBERT，把字形与拼音嵌入融合进预训练。V2 热启动候选（若要拼音感知初始化）。
 ER  - 
 
@@ -414,6 +442,7 @@ UR  - https://arxiv.org/abs/2203.10430
 KW  - che_lm
 KW  - theme:B
 KW  - priority:1
+KW  - component:eval
 N1  - [● 中文拼写纠错 / 字音字形预训练 / G2P] Interspeech 2022：g2pW，条件加权 softmax BERT 做多音字消歧——docs/01 指定的离线注音工具，必引。
 ER  - 
 
@@ -436,6 +465,7 @@ UR  - https://arxiv.org/abs/2204.09269
 KW  - che_lm
 KW  - theme:C
 KW  - priority:1
+KW  - component:nar
 N1  - [● 非自回归生成与解码搜索] NAR 生成综述：理解 V1 条件独立缺陷与迭代精化路线的框架。
 ER  - 
 
@@ -456,6 +486,7 @@ UR  - https://arxiv.org/abs/1711.02281
 KW  - che_lm
 KW  - theme:C
 KW  - priority:1
+KW  - component:nar
 N1  - [● 非自回归生成与解码搜索] ICLR 2018：非自回归 NMT 奠基文（知识蒸馏 + 长度预测）。V1 的理论源头。
 ER  - 
 
@@ -476,6 +507,7 @@ UR  - https://arxiv.org/abs/1904.09324
 KW  - che_lm
 KW  - theme:C
 KW  - priority:1
+KW  - component:nar
 N1  - [● 非自回归生成与解码搜索] EMNLP 2019：Mask-Predict，迭代掩码-重预测的并行解码，可作为 V1 多轮精化的替代方案。
 ER  - 
 
@@ -494,6 +526,7 @@ UR  - https://arxiv.org/abs/1905.11006
 KW  - che_lm
 KW  - theme:C
 KW  - priority:0
+KW  - component:nar
 N1  - [○ 非自回归生成与解码搜索] NeurIPS 2019：Levenshtein Transformer，插入/删除式部分自回归精化。
 ER  - 
 
@@ -512,6 +545,7 @@ UR  - https://arxiv.org/abs/1911.02727
 KW  - che_lm
 KW  - theme:C
 KW  - priority:1
+KW  - component:nar
 N1  - [● 非自回归生成与解码搜索] ICLR 2020：解释为何 NAR 依赖蒸馏（降低数据复杂度）。V1 用 AR 教师蒸馏时的依据。
 ER  - 
 
@@ -530,6 +564,8 @@ UR  - https://arxiv.org/abs/1702.01806
 KW  - che_lm
 KW  - theme:C
 KW  - priority:0
+KW  - component:verify
+KW  - component:draft
 N1  - [○ 非自回归生成与解码搜索] Beam Search 策略实证（长度惩罚、覆盖）。CPU 侧 Beam=6~8 重排时的调参依据。
 ER  - 
 
@@ -549,6 +585,7 @@ UR  - https://arxiv.org/abs/2401.15077
 KW  - che_lm
 KW  - theme:D
 KW  - priority:1
+KW  - component:verify
 N1  - [● 投机解码：通用机制] EAGLE：在特征层（倒数第二层）做自回归外推起草。Verify 隐状态复用的理论基础。
 ER  - 
 
@@ -569,6 +606,7 @@ UR  - https://arxiv.org/abs/2406.16858
 KW  - che_lm
 KW  - theme:D
 KW  - priority:2
+KW  - component:verify
 N1  - [★★ 投机解码：通用机制] EMNLP 2024：EAGLE-2，上下文感知的动态草稿树——与 docs/03 的静态 Tree-Mask 多候选并行验证思路直接相关。
 ER  - 
 
@@ -588,6 +626,7 @@ UR  - https://arxiv.org/abs/2503.01840
 KW  - che_lm
 KW  - theme:D
 KW  - priority:0
+KW  - component:verify
 N1  - [○ 投机解码：通用机制] EAGLE-3：放弃特征预测、直接做 token 预测 + 训练时测试扩展。
 ER  - 
 
@@ -610,6 +649,7 @@ UR  - https://arxiv.org/abs/2401.10774
 KW  - che_lm
 KW  - theme:D
 KW  - priority:1
+KW  - component:verify
 N1  - [● 投机解码：通用机制] Medusa：多解码头 + 树状注意力，无需独立草稿模型。
 ER  - 
 
@@ -640,6 +680,7 @@ UR  - https://arxiv.org/abs/2305.09781
 KW  - che_lm
 KW  - theme:D
 KW  - priority:2
+KW  - component:verify
 N1  - [★★ 投机解码：通用机制] ASPLOS 2024：SpecInfer，小模型草稿组成 token 树、一次前向树状验证。docs/03 的 Tree-Mask 验证机制源头。
 ER  - 
 
@@ -663,6 +704,7 @@ UR  - https://arxiv.org/abs/2309.08168
 KW  - che_lm
 KW  - theme:D
 KW  - priority:0
+KW  - component:verify
 N1  - [○ 投机解码：通用机制] ACL 2024：Draft & Verify，跳层自投机解码，无需辅助模型。
 ER  - 
 
@@ -682,6 +724,7 @@ UR  - https://arxiv.org/abs/2402.02057
 KW  - che_lm
 KW  - theme:D
 KW  - priority:1
+KW  - component:verify
 N1  - [● 投机解码：通用机制] ICML 2024：Lookahead Decoding，无草稿模型、无数据存储的精确并行解码。
 ER  - 
 
@@ -703,6 +746,8 @@ UR  - https://arxiv.org/abs/2311.08252
 KW  - che_lm
 KW  - theme:D
 KW  - priority:2
+KW  - component:verify
+KW  - component:draft
 N1  - [★★ 投机解码：通用机制] NAACL 2024：REST，用检索（近似后缀匹配）构造草稿 Trie 再验证——与『CPU n-gram/检索草稿 → NPU 验证』同构。
 ER  - 
 
@@ -729,6 +774,8 @@ UR  - https://arxiv.org/abs/2402.13720
 KW  - che_lm
 KW  - theme:D
 KW  - priority:1
+KW  - component:verify
+KW  - component:draft
 N1  - [● 投机解码：通用机制] EMNLP 2024：Ouroboros，短语级起草 + 目标模型复审短语池。词级草稿的思路来源。
 ER  - 
 
@@ -750,6 +797,7 @@ UR  - https://arxiv.org/abs/2502.19732
 KW  - che_lm
 KW  - theme:D
 KW  - priority:0
+KW  - component:verify
 N1  - [○ 投机解码：通用机制] 投机解码与生成精化框架综述（n-gram 草稿到草稿模型、单次/迭代验证）。
 ER  - 
 
@@ -768,6 +816,8 @@ UR  - https://arxiv.org/abs/2505.17052
 KW  - che_lm
 KW  - theme:D
 KW  - priority:0
+KW  - component:verify
+KW  - component:system
 N1  - [○ 投机解码：通用机制] SpecEdge：边缘起草、云端验证的解耦式投机服务框架（与本机 CPU+NPU 异构同构但跨设备）。
 ER  - 
 
@@ -791,6 +841,8 @@ UR  - https://arxiv.org/abs/2510.15312
 KW  - che_lm
 KW  - theme:E
 KW  - priority:2
+KW  - component:deploy
+KW  - component:system
 N1  - [★★ 投机解码 × NPU / 端侧异构] sd.npu：商用手机 NPU 上的投机解码 + 流水线 chunked prefill（面向端侧 RAG）。『把空闲 NPU 周期转化为有效 token 吞吐』与 docs/03 的功耗/利用率论证同题。
 ER  - 
 
@@ -808,6 +860,8 @@ UR  - https://arxiv.org/abs/2611.35587
 KW  - che_lm
 KW  - theme:E
 KW  - priority:2
+KW  - component:verify
+KW  - component:deploy
 N1  - [★★ 投机解码 × NPU / 端侧异构] 2026-11：在商用静态图 NPU 上做树状投机解码 + 调用内 KV 修复。与 docs/03『静态图 Tree-Mask 单次并行验证』直接撞题，必须正面引用。
 ER  - 
 
@@ -826,6 +880,8 @@ UR  - https://arxiv.org/abs/2612.40521
 KW  - che_lm
 KW  - theme:E
 KW  - priority:2
+KW  - component:verify
+KW  - component:deploy
 N1  - [★★ 投机解码 × NPU / 端侧异构] 2026-12：PlateauTree，按硬件 tile 对齐的草稿树投机解码（昇腾 NPU）。草稿树形状与 NPU 计算单元对齐——与 L=128 静态布局设计同题。
 ER  - 
 
@@ -849,6 +905,7 @@ UR  - https://arxiv.org/abs/2611.39994
 KW  - che_lm
 KW  - theme:E
 KW  - priority:1
+KW  - component:verify
 N1  - [● 投机解码 × NPU / 端侧异构] HPCA 2027：Glimpse，复用草稿阶段注意力做带宽高效验证（移动边缘投机解码）。
 ER  - 
 
@@ -869,6 +926,7 @@ UR  - https://arxiv.org/abs/2612.08874
 KW  - che_lm
 KW  - theme:E
 KW  - priority:0
+KW  - component:deploy
 N1  - [○ 投机解码 × NPU / 端侧异构] LoopTransX：移动 NPU 上循环 Transformer 的无损加速。
 ER  - 
 
@@ -887,6 +945,8 @@ UR  - https://arxiv.org/abs/2612.05572
 KW  - che_lm
 KW  - theme:E
 KW  - priority:0
+KW  - component:deploy
+KW  - component:verify
 N1  - [○ 投机解码 × NPU / 端侧异构] LOON：移动 NPU 上循环语言模型的自投机解码。
 ER  - 
 
@@ -908,6 +968,7 @@ UR  - https://arxiv.org/abs/2611.32269
 KW  - che_lm
 KW  - theme:E
 KW  - priority:0
+KW  - component:verify
 N1  - [○ 投机解码 × NPU / 端侧异构] Pando：噪声耦合并行草稿树用于边缘投机解码。
 ER  - 
 
@@ -930,6 +991,7 @@ UR  - https://arxiv.org/abs/2612.18604
 KW  - che_lm
 KW  - theme:E
 KW  - priority:0
+KW  - component:verify
 N1  - [○ 投机解码 × NPU / 端侧异构] AAAI 2027：草稿树吞吐上界（oracle）分析。评估 K 条候选并行验证收益时的理论参照。
 ER  - 
 
@@ -948,6 +1010,8 @@ UR  - https://arxiv.org/abs/2612.06227
 KW  - che_lm
 KW  - theme:E
 KW  - priority:0
+KW  - component:verify
+KW  - component:draft
 N1  - [○ 投机解码 × NPU / 端侧异构] HeadStart：验证器引导的并行起草。
 ER  - 
 
@@ -972,6 +1036,7 @@ UR  - https://arxiv.org/abs/1712.05877
 KW  - che_lm
 KW  - theme:F
 KW  - priority:1
+KW  - component:deploy
 N1  - [● 量化 QAT / 端侧小模型 / NPU 推理系统] CVPR 2018：整数-only 推理 + QAT 训练流程（STE 雏形）。INT8 QAT 的起点。
 ER  - 
 
@@ -992,6 +1057,7 @@ UR  - https://arxiv.org/abs/1902.08153
 KW  - che_lm
 KW  - theme:F
 KW  - priority:1
+KW  - component:deploy
 N1  - [● 量化 QAT / 端侧小模型 / NPU 推理系统] ICLR 2020：LSQ，可学习的量化步长。尾段 QAT 调参（尤其输出头）的依据。
 ER  - 
 
@@ -1013,6 +1079,7 @@ UR  - https://arxiv.org/abs/2106.08295
 KW  - che_lm
 KW  - theme:F
 KW  - priority:1
+KW  - component:deploy
 N1  - [● 量化 QAT / 端侧小模型 / NPU 推理系统] Qualcomm 量化白皮书：PTQ/QAT 流水线与 8-bit 实践。docs/01『BF16 + 尾段 QAT』配方的直接参考。
 ER  - 
 
@@ -1034,6 +1101,7 @@ UR  - https://arxiv.org/abs/2103.13630
 KW  - che_lm
 KW  - theme:F
 KW  - priority:0
+KW  - component:deploy
 N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] 量化方法综述（书章）。
 ER  - 
 
@@ -1055,6 +1123,7 @@ UR  - https://arxiv.org/abs/2211.10438
 KW  - che_lm
 KW  - theme:F
 KW  - priority:0
+KW  - component:deploy
 N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] ICML 2023：SmoothQuant，激活离群值迁移到权重以做 W8A8。规避 NPU INT8 掉点的对照方法。
 ER  - 
 
@@ -1080,6 +1149,7 @@ UR  - https://arxiv.org/abs/2402.17764
 KW  - che_lm
 KW  - theme:F
 KW  - priority:0
+KW  - component:deploy
 N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] BitNet b1.58：三值权重。docs/01『为何不上 INT2』论证的对照对象。
 ER  - 
 
@@ -1107,6 +1177,7 @@ UR  - https://arxiv.org/abs/2402.14905
 KW  - che_lm
 KW  - theme:F
 KW  - priority:0
+KW  - component:model
 N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] ICML 2024：MobileLLM，深窄架构 + 嵌入共享。端侧亚十亿模型的架构经验。
 ER  - 
 
@@ -1130,6 +1201,7 @@ UR  - https://arxiv.org/abs/2611.39870
 KW  - che_lm
 KW  - theme:F
 KW  - priority:0
+KW  - component:model
 N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] MobileLLM-R2：从推理到 Agent 的端侧小模型全链路训练配方（2026-11）。
 ER  - 
 
@@ -1170,6 +1242,7 @@ UR  - https://arxiv.org/abs/2404.06395
 KW  - che_lm
 KW  - theme:F
 KW  - priority:0
+KW  - component:model
 N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] MiniCPM：小模型可扩展训练策略（WSD 学习率）。V2 训练调度参考。
 ER  - 
 
@@ -1192,6 +1265,7 @@ UR  - https://arxiv.org/abs/2407.05858
 KW  - che_lm
 KW  - theme:F
 KW  - priority:1
+KW  - component:deploy
 N1  - [● 量化 QAT / 端侧小模型 / NPU 推理系统] mllm-NPU：首个利用端侧 NPU 卸载的 LLM 推理系统，提示/模型三级重构以适配静态图。与 docs/01 三段式切分（CPU 嵌入 + NPU 主干 + CPU 输出头）的动机一致。
 ER  - 
 
@@ -1211,6 +1285,7 @@ UR  - https://arxiv.org/abs/2312.12456
 KW  - che_lm
 KW  - theme:F
 KW  - priority:0
+KW  - component:deploy
 N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] SOSP 2024：PowerInfer，激活稀疏驱动的 CPU/GPU 协同推理。
 ER  - 
 
@@ -1235,6 +1310,7 @@ UR  - https://arxiv.org/abs/2312.11514
 KW  - che_lm
 KW  - theme:F
 KW  - priority:0
+KW  - component:deploy
 N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] ACL 2024：LLM in a flash，闪存按需加载推理。
 ER  - 
 
@@ -1255,6 +1331,7 @@ UR  - https://arxiv.org/abs/2606.05271
 KW  - che_lm
 KW  - theme:F
 KW  - priority:2
+KW  - component:deploy
 N1  - [★★ 量化 QAT / 端侧小模型 / NPU 推理系统] BIDENT（2026-06）：Intel Core Ultra（Lunar Lake）上 CPU/iGPU/NPU 算子级异构映射，OpenVINO + NNCF INT8。与 docs/01『CPU 算两端、NPU 算主干』在同一硬件栈上撞题，需引用并说明差异。
 ER  - 
 
@@ -1279,6 +1356,7 @@ UR  - https://arxiv.org/abs/1909.10351
 KW  - che_lm
 KW  - theme:F
 KW  - priority:0
+KW  - component:model
 N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] Findings EMNLP 2020：TinyBERT，两阶段 Transformer 蒸馏。
 ER  - 
 
@@ -1300,6 +1378,7 @@ UR  - https://arxiv.org/abs/2002.10957
 KW  - che_lm
 KW  - theme:F
 KW  - priority:0
+KW  - component:model
 N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] MiniLM：深层自注意力蒸馏。
 ER  - 
 
@@ -1319,6 +1398,7 @@ UR  - https://arxiv.org/abs/2304.00717
 KW  - che_lm
 KW  - theme:F
 KW  - priority:1
+KW  - component:model
 N1  - [● 量化 QAT / 端侧小模型 / NPU 推理系统] MiniRBT：两阶段蒸馏的小中文预训练模型——docs/01 指定的 V1/V2 热启动权重，必引。
 ER  - 
 
@@ -1340,6 +1420,7 @@ UR  - https://arxiv.org/abs/2306.17806
 KW  - che_lm
 KW  - theme:G
 KW  - priority:1
+KW  - component:personal
 N1  - [● Logit 空间个性化 / 记忆表 / 平滑] Classifier-Free Guidance 用于纯语言建模的推理时技术。logit 空间加性调制的最简形式之一。
 ER  - 
 
@@ -1376,6 +1457,7 @@ UR  - https://arxiv.org/abs/2411.00027
 KW  - che_lm
 KW  - theme:G
 KW  - priority:0
+KW  - component:personal
 N1  - [○ Logit 空间个性化 / 记忆表 / 平滑] 个性化 LLM 综述（TMLR）：术语与分类，写相关工作时的框架。
 ER  - 
 
@@ -1394,6 +1476,7 @@ UR  - https://arxiv.org/abs/2609.35695
 KW  - che_lm
 KW  - theme:G
 KW  - priority:2
+KW  - component:personal
 N1  - [★★ Logit 空间个性化 / 记忆表 / 平滑] NeurIPS 2026：用分解排序模型做测试时对齐，把隐藏空间方向投影到词表做 steering——与 docs/04 的『优势偏置投影到音节子集』同属 logit 空间测试时适配，需对比。
 ER  - 
 
@@ -1416,6 +1499,7 @@ UR  - https://arxiv.org/abs/2608.05813
 KW  - che_lm
 KW  - theme:G
 KW  - priority:2
+KW  - component:personal
 N1  - [★★ Logit 空间个性化 / 记忆表 / 平滑] Cautious Context Steering（2026-08）：按历史条件 LM 相对基线的优势 A_t 决定在哪些位置、以多强 steering——与 docs/04 的『仅在正负候选分歧的首个字位写入』+ 硬截断信任域高度同构。
 ER  - 
 
@@ -1433,6 +1517,8 @@ UR  - https://arxiv.org/abs/2610.31646
 KW  - che_lm
 KW  - theme:G
 KW  - priority:1
+KW  - component:personal
+KW  - component:draft
 N1  - [● Logit 空间个性化 / 记忆表 / 平滑] 低比特 n-gram 嵌入表（2026-10）：哈希 n-gram 表压缩到 1–2 bit 仍保留大部分收益。若引入哈希记忆表时的压缩参考。
 ER  - 
 
@@ -1450,5 +1536,6 @@ UR  - https://aclanthology.org/P96-1041/
 KW  - che_lm
 KW  - theme:G
 KW  - priority:1
+KW  - component:draft
 N1  - [● Logit 空间个性化 / 记忆表 / 平滑] ACL 1996：平滑技术实证研究（含 Kneser-Ney）。CPU 侧三元 Draft 的平滑与回退设计依据。
 ER  -

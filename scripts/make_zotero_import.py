@@ -41,6 +41,52 @@ THEMES = {
     "G": "Logit 空间个性化 / 记忆表 / 平滑",
 }
 
+# Second, cross-cutting axis: which part of che_lm a paper transfers INTO.
+# A paper may land in several components; this is the view an engineering
+# project consumes, as opposed to the source-discipline view above.
+COMPONENTS = {
+    "nar": "V1 非自回归模型 / 音节约束输出头",
+    "draft": "CPU Draft：词库 / 三元 LM / 切分",
+    "verify": "NPU Verify：投机解码 / 树验证 / 因果打分",
+    "deploy": "部署：INT8 QAT / OpenVINO 静态图 / CPU–NPU 切分",
+    "personal": "个性化：kNN-LM / 对比记忆 / logit 调制",
+    "system": "输入法系统工程：TSF/IPC/异步交互/产品纠错",
+    "eval": "数据与评测：基准 / 输入噪声 / 注音 / 打字日志",
+    "model": "小模型与蒸馏：架构 / 预训练 / 热启动",
+}
+COMPONENT_MAP = {
+    # A
+    "2612.23074": ["verify", "deploy"], "2604.14159": ["personal", "system"],
+    "2608.25343": ["system", "draft"], "sun-etal-2024-exploring": ["nar", "eval"],
+    "2410.15575": ["draft", "system"], "2203.00249": ["verify"], "2311.01166": ["personal", "system"],
+    "1712.04158": ["draft"], "1805.00741": ["draft", "eval"], "2302.07324": ["eval"],
+    "1811.03604": ["personal"], "1812.02903": ["personal"], "attninput-openreview": ["verify", "model"],
+    # B
+    "2502.11508": ["nar"], "2005.07421": ["nar"], "hong-etal-2019-faspell": ["nar", "draft"],
+    "xu-etal-2021-read": ["nar"], "liu-etal-2021-plome": ["nar"], "2106.16038": ["model"],
+    "2203.10430": ["eval"],
+    # C
+    "2204.09269": ["nar"], "1711.02281": ["nar"], "1904.09324": ["nar"], "1905.11006": ["nar"],
+    "1911.02727": ["nar"], "1702.01806": ["verify", "draft"],
+    # D
+    "2401.15077": ["verify"], "2406.16858": ["verify"], "2503.01840": ["verify"], "2401.10774": ["verify"],
+    "2305.09781": ["verify"], "2309.08168": ["verify"], "2402.02057": ["verify"],
+    "2311.08252": ["verify", "draft"], "2402.13720": ["verify", "draft"], "2502.19732": ["verify"],
+    "2505.17052": ["verify", "system"],
+    # E
+    "2510.15312": ["deploy", "system"], "2611.35587": ["verify", "deploy"], "2612.40521": ["verify", "deploy"],
+    "2611.39994": ["verify"], "2612.08874": ["deploy"], "2612.05572": ["deploy", "verify"],
+    "2611.32269": ["verify"], "2612.18604": ["verify"], "2612.06227": ["verify", "draft"],
+    # F
+    "1712.05877": ["deploy"], "1902.08153": ["deploy"], "2106.08295": ["deploy"], "2103.13630": ["deploy"],
+    "2211.10438": ["deploy"], "2402.17764": ["deploy"], "2402.14905": ["model"], "2611.39870": ["model"],
+    "2404.06395": ["model"], "2407.05858": ["deploy"], "2312.12456": ["deploy"], "2312.11514": ["deploy"],
+    "2606.05271": ["deploy"], "1909.10351": ["model"], "2002.10957": ["model"], "2304.00717": ["model"],
+    # G
+    "2306.17806": ["personal"], "2411.00027": ["personal"], "2609.35695": ["personal"],
+    "2608.05813": ["personal"], "2610.31646": ["personal", "draft"], "chen-goodman-1996-empirical": ["draft"],
+}
+
 E: list[dict] = []
 
 
@@ -335,6 +381,7 @@ def write_ris(path: Path) -> None:
             lines += [f"DO  - 10.48550/arXiv.{e['arxiv']}"]
         lines += [f"UR  - {e['url']}"]
         lines += ["KW  - che_lm", f"KW  - theme:{e['theme']}", f"KW  - priority:{e['prio']}"]
+        lines += [f"KW  - component:{c}" for c in COMPONENT_MAP[e["key"]]]
         lines += [f"N1  - [{PRIO_MARK[e['prio']]} {THEMES[e['theme']]}] {e['note']}"]
         lines += ["ER  - ", ""]
     path.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
@@ -392,10 +439,27 @@ def write_md(path: Path) -> None:
            "元数据来源：arXiv API、ACL Anthology 官方 .bib、CVF / PMLR / ACM 官方页。会议信息仅在上述来源明确给出时填写；"
            "arXiv 预印本按 `arXiv preprint` 记录。",
            "",
+           "两个组织轴：**第一部分按来源学科**（7 个主题，每篇一个），**第二部分按迁移去向**（8 个工程组件，每篇可落多个）。"
+           "工程项目按第二部分消费文献；第一部分用于写相关工作。",
+           "",
            f"导入 Zotero：`文件 → 导入` 选择同目录下的 `zotero_import_{DATE}.ris`（或 `.bib`）。"
-           "预印本以 **Manuscript** 类型导入（Zotero 可批量改为 Preprint）。每条都带标签 `che_lm`、`theme:*`、`priority:*`。",
+           "预印本以 **Manuscript** 类型导入（Zotero 可批量改为 Preprint）。每条都带标签 `che_lm`、`theme:*`、`component:*`、`priority:*`。",
            "",
            "优先级：★★ 直接撞题，必须正面引用并对比；● 核心阅读；○ 扩展阅读。", ""]
+    # --- Part 2 first: the engineering view ---------------------------------
+    out += ["## 按迁移去向（工程组件）", "", "| 组件 | 篇数 | 其中 ★★ |", "| --- | --- | --- |"]
+    for code, label in COMPONENTS.items():
+        items = [e for e in E if code in COMPONENT_MAP[e["key"]]]
+        out.append(f"| {label} | {len(items)} | {sum(e['prio'] == 2 for e in items)} |")
+    out.append("")
+    for code, label in COMPONENTS.items():
+        items = sorted((e for e in E if code in COMPONENT_MAP[e["key"]]), key=lambda e: (-e["prio"], -e["year"]))
+        out += [f"### {label}", "", "| | 论文 | 来源主题 | 年份 | 要迁移的点 |", "| --- | --- | --- | --- | --- |"]
+        for e in items:
+            out.append(f"| {PRIO_MARK[e['prio']]} | [{e['title'].replace('{', '').replace('}', '')}]({e['url']}) "
+                       f"| {e['theme']} | {e['year']} | {e['note']} |")
+        out.append("")
+    out += ["## 按来源学科（主题）", ""]
     for th, name in THEMES.items():
         items = sorted((e for e in E if e["theme"] == th), key=lambda e: (-e["prio"], -e["year"]))
         out += [f"## {th}. {name}（{len(items)}）", "",
@@ -418,6 +482,8 @@ if __name__ == "__main__":
         used.add(k)
         e["bibkey"] = k
     assert len(used) == len(E), "bib keys are not unique"
+    missing = [e["key"] for e in E if e["key"] not in COMPONENT_MAP]
+    assert not missing, f"entries without component mapping: {missing}"
     write_ris(OUT_DIR / f"zotero_import_{DATE}.ris")
     write_bib(OUT_DIR / f"zotero_import_{DATE}.bib")
     write_md(OUT_DIR / f"zotero_import_{DATE}.md")
