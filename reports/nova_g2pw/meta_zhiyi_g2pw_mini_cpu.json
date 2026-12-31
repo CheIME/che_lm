@@ -1,0 +1,153 @@
+{
+  "generated_at": "2026-12-31T05:38:26Z",
+  "backend": {
+    "name": "zhiyi-onnx",
+    "model": "mini",
+    "graph": "laya.mini.w4.onnx",
+    "device": "cpu",
+    "onnxruntime": "1.32.0",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "intra_op_threads": 4,
+    "rerank": true,
+    "k": 8,
+    "beam": 8
+  },
+  "cases": {
+    "source": "nova-eval",
+    "url": "https://raw.githubusercontent.com/nova-ime/nova-eval/main/data/nova-eval.tsv",
+    "tsv_sha256": "29a7859b5b6ac4c95cb4eca065a87d9398499b90696a297fba11c72e0f61566b",
+    "tsv_path": "D:\\coding\\che_lm\\evals\\rime\\cases\\nova-eval.tsv",
+    "filters": {
+      "total_rows": 5736,
+      "dropped_not_pure_hanzi": 0,
+      "dropped_too_short": 0,
+      "dropped_traditional": 11,
+      "dropped_syllable_mismatch": 0,
+      "dropped_bad_syllable": 0,
+      "kept": 5725
+    },
+    "domains": [
+      "academic-csl",
+      "chat-kdconv",
+      "chat-lccc",
+      "csc-lemon-car",
+      "csc-lemon-cot",
+      "csc-lemon-enc",
+      "csc-lemon-gam",
+      "csc-lemon-mec",
+      "csc-lemon-new",
+      "csc-lemon-nov",
+      "ime-cscd",
+      "legal-cail",
+      "medical-cmedqa",
+      "news-thucnews",
+      "novel-webnovel",
+      "review-shopping",
+      "review-waimai",
+      "subtitle",
+      "tech-csdn",
+      "tech-segmentfault",
+      "web-cwt2",
+      "web-fineweb",
+      "weibo"
+    ],
+    "n_domains": 23,
+    "min_len": 5,
+    "limit": null,
+    "annotation": {
+      "method": "G2PW (che_lm G2PWModel) per-character pinyin, no-tone mainland, then independent review of all differences vs original pypinyin",
+      "source_cases": "D:\\coding\\che_lm\\evals\\rime\\cases\\nova_full.json",
+      "raw_annotations": "D:\\coding\\che_lm\\reports\\nova_g2pw\\g2pw_raw_annotations.json",
+      "reviewed": "D:\\coding\\che_lm\\reports\\nova_g2pw\\g2pw_reviewed.json",
+      "diff_file": "D:\\coding\\che_lm\\reports\\nova_g2pw\\g2pw_diff_cases.json",
+      "reviewed_sha256": "7de9d3a312cf53b8a58c0cdb54831f51b3a4f249d93c7116eb1be25498d370f5",
+      "diff_sha256": "13e56e364286865fc53a8adf5796fbbfab60c8a86a84d1c73b83f5febe6632f3",
+      "review_summary": {
+        "keep_original": 178,
+        "accept_g2pw": 127,
+        "mixed": 10,
+        "uncertain": 1,
+        "uncertain_case_ids": [
+          "4055"
+        ]
+      },
+      "final_changed_sentences_vs_original": 137,
+      "final_changed_positions_vs_original": 140,
+      "final_differs_from_g2pw_positions": 195,
+      "final_kept_original_where_g2pw_differs": 195,
+      "generated_at": "2026-12-31 12:48:31",
+      "script": "scripts/eval/build_g2pw_cases.py"
+    }
+  },
+  "params": {
+    "model": "mini",
+    "device": "cpu",
+    "rerank": "on",
+    "use_context": false,
+    "k": 8,
+    "beam": 8,
+    "limit": null
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.11",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+    "cpu_count_logical": 16,
+    "cpu_count_physical": 16,
+    "ram_total_gb": 31.4,
+    "onnxruntime": "1.32.0",
+    "ort_providers": [
+      "TensorrtExecutionProvider",
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "torch": "2.11.0+cu128",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "gpu_mem_gb": 8.0
+  },
+  "n_cases": 5725,
+  "elapsed_s": 1488.43,
+  "incremental_rerun": {
+    "changed_cases_rerun": 137,
+    "unchanged_cases_reused": 5588,
+    "changed_run": "g2pw_changed_mini_cpu",
+    "old_run": "all_cpu/mini_cpu",
+    "changed_case_ids_list": "evals/zhiyi/g2pw_changed_cases.json",
+    "determinism_sample_check": {
+      "n": 20,
+      "feather": 0,
+      "mini": 0,
+      "flash": 0,
+      "engine_1222": 0,
+      "note": "0 = predictions identical to old run"
+    },
+    "latency_note": "latency of unchanged cases is reused from the old run; changed cases were timed now. Do not compare latency across arms.",
+    "new_benchmark_meta": {
+      "method": "G2PW (che_lm G2PWModel) per-character pinyin, no-tone mainland, then independent review of all differences vs original pypinyin",
+      "source_cases": "D:\\coding\\che_lm\\evals\\rime\\cases\\nova_full.json",
+      "raw_annotations": "D:\\coding\\che_lm\\reports\\nova_g2pw\\g2pw_raw_annotations.json",
+      "reviewed": "D:\\coding\\che_lm\\reports\\nova_g2pw\\g2pw_reviewed.json",
+      "diff_file": "D:\\coding\\che_lm\\reports\\nova_g2pw\\g2pw_diff_cases.json",
+      "reviewed_sha256": "7de9d3a312cf53b8a58c0cdb54831f51b3a4f249d93c7116eb1be25498d370f5",
+      "diff_sha256": "13e56e364286865fc53a8adf5796fbbfab60c8a86a84d1c73b83f5febe6632f3",
+      "review_summary": {
+        "keep_original": 178,
+        "accept_g2pw": 127,
+        "mixed": 10,
+        "uncertain": 1,
+        "uncertain_case_ids": [
+          "4055"
+        ]
+      },
+      "final_changed_sentences_vs_original": 137,
+      "final_changed_positions_vs_original": 140,
+      "final_differs_from_g2pw_positions": 195,
+      "final_kept_original_where_g2pw_differs": 195,
+      "generated_at": "2026-12-31 12:48:31",
+      "script": "scripts/eval/build_g2pw_cases.py"
+    }
+  }
+}

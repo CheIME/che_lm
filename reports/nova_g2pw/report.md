@@ -7,10 +7,11 @@
 - 新 benchmark 已冻结，旧文件未改：
   - `evals/rime/cases/nova_full_g2pw.json`（5,725 句，sha256 `e2bb7fc2303ee61ff9cb7493d1b528a5c7922d76c28b33f370a00d8abfdbd65d`）
   - `evals/rime/cases/nova_smoke100_g2pw.json`（92 句，sha256 `d743116f4473cb952bd4ee43ab2c7f31f17c8969fe53b81bc07bdbe7073d2582`）
-- 用新 benchmark 重跑 Rime+万象和 chelm E79 后：**所有系统都小幅变好，但结论完全不变**。同 5,700 句上：
+- 用新 benchmark 重跑后：**Rime+万象和 chelm E79 小幅变好；知意 6 个臂基本不变、略微变差（+0.00~+0.12 pp SER）**；整体结论不变。同 5,700 句上：
   - Rime+万象：无上文 SER/CER 39.19%/8.61% → **38.88%/8.53%**；+上文 39.51%/8.70% → **39.23%/8.61%**。
   - chelm E79 我们的 Top-1：44.04%/8.96% → **43.56%/8.82%**；+上文 38.18%/7.36% → **37.65%/7.22%**。
   - 读音修正带来的变化仅约 **SER −0.3~−0.5 pp / CER −0.08~−0.17 pp**，且修正的句子明显多于改坏的句子；**Top-1 远好于 Top-3、E79 + 上文 + 正确切分仍优于 Rime+万象+上文、我们的分词器 Top-1 与 Rime 仍有约 0.5 pp 句级差距**这些结论都不变。
+- 知意重跑（增量，见 §2b）：feather 无上文 43.02%/10.30%、+上文 36.05%/7.99%；flash 40.89%/9.57%；mini 51.61%/13.05%；C++ 1222/1225 约 43.0%/10.3%。知意 feather+上文 SER 最低，但 CER 仍高于 chelm Top-1+上文（7.99% vs 7.22%）。
 
 ## 1. 复核过程（为什么不是直接全信 G2PW）
 
@@ -57,18 +58,43 @@
 - chelm 参考切分 +上下文 6.84% vs Rime+万象 +上下文 8.61%：参考切分上界仍最好；Rime 切分 7.09%。
 - 分词与参考答案（新）：Rime `preedit` 与参考切分句子完全一致 **5,627/5,700 = 98.72%**；我们的 Top-1 **5,596/5,700 = 98.18%**；两者都错 14 句（Rime 对/我们对 90，我们对/Rime 错 59）。与旧 benchmark 基本相同（Rime 5628→5627，ours 5596 不变）。
 
+## 2b. 知意（Zhiyi）重跑
+
+知意模型读取的是每句的逐字音节列表；新 benchmark 只有 137 句的音节列表发生变化。因此采用**增量重跑**：137 句用新读音重跑，5,588 句未变输入的旧预测复用；合并后按新 benchmark 重新算分。先做了确定性抽样验证：随机等距取 20 句未变句子，feather / mini / flash / C++ 1222 / C++ 1225 的新跑输出与旧预测 **20/20 逐句一致**。合并脚本与明细见 `zhiyi_summary.json`、`summary_zhiyi_g2pw_*.json`、`meta_zhiyi_g2pw_*.json`；旧基准的知意结果仍为原 artifact。
+
+新 benchmark（5,700 句口径）结果：
+
+| 知意臂 | 旧 benchmark SER/CER | 新 benchmark SER/CER | ΔSER / ΔCER（pp） |
+|---|---:|---:|---:|
+| feather，无上文 | 43.02% / 10.28% | 43.02% / 10.30% | +0.00 / +0.02 |
+| feather，+上文 | 35.93% / 7.96% | 36.05% / 7.99% | +0.12 / +0.04 |
+| mini，无上文 | 51.60% / 13.03% | 51.61% / 13.05% | +0.02 / +0.02 |
+| flash，无上文 | 40.81% / 9.53% | 40.89% / 9.57% | +0.09 / +0.04 |
+| C++ 引擎 1222，无上文 | 42.98% / 10.25% | 43.00% / 10.27% | +0.02 / +0.02 |
+| C++ 引擎 1225，无上文 | 42.96% / 10.29% | 42.96% / 10.31% | +0.00 / +0.02 |
+
+（全 5,725 句含 skip 口径：新 feather 43.27%/10.81%，+上文 36.33%/8.53%，mini 51.83%/13.55%，flash 41.15%/10.12%，1222 43.25%/10.78%，1225 43.21%/10.82%。）
+
+- 与 Rime/chelm 相反，**读音修正让知意各臂略微变差**（SER +0.00~+0.12 pp、CER +0.02~+0.04 pp）；新旧对比非常小，但方向一致。137 句改动子集上更明显（例如 feather +上文 的 137 句 SER 53.28%→58.39%，CER 12.75%→14.06%），但这 137 句样本小，且说明知意的训练/推理读音约定可能与修正后的写法规格存在差异，不能简单归因为模型能力。
+- 新 benchmark 下：**知意 feather +上文 SER 36.05%** 是所有非诊断系统中最低的 SER，但 CER 7.99% 高于 chelm E79 的 Top-1+上文（37.65% / 7.22%）、Rime 切分（36.91% / 7.09%）和诊断上界（36.58% / 6.84%）；flash 无上文 40.89% / 9.57%，是知意无上文里最好的；C++ 引擎两版约 43.0% / 10.3%，mini 最弱（51.61% / 13.05%）。
+- 延迟说明：增量的 137 句是现在测的，其余 5,588 句的 latency 复用旧运行；因此**这批 summary 的延迟不可跨臂比较**，本报告不重新呈现知意延迟。旧基准的知意耗时（feather CPU ~1,705 s、mini ~1,488 s、flash ~9,595 s、引擎 ~480 s）仍记录在旧 artifact 中。
+- 未重跑：GPU（CUDA/DirectML）路径在此前已证实组句图不可用；本次没有新增 GPU 尝试。
+
 ## 3. 结论与建议
 
 1. **原 benchmark 确实有读音标注错误，但量级没有改变模型排名或结论**。修正 140 个字位后，各系统 SER 降 0.3–0.5 pp、CER 降 0.08–0.17 pp；原因是这些错误读音影响的多是自己本来也会错的句子，或改对的与改坏的相抵后仍净正向。
 2. **新的默认 benchmark 建议改用 `nova_full_g2pw.json`**；旧 `nova_full.json` 保留用于对照；两者 meta 都含来源与 review 信息。后续新评测（含知意/旧 v1 等）建议都在新文件上跑。
-3. 本次重跑了当前主线的主对照：**Rime+万象**与 **chelm E79（Top-3/Top-1/Rime 切分/参考切分 × 有/无上下文）**；更早已完成的旧 v1、知意等臂没有在这轮重跑（它们在这版 benchmark 上预计同样只有约 0.1–0.5 pp 的绝对值变化，但若要全矩阵统一口径，需要再补跑）。
+3. 本轮已重跑当前主线：**Rime+万象**、**chelm E79（Top-3/Top-1/Rime 切分/参考切分 × 有/无上下文）** 和 **知意 6 个臂**（feather 无/有上文、mini、flash、C++ 引擎 1222/1225）。知意采用增量重跑（见 §2b），更早的 chelm v1 / E44 没有在这版 benchmark 上重跑。
+4. 图表：`charts/ser_cer_comparison.png`（新 benchmark SER/CER 总览）与 `charts/old_vs_new_change.png`（读音清洗前后的变化）。
 4. 仍需记住：新 benchmark 的参考读音是“G2PW + 独立复核 + 原 pypinyin”的工程折中，不是人工逐字金标准；已知残留 4244“了望塔”和 4055“泊巷”的“泊”。此外，分词误差与字模型同音错误的主结论（Top-1 比 Top-3 好约 2.4–2.8 pp CER）不受读音清洗影响。
 
 ## 4. 产物与复现
 
 - 新 benchmark：`evals/rime/cases/nova_full_g2pw.json`、`evals/rime/cases/nova_smoke100_g2pw.json`。
 - 标注与复核：`reports/nova_g2pw/g2pw_raw_annotations.json`（G2PW 原始）、`g2pw_diff_cases.json`（316 句差异）、`g2pw_reviewed.json`（复核后，151 KB）、`g2pw_reviewed_summary.md`。
-- 分析与评测摘要：本目录 `benchmark_analysis.txt`、`segmentation_extraction_g2pw.log`、`summary_*` / `meta_*` JSON（新 Rime+万象两臂、新 chelm E79 八臂），以及 `nova_full_g2pw_segmentations.json.gz`。
+- 分析与评测摘要：本目录 `benchmark_analysis.txt`、`segmentation_extraction_g2pw.log`、`summary_*` / `meta_*` JSON（新 Rime+万象两臂、新 chelm E79 八臂、新知意六臂），以及 `nova_full_g2pw_segmentations.json.gz`。
+- 知意增量重跑：`zhiyi_summary.json`、`summary_zhiyi_g2pw_*.json`、`meta_zhiyi_g2pw_*.json`、`zhiyi_changed_cases.json`、`zhiyi_changed_rerun.log`；旧预测复用的确定性抽样为 20 句（feather/mini/flash/C++ 1222/1225 全一致）。这些 summary 的延迟混合了新测与旧值，仅用于精度对照。
+- 图表：`charts/ser_cer_comparison.png`、`charts/old_vs_new_change.png`，数据 `chart_data.json`，脚本 `make_charts.py`（`uv run --with matplotlib python reports/nova_g2pw/make_charts.py`）。
 - 脚本：`scripts/eval/g2pw_reannotate_nova.py`、`scripts/eval/build_g2pw_cases.py`、`scripts/eval/build_chelm_segmentations.py`。
 
 ```powershell

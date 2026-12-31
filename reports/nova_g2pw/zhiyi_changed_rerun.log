@@ -1,0 +1,39 @@
+2026-12-31 13:31:59 START feather_cpu
+==== feather / cpu / rerank=on / n=137 ====
+  loaded in 2605 ms, graph=laya.feather.onnx, ort=1.32.0
+  [137/137] 38s
+  SER 64.96% (strict 78.83%)  CER 17.09% (strict 19.48%)  p50 270.85ms  p95 485.47ms  p99 582.03ms  peak RSS 438.2 MB
+  artifacts: D:\coding\che_lm\evals\zhiyi\artifacts\g2pw_changed_feather_cpu
+2026-12-31 13:32:46 END feather_cpu exit=0 47s
+2026-12-31 13:32:46 START feather_ctx
+==== feather / cpu / rerank=on / n=137 ====
+  loaded in 2743 ms, graph=laya.feather.onnx, ort=1.32.0
+  [137/137] 42s
+  SER 58.39% (strict 72.26%)  CER 14.06% (strict 16.20%)  p50 287.67ms  p95 510.66ms  p99 594.5ms  peak RSS 441.1 MB
+  artifacts: D:\coding\che_lm\evals\zhiyi\artifacts\g2pw_changed_feather_ctx
+2026-12-31 13:33:36 END feather_ctx exit=0 50s
+2026-12-31 13:33:36 START mini_cpu
+==== mini / cpu / rerank=on / n=137 ====
+  loaded in 2369 ms, graph=laya.mini.w4.onnx, ort=1.32.0
+  [137/137] 36s
+  SER 70.07% (strict 80.29%)  CER 20.13% (strict 22.63%)  p50 249.7ms  p95 445.26ms  p99 510.71ms  peak RSS 330.9 MB
+  artifacts: D:\coding\che_lm\evals\zhiyi\artifacts\g2pw_changed_mini_cpu
+2026-12-31 13:34:19 END mini_cpu exit=0 43s
+2026-12-31 13:34:19 START flash_cpu
+==== flash / cpu / rerank=on / n=137 ====
+  loaded in 7945 ms, graph=laya.one.next.w8.onnx, ort=1.32.0
+  [137/137] 152s
+  SER 63.50% (strict 77.37%)  CER 15.78% (strict 18.28%)  p50 1078.01ms  p95 1846.97ms  p99 2090.71ms  peak RSS 681.6 MB
+  artifacts: D:\coding\che_lm\evals\zhiyi\artifacts\g2pw_changed_flash_cpu
+2026-12-31 13:37:05 END flash_cpu exit=0 166s
+2026-12-31 13:37:05 START engine_1222
++ D:\coding\che_lm\evals\zhiyi\harness\build\zhiyi_eval_harness.exe --model-dir D:\coding\che_lm\evals\zhiyi\engine\src\models\laya --cases evals\zhiyi\g2pw_changed_cases.json --out D:\coding\che_lm\evals\zhiyi\artifacts\g2pw_changed_engine_1222_cpu\predictions.jsonl --gpu -1 --threads 4 --beam 8
+  SER 63.50% (strict 77.37%)  CER 17.33% (strict 19.71%)  p50 71.55ms  p95 132.47ms  p99 153.42ms  wall 12s  failed 0
+  artifacts: D:\coding\che_lm\evals\zhiyi\artifacts\g2pw_changed_engine_1222_cpu
+2026-12-31 13:37:21 END engine_1222 exit=0 16s
+2026-12-31 13:37:21 START engine_1225
++ D:\coding\che_lm\evals\zhiyi\harness\build\zhiyi_eval_harness.exe --model-dir D:\coding\che_lm\evals\zhiyi\engine\src\models\laya_1225 --cases evals\zhiyi\g2pw_changed_cases.json --out D:\coding\che_lm\evals\zhiyi\artifacts\g2pw_changed_engine_1225_cpu\predictions.jsonl --gpu -1 --threads 4 --beam 8
+  SER 64.96% (strict 78.83%)  CER 17.21% (strict 19.54%)  p50 69.52ms  p95 136.39ms  p99 162.95ms  wall 12s  failed 0
+  artifacts: D:\coding\che_lm\evals\zhiyi\artifacts\g2pw_changed_engine_1225_cpu
+2026-12-31 13:37:39 END engine_1225 exit=0 18s
+2026-12-31 13:37:39 ALL DONE
