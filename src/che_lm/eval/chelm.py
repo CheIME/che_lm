@@ -22,7 +22,9 @@ from che_lm.model import CheLM, EncoderBackbone
 from che_lm.segmenter import PinyinSegmenter
 from che_lm.vocab import Vocab, is_hanzi
 
-CTX_TOKEN_RE = __import__("re").compile(r"[\u4e00-\u9fff\u3400-\u4dbf\U00020000-\U0002ffff]|[A-Za-z]+|[0-9]+|.")
+CTX_TOKEN_RE = __import__("re").compile(
+    r"[\u4e00-\u9fff\u3400-\u4dbf\U00020000-\U0002ffff]|[A-Za-z]+|[0-9]+|."
+)
 
 
 def tokenize_context(text: str) -> list[str]:
@@ -287,6 +289,7 @@ def build_runner(
     *,
     export_dir: Path,
     beam: int = 8,
+    seg_top_k: int = 3,
 ) -> tuple[CheLMRunner, dict]:
     """device: cuda | cpu | npu | igpu。返回 (runner, info)。"""
     ckpt_d: dict[str, Any] = torch.load(ckpt, map_location="cpu", weights_only=True)
@@ -309,7 +312,7 @@ def build_runner(
     else:
         raise ValueError(f"unknown device {device!r}")
 
-    runner = CheLMRunner(ckpt, vocab, ex, beam_size=beam)
+    runner = CheLMRunner(ckpt, vocab, ex, beam_size=beam, seg_top_k=seg_top_k)
     info = {
         "executor": ex.info(),
         "epoch": runner.epoch,

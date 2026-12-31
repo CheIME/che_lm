@@ -15,6 +15,8 @@
     --vocab PATH          默认 data/vocab.json
     --use-context         把 Nova 的 context 当上文（默认无上文，与 Rime / 知意对齐）
     --beam / --seg-top-k  束宽 / 音节切分路径数，默认 8 / 3（cli_ime.py 默认）
+    --seg-file PATH       可选：显式音节切分 JSON（build_chelm_segmentations.py 的产物）
+    --seg-key NAME        与 --seg-file 配合：使用其中哪个切分（rime / ours_top1 / gold）
     --limit N
     --export-dir DIR      OpenVINO 的 ONNX 与编译缓存，默认 exports/eval
 
@@ -27,6 +29,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 import time
 from pathlib import Path
@@ -58,6 +61,15 @@ def main() -> None:
     ap.add_argument("--use-context", action="store_true")
     ap.add_argument("--beam", type=int, default=8)
     ap.add_argument("--seg-top-k", type=int, default=3)
+    ap.add_argument(
+        "--seg-file",
+        type=Path,
+        default=None,
+        help="显式音节切分 JSON（build_chelm_segmentations.py 产物）",
+    )
+    ap.add_argument(
+        "--seg-key", default="rime", help="--seg-file 中使用的切分键：rime / ours_top1 / gold"
+    )
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--export-dir", type=Path, default=ROOT / "exports" / "eval")
     args = ap.parse_args()
@@ -72,6 +84,10 @@ def main() -> None:
     cases, case_meta = load_cases(cases_path)
     if args.limit:
         cases = cases[: args.limit]
+    seg_map: dict[str, list[str]] | None = None
+    if args.seg_file is not None:
+        payload = json.loads(args.seg_file.read_text(encoding="utf-8"))
+        seg_map = {cid: item[args.seg_key] for cid, item in payload["cases"].items()}
 
     for dev in devices:
         out_dir = ARTIFACTS / args.run / dev if args.device == "all" else ARTIFACTS / args.run
@@ -80,7 +96,12 @@ def main() -> None:
         print(f"==== che_lm v1 / {dev} / n={len(cases)} ====", flush=True)
         t0 = time.perf_counter()
         runner, info = build_runner(
-            args.ckpt, args.vocab, dev, export_dir=args.export_dir, beam=args.beam
+            args.ckpt,
+            args.vocab,
+            dev,
+            export_dir=args.export_dir,
+            beam=args.beam,
+            seg_top_k=args.seg_top_k,
         )
         load_ms = (time.perf_counter() - t0) * 1000
         ex_info = info["executor"]
@@ -97,12 +118,14 @@ def main() -> None:
 
         def predict(case: EvalCase, _runner=runner) -> SentenceResult:
             nonlocal skipped_too_long
-            if len(case.syllables) > _runner.cfg.max_py_len:
+            tokens = seg_map.get(case.case_id) if seg_map is not None else None
+            n_syl = len(tokens) if tokens is not None else len(case.syllables)
+            if n_syl > _runner.cfg.max_py_len:
                 skipped_too_long += 1
                 return SentenceResult(
                     case.case_id, case.domain, case.sentence, "", False, "skip_too_long"
                 )
-            raw = case.input_string("contiguous")
+            raw = " ".join(tokens) if tokens is not None else case.input_string("contiguous")
             ctx = case.context if args.use_context else ""
             t = time.perf_counter()
             try:
@@ -141,6 +164,8 @@ def main() -> None:
                 "use_context": args.use_context,
                 "beam": args.beam,
                 "seg_top_k": args.seg_top_k,
+                "seg_file": str(args.seg_file) if args.seg_file is not None else None,
+                "seg_key": args.seg_key if args.seg_file is not None else None,
                 "ckpt": str(args.ckpt),
                 "ckpt_epoch": info.get("epoch"),
                 "limit": args.limit or None,
@@ -160,7 +185,9 @@ def main() -> None:
             f"p50 {lat['p50_ms']}ms  p95 {lat['p95_ms']}ms  p99 {lat['p99_ms']}ms  "
             f"peak RSS {summary['memory']['peak_wset_mb']} MB"
         )
-        print(f"  skipped_too_long(>{runner.cfg.max_py_len} syl): {n_skip}  real failures: {real_fail}")
+        print(
+            f"  skipped_too_long(>{runner.cfg.max_py_len} syl): {n_skip}  real failures: {real_fail}"
+        )
         if real_fail:
             print(f"  failure reasons: {reasons}")
         print(f"  artifacts: {out_dir}", flush=True)
