@@ -1,0 +1,63 @@
+wrote D:\coding\che_lm\evals\chelm\seg\nova_full_segmentations.json (1.82 MB)
+stats: {"n": 5725, "gold_eq_rime": 5652, "gold_eq_ours1": 5596, "gold_in_ours3": 5693, "rime_eq_ours1": 5550}
+rime invalid/preedit-empty: 0; ours_top1 empty: 25
+  [33] 先以土地向中联信托质借未还
+    gold: xian yi tu di xiang zhong lian xin tuo zhi jie wei hai
+    rime: xian yi tu di xiang zhong li an xin tuo zhi jie wei hai
+    ours1:xian yi tu di xiang zhong lian xin tuo zhi jie wei hai
+  [128] 若电影片实际放映票价高于此金额
+    gold: ruo dian ying pian shi ji fang ying piao jia gao yu ci jin e
+    rime: ruo dian ying pian shi ji fang ying piao jia gao yu ci ji ne
+    ours1:ruo dian ying pian shi ji fang ying piao jia gao yu ci ji ne
+  [151] 甲方保证乙方在试销期内享有经销区域的唯一经销权利
+    gold: jia fang bao zheng yi fang zai shi xiao qi nei xiang you jing xiao qu yu de wei yi jing xiao quan li
+    rime: jia fang bao zheng yi fang zai shi xiao qi nei xiang you jing xiao qu yu de wei yi jing xiao qu an li
+    ours1:jia fang bao zheng yi fang zai shi xiao qi nei xiang you jing xiao qu yu de wei yi jing xiao quan li
+  [160] 只得返还其余剩的存额
+    gold: zhi de fan huan qi yu sheng de cun e
+    rime: zhi de fan huan qi yu sheng de cu ne
+    ours1:zhi de fan huan qi yu sheng de cu ne
+  [481] 他十六岁跻身天榜第四
+    gold: ta shi liu sui ji shen tian bang di si
+    rime: ta shi liu sui ji shen ti an bang di si
+    ours1:ta shi liu sui ji shen tian bang di si
+  [511] 开一个不保真的团
+    gold: kai yi ge bu bao zhen de tuan
+    rime: kai yi ge bu bao zhen de tu an
+    ours1:kai yi ge bu bao zhen de tuan
+  [540] 咋地不服奥
+    gold: za di bu fu ao
+    rime: za di bu fu a o
+    ours1:za di bu fu ao
+  [546] 拿牌是个撇子
+    gold: na pai shi ge pie zi
+    rime: na pai shi ge pi e zi
+    ours1:na pai shi ge pie zi
+  [639] 我不想再拉那该死的破盒子了
+    gold: wo bu xiang zai la na gai si de po he zi le
+    rime: wo bu xiang zai lan a gai si de po he zi le
+    ours1:wo bu xiang zai la na gai si de po he zi le
+  [712] 表示卡上可能的最小余额
+    gold: biao shi ka shang ke neng de zui xiao yu e
+    rime: biao shi ka shang ke neng de zui xiao yue
+    ours1:biao shi ka shang ke neng de zui xiao yue
+  [866] 德性似乎始终是在一种有连续性的存在中相对于恶或错误而言的
+    gold: de xing si hu shi zhong shi zai yi zhong you lian xu xing de cun zai zhong xiang dui yu e huo cuo wu er yan de
+    rime: de xing si hu shi zhong shi zai yi zhong you lian xu xing de cun zai zhong xiang dui yue huo cuo wu er yan de
+    ours1:de xing si hu shi zhong shi zai yi zhong you lian xu xing de cun zai zhong xiang dui yue huo cuo wu er yan de
+  [905] 边框有明显凸点
+    gold: bian kuang you ming xian tu dian
+    rime: bian kuang you ming xian tu di an
+    ours1:bian kuang you ming xian tu dian
+  [919] 但和之前仙美的比起来还是差点
+    gold: dan he zhi qian xian mei de bi qi lai hai shi cha dian
+    rime: dan he zhi qian xi an mei de bi qi lai hai shi cha dian
+    ours1:dan he zhi qian xian mei de bi qi lai hai shi cha dian
+  [1032] 三不粘俺拿手
+    gold: san bu zhan an na shou
+    rime: san bu zha nan na shou
+    ours1:san bu zha nan na shou
+  [1076] 小型锅炉从天而降砸穿房顶致孕妇受惊
+    gold: xiao xing guo lu cong tian er jiang za chuan fang ding zhi yun fu shou jing
+    rime: xiao xing guo lu cong tian er jiang za chu an fang ding zhi yun fu shou jing
+    ours1:xiao xing guo lu cong tian er jiang za chuan fang ding zhi yun fu shou jing

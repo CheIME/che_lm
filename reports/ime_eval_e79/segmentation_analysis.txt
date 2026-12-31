@@ -1,0 +1,76 @@
+========================================================================================================================
+0. 分词与金标读音（5,725 句）
+Rime preedit == gold: 5652 / 5725
+our top1 == gold: 5596 / 5725
+our top1 empty (>32 syll): 25
+========================================================================================================================
+1. 各分词 × 上下文（LE32 5,700 句；另给 LE16 5,041 句 CER/SER）
+chelm E79 our top3       n=5700 SER= 46.91% CER= 11.82% strict=48.42/12.14 p50=13.17 p95= 15.62 p99= 16.98 ms fail={}
+chelm E79 our top3 +ctx  n=5700 SER= 41.18% CER=  9.78% strict=42.30/10.01 p50=13.13 p95= 15.51 p99= 16.67 ms fail={}
+chelm E79 our top1       n=5700 SER= 44.04% CER=  8.96% strict=45.65/ 9.28 p50= 4.80 p95=  5.97 p99=  7.03 ms fail={}
+chelm E79 our top1 +ctx  n=5700 SER= 38.18% CER=  7.36% strict=39.40/ 7.59 p50= 4.87 p95=  6.01 p99=  7.12 ms fail={}
+chelm E79 Rime seg       n=5700 SER= 43.35% CER=  8.81% strict=44.96/ 9.13 p50= 4.64 p95=  5.78 p99=  7.29 ms fail={'no_candidates': 1}
+chelm E79 Rime seg +ctx  n=5700 SER= 37.44% CER=  7.23% strict=38.68/ 7.47 p50= 4.71 p95=  5.77 p99=  6.70 ms fail={'no_candidates': 1}
+chelm E79 gold seg       n=5700 SER= 43.04% CER=  8.56% strict=44.67/ 8.88 p50= 4.70 p95=  5.78 p99=  6.62 ms fail={}
+chelm E79 gold seg +ctx  n=5700 SER= 37.11% CER=  6.98% strict=38.35/ 7.21 p50= 4.66 p95=  5.80 p99=  7.09 ms fail={}
+chelm E79 CPU ours3      n=5700 SER= 46.86% CER= 11.85% strict=48.37/12.17 p50=31.25 p95= 36.26 p99= 39.04 ms fail={}
+chelm E79 CPU ours3 +ctx n=5700 SER= 41.21% CER=  9.79% strict=42.33/10.02 p50=30.92 p95= 36.07 p99= 39.03 ms fail={}
+-- LE16 (5,041) --
+chelm E79 our top3         SER= 45.31% CER= 12.90%
+chelm E79 our top3 +ctx    SER= 39.63% CER= 10.55%
+chelm E79 our top1         SER= 42.21% CER=  9.54%
+chelm E79 our top1 +ctx    SER= 36.46% CER=  7.70%
+chelm E79 Rime seg         SER= 41.58% CER=  9.37%
+chelm E79 Rime seg +ctx    SER= 35.77% CER=  7.56%
+chelm E79 gold seg         SER= 41.26% CER=  9.14%
+chelm E79 gold seg +ctx    SER= 35.43% CER=  7.33%
+chelm E79 CPU ours3        SER= 45.27% CER= 12.93%
+chelm E79 CPU ours3 +ctx   SER= 39.65% CER= 10.55%
+========================================================================================================================
+2. 配对比较（LE32 5,700 句）
+ours3              -> ours1             : n=5700 ΔCER=-2.87pp CI95=[-3.11,-2.65] fixed=214 broken=50 changed=1014
+ours3_ctx          -> ours1_ctx         : n=5700 ΔCER=-2.42pp CI95=[-2.64,-2.21] fixed=223 broken=52 changed=905
+ours3              -> rime              : n=5699 ΔCER=-3.04pp CI95=[-3.25,-2.81] fixed=215 broken=12 changed=953
+ours3_ctx          -> rime_ctx          : n=5699 ΔCER=-2.56pp CI95=[-2.77,-2.35] fixed=228 broken=15 changed=855
+ours3              -> gold              : n=5700 ΔCER=-3.27pp CI95=[-3.49,-3.07] fixed=221 broken=0 changed=948
+ours3_ctx          -> gold_ctx          : n=5700 ΔCER=-2.80pp CI95=[-3.00,-2.60] fixed=232 broken=0 changed=837
+ours1              -> rime              : n=5699 ΔCER=-0.17pp CI95=[-0.27,-0.08] fixed=52 broken=13 changed=149
+ours1_ctx          -> rime_ctx          : n=5699 ΔCER=-0.15pp CI95=[-0.25,-0.06] fixed=55 broken=13 changed=149
+ours1              -> gold              : n=5700 ΔCER=-0.40pp CI95=[-0.49,-0.32] fixed=57 broken=0 changed=104
+ours1_ctx          -> gold_ctx          : n=5700 ΔCER=-0.38pp CI95=[-0.46,-0.31] fixed=61 broken=0 changed=104
+rime               -> gold              : n=5699 ΔCER=-0.23pp CI95=[-0.29,-0.17] fixed=18 broken=0 changed=71
+rime_ctx           -> gold_ctx          : n=5699 ΔCER=-0.23pp CI95=[-0.29,-0.17] fixed=19 broken=0 changed=71
+ours3              -> ours3_ctx         : n=5700 ΔCER=-2.05pp CI95=[-2.30,-1.80] fixed=451 broken=124 changed=1443
+ours1              -> ours1_ctx         : n=5700 ΔCER=-1.60pp CI95=[-1.75,-1.45] fixed=427 broken=93 changed=1286
+rime               -> rime_ctx          : n=5699 ΔCER=-1.58pp CI95=[-1.73,-1.43] fixed=432 broken=95 changed=1269
+gold               -> gold_ctx          : n=5700 ΔCER=-1.58pp CI95=[-1.73,-1.43] fixed=436 broken=98 changed=1273
+-- vs Rime+万象（LE32；两边都 ok 的句子）--
+RimeWx             -> ours3             : n=5700 ΔCER=+3.22pp CI95=[+2.86,+3.58] fixed=448 broken=888 changed=2768
+RimeWx             -> ours1             : n=5700 ΔCER=+0.35pp CI95=[+0.07,+0.63] fixed=491 broken=767 changed=2587
+RimeWx             -> rime              : n=5699 ΔCER=+0.18pp CI95=[-0.10,+0.44] fixed=491 broken=728 changed=2529
+RimeWx             -> gold              : n=5700 ΔCER=-0.05pp CI95=[-0.32,+0.22] fixed=509 broken=728 changed=2545
+RimeWx_ctx         -> ours3_ctx         : n=5700 ΔCER=+1.08pp CI95=[+0.72,+1.43] fixed=643 broken=738 changed=2703
+RimeWx_ctx         -> ours1_ctx         : n=5700 ΔCER=-1.34pp CI95=[-1.63,-1.04] fixed=704 broken=628 changed=2548
+RimeWx_ctx         -> rime_ctx          : n=5699 ΔCER=-1.49pp CI95=[-1.77,-1.21] fixed=705 broken=587 changed=2492
+RimeWx_ctx         -> gold_ctx          : n=5700 ΔCER=-1.72pp CI95=[-2.00,-1.43] fixed=724 broken=587 changed=2507
+-- E44 theirs3(ours3) vs E79 --
+E44_ours3          -> E79_ours3         : n=5700 ΔCER=-2.32pp CI95=[-2.60,-2.05] fixed=482 broken=162 changed=2173
+E44_ours3_ctx      -> E79_ours3_ctx     : n=5700 ΔCER=-1.96pp CI95=[-2.21,-1.70] fixed=527 broken=176 changed=2003
+========================================================================================================================
+3. full 5,725 口径（25 句 skip 计入错误）
+ours3        SER= 47.14% CER= 13.20% p50=13.17 p95=15.62 p99=16.98
+ours3_ctx    SER= 41.43% CER= 11.18% p50=13.13 p95=15.51 p99=16.67
+ours1        SER= 44.28% CER= 10.37% p50= 4.80 p95= 5.97 p99= 7.03
+ours1_ctx    SER= 38.45% CER=  8.80% p50= 4.87 p95= 6.01 p99= 7.12
+rime         SER= 43.60% CER= 10.23% p50= 4.64 p95= 5.78 p99= 7.29
+rime_ctx     SER= 37.71% CER=  8.68% p50= 4.71 p95= 5.77 p99= 6.70
+gold         SER= 43.28% CER=  9.98% p50= 4.70 p95= 5.78 p99= 6.62
+gold_ctx     SER= 37.38% CER=  8.43% p50= 4.66 p95= 5.80 p99= 7.09
+rw           SER= 39.32% CER=  8.56% p50=52.70 p95=73.36 p99=83.00
+rw_ctx       SER= 39.63% CER=  8.65% p50=17.13 p95=53.84 p99=66.70
+e44          SER= 52.73% CER= 15.48% p50=14.92 p95=18.28 p99=20.66
+e44_ctx      SER= 47.56% CER= 13.11% p50=15.45 p95=19.96 p99=23.00
+========================================================================================================================
+4. E79 ours3 输出实际使用的切分路径（反推）
+ours3 no ctx: sum_edit=7116 | path!=gold 948 sentences (16.6%), wrong 948, edits 3770 (53.0%) | path==gold edits 3346 | unknown 0
+ours3 +ctx: sum_edit=5883 | path!=gold 836 sentences (14.7%), wrong 836, edits 3118 (53.0%) | path==gold edits 2765 | unknown 0
