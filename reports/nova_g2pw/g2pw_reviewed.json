@@ -1,0 +1,7566 @@
+{
+  "meta": {
+    "reviewer": "pinyin-review (DeepSeek subagent)",
+    "reviewed_at": "2026-12-31T12:47:11+08:00",
+    "n_reviewed": 316,
+    "guideline": "逐句结合词义、固定词与专名判断该字在语境中的标准普通话读音（不计声调，小写，ü 记作 v，一字一音节）；G2PW 与原 pypinyin 均不作真值。异读并存且原音规范可接受时保留原音；原音在语境中明显错误时改为正确读音；G2PW 明显错误不采纳；两家皆错时给出正音；专名/地名读音无法核实者标 uncertain 并暂保留原音。仅改动 diffs 列出的位置，其余位置 original 保持不变。"
+  },
+  "summary": {
+    "keep_original": 178,
+    "accept_g2pw": 127,
+    "mixed": 10,
+    "uncertain": 1,
+    "uncertain_case_ids": [
+      "4055"
+    ]
+  },
+  "cases": {
+    "2": {
+      "verdict": "keep_original",
+      "final": [
+        "yang",
+        "ping",
+        "yi",
+        "yin",
+        "she",
+        "xian",
+        "shou",
+        "hui",
+        "zui",
+        "bei",
+        "ti",
+        "qi",
+        "gong",
+        "su"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "苹 保留 ping，未采纳 G2PW 的 pin。"
+    },
+    "9": {
+      "verdict": "keep_original",
+      "final": [
+        "shan",
+        "xi",
+        "guo",
+        "jia",
+        "ji",
+        "pin",
+        "kun",
+        "xian",
+        "zha",
+        "shui",
+        "xian",
+        "de"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "柞 保留 zha，未采纳 G2PW 的 zuo。"
+    },
+    "13": {
+      "verdict": "keep_original",
+      "final": [
+        "qie",
+        "er",
+        "xi",
+        "ye",
+        "ji",
+        "xu",
+        "zan",
+        "ju",
+        "ji",
+        "fen",
+        "bang",
+        "di",
+        "yi",
+        "de",
+        "bao",
+        "zuo"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "暂 保留 zan，未采纳 G2PW 的 zhan。"
+    },
+    "33": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "xian",
+        "yi",
+        "tu",
+        "di",
+        "xiang",
+        "zhong",
+        "lian",
+        "xin",
+        "tuo",
+        "zhi",
+        "jie",
+        "wei",
+        "huan"
+      ],
+      "changes": [
+        {
+          "index": 12,
+          "char": "还",
+          "original": "hai",
+          "g2pw": "huan",
+          "final": "huan",
+          "reason": "“还”作“归还/返回”义时读 huán"
+        }
+      ],
+      "confidence": "high"
+    },
+    "42": {
+      "verdict": "keep_original",
+      "final": [
+        "gong",
+        "hang",
+        "shang",
+        "ban",
+        "nian",
+        "de",
+        "li",
+        "run",
+        "bi"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "行 保留 hang，未采纳 G2PW 的 xing。"
+    },
+    "66": {
+      "verdict": "keep_original",
+      "final": [
+        "dou",
+        "wang",
+        "le",
+        "di",
+        "di",
+        "shi",
+        "shi",
+        "gei",
+        "cheng",
+        "ke",
+        "bao",
+        "kuo",
+        "zhe",
+        "teng",
+        "zhe",
+        "dai",
+        "lai",
+        "le",
+        "chu",
+        "xing",
+        "de",
+        "bian",
+        "li"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "括 保留 kuo，未采纳 G2PW 的 gua。"
+    },
+    "132": {
+      "verdict": "keep_original",
+      "final": [
+        "ban",
+        "li",
+        "che",
+        "liang",
+        "guo",
+        "hu",
+        "huo",
+        "zhuan",
+        "ji",
+        "shou",
+        "xu",
+        "shi",
+        "gong",
+        "shang",
+        "hang",
+        "zheng",
+        "guan",
+        "li",
+        "bu",
+        "men",
+        "liu",
+        "cun",
+        "yi",
+        "fen"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "行 保留 hang，未采纳 G2PW 的 xing。"
+    },
+    "193": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "wo",
+        "men",
+        "nu",
+        "bu",
+        "ke",
+        "e",
+        "de",
+        "chuan",
+        "xi",
+        "zhe"
+      ],
+      "changes": [
+        {
+          "index": 6,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "198": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "wei",
+        "le",
+        "bi",
+        "mian",
+        "you",
+        "xi",
+        "shi",
+        "jian",
+        "guo",
+        "yu",
+        "chang",
+        "dao",
+        "zhi",
+        "wan",
+        "jia",
+        "pi",
+        "bei"
+      ],
+      "changes": [
+        {
+          "index": 10,
+          "char": "长",
+          "original": "zhang",
+          "g2pw": "chang",
+          "final": "chang",
+          "reason": "“长”表长度/长久，读 cháng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "199": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "xiong",
+        "xing",
+        "qian",
+        "zu",
+        "fu",
+        "jie",
+        "shang",
+        "zhang",
+        "mao"
+      ],
+      "changes": [
+        {
+          "index": 7,
+          "char": "长",
+          "original": "chang",
+          "g2pw": "zhang",
+          "final": "zhang",
+          "reason": "“长”作动词“生长”，读 zhǎng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "203": {
+      "verdict": "keep_original",
+      "final": [
+        "ju",
+        "you",
+        "jiao",
+        "yan",
+        "fu",
+        "he",
+        "liang",
+        "cheng",
+        "bei",
+        "jian",
+        "biao",
+        "de",
+        "you",
+        "dian"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "校 保留 jiao，未采纳 G2PW 的 xiao。"
+    },
+    "232": {
+      "verdict": "keep_original",
+      "final": [
+        "yu",
+        "fang",
+        "gao",
+        "xue",
+        "ya"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "280": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "wo",
+        "fang",
+        "fo",
+        "ting",
+        "dao",
+        "ta",
+        "xin",
+        "nei",
+        "zhi",
+        "sheng"
+      ],
+      "changes": [
+        {
+          "index": 2,
+          "char": "佛",
+          "original": "fu",
+          "g2pw": "fo",
+          "final": "fo",
+          "reason": "“仿佛”的“佛”读 fó"
+        }
+      ],
+      "confidence": "high"
+    },
+    "289": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "wo",
+        "zhe",
+        "zheng",
+        "zhuang",
+        "si",
+        "he",
+        "ta",
+        "qian",
+        "qi",
+        "you",
+        "ji",
+        "fen",
+        "xiang",
+        "si"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "似",
+          "original": "shi",
+          "g2pw": "si",
+          "final": "si",
+          "reason": "“似”作“好像/类似”讲读 sì"
+        }
+      ],
+      "confidence": "high"
+    },
+    "303": {
+      "verdict": "keep_original",
+      "final": [
+        "shi",
+        "shang",
+        "you",
+        "e",
+        "ren",
+        "xu",
+        "di",
+        "fang"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "提 保留 di，未采纳 G2PW 的 ti。"
+    },
+    "311": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "ri",
+        "chang",
+        "shi",
+        "jian",
+        "jian",
+        "chi",
+        "kuai",
+        "bu",
+        "zou",
+        "huo",
+        "man",
+        "pao",
+        "zeng",
+        "jia",
+        "tun",
+        "bu",
+        "ji",
+        "rou",
+        "li",
+        "liang",
+        "ye",
+        "neng",
+        "jiao",
+        "hao",
+        "de",
+        "huan",
+        "jie",
+        "teng",
+        "tong"
+      ],
+      "changes": [
+        {
+          "index": 24,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "326": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "chang",
+        "jing",
+        "cha",
+        "yan",
+        "shi",
+        "neng",
+        "gou",
+        "li",
+        "ji",
+        "qing",
+        "chu",
+        "de",
+        "guan",
+        "cha",
+        "chang",
+        "dao",
+        "nei",
+        "de",
+        "zhuang",
+        "kuang"
+      ],
+      "changes": [
+        {
+          "index": 11,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "340": {
+      "verdict": "keep_original",
+      "final": [
+        "bu",
+        "yao",
+        "mang",
+        "mu",
+        "deng",
+        "dai",
+        "xue",
+        "guan",
+        "liu",
+        "zi",
+        "yu"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "343": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "bo",
+        "zi",
+        "shang",
+        "qi",
+        "de",
+        "dou",
+        "dou",
+        "ru",
+        "guo",
+        "chang",
+        "shi",
+        "jian",
+        "bu",
+        "xiao",
+        "tui"
+      ],
+      "changes": [
+        {
+          "index": 9,
+          "char": "长",
+          "original": "zhang",
+          "g2pw": "chang",
+          "final": "chang",
+          "reason": "“长”表长度/长久，读 cháng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "347": {
+      "verdict": "keep_original",
+      "final": [
+        "you",
+        "yu",
+        "ning",
+        "xue",
+        "yin",
+        "zi",
+        "de",
+        "xiao",
+        "hao",
+        "he",
+        "ji",
+        "fa",
+        "xing",
+        "xian",
+        "rong",
+        "dao",
+        "zhi",
+        "yan",
+        "zhong",
+        "chu",
+        "xie"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "360": {
+      "verdict": "keep_original",
+      "final": [
+        "gu",
+        "jiao",
+        "mo",
+        "su",
+        "xing",
+        "jing",
+        "de",
+        "xiao",
+        "guo",
+        "shi",
+        "zan",
+        "shi",
+        "de"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "暂 保留 zan，未采纳 G2PW 的 zhan。"
+    },
+    "370": {
+      "verdict": "keep_original",
+      "final": [
+        "dao",
+        "zhi",
+        "hui",
+        "xi",
+        "bi",
+        "ti",
+        "dai",
+        "xue"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "374": {
+      "verdict": "keep_original",
+      "final": [
+        "ni",
+        "men",
+        "zan",
+        "hao",
+        "qian",
+        "le",
+        "ma"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "攒 保留 zan，未采纳 G2PW 的 cuan。"
+    },
+    "386": {
+      "verdict": "keep_original",
+      "final": [
+        "ni",
+        "zhi",
+        "dao",
+        "chao",
+        "shan",
+        "zhe",
+        "ge",
+        "di",
+        "fang",
+        "me"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "么 保留 me，未采纳 G2PW 的 ma。"
+    },
+    "463": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "fen",
+        "hen",
+        "de",
+        "deng",
+        "zhe",
+        "na",
+        "nan",
+        "gong",
+        "xuan"
+      ],
+      "changes": [
+        {
+          "index": 2,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "488": {
+      "verdict": "keep_original",
+      "final": [
+        "dang",
+        "zhen",
+        "neng",
+        "yu",
+        "na",
+        "xie",
+        "tian",
+        "jiao",
+        "zheng",
+        "feng",
+        "me"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "么 保留 me，未采纳 G2PW 的 ma。"
+    },
+    "525": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "xiang",
+        "wo",
+        "zhe",
+        "yue",
+        "guang",
+        "zu",
+        "wo",
+        "dei",
+        "pian",
+        "dian",
+        "qian",
+        "ne",
+        "ya"
+      ],
+      "changes": [
+        {
+          "index": 7,
+          "char": "得",
+          "original": "de",
+          "g2pw": "dei",
+          "final": "dei",
+          "reason": "“得”作“必须/只好”讲读 děi"
+        }
+      ],
+      "confidence": "high"
+    },
+    "540": {
+      "verdict": "mixed",
+      "final": [
+        "za",
+        "de",
+        "bu",
+        "fu",
+        "ao"
+      ],
+      "changes": [
+        {
+          "index": 1,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "566": {
+      "verdict": "keep_original",
+      "final": [
+        "zhe",
+        "me",
+        "hao",
+        "de",
+        "ying",
+        "pian",
+        "zhi",
+        "dao",
+        "shi",
+        "shui",
+        "zhi",
+        "dao",
+        "de",
+        "ma"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "575": {
+      "verdict": "keep_original",
+      "final": [
+        "ni",
+        "mei",
+        "gan",
+        "jue",
+        "me"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "么 保留 me，未采纳 G2PW 的 ma。"
+    },
+    "587": {
+      "verdict": "keep_original",
+      "final": [
+        "shui",
+        "bu",
+        "zhi",
+        "dao",
+        "ta",
+        "shi",
+        "ri",
+        "ben",
+        "zhu",
+        "ming",
+        "de",
+        "dong",
+        "hua",
+        "dao",
+        "yan"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "591": {
+      "verdict": "keep_original",
+      "final": [
+        "zhi",
+        "dao",
+        "bian",
+        "ju",
+        "shi",
+        "shui",
+        "ma"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "598": {
+      "verdict": "keep_original",
+      "final": [
+        "zhi",
+        "dao",
+        "ying",
+        "pian",
+        "bian",
+        "ju",
+        "shi",
+        "shui",
+        "ma"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "603": {
+      "verdict": "keep_original",
+      "final": [
+        "hai",
+        "you",
+        "shui",
+        "wo",
+        "ye",
+        "bu",
+        "zhi",
+        "dao",
+        "le"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "604": {
+      "verdict": "keep_original",
+      "final": [
+        "zai",
+        "wo",
+        "xin",
+        "zhong",
+        "yong",
+        "yuan",
+        "hai",
+        "shi",
+        "na",
+        "ge",
+        "xing",
+        "zai"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "仔 保留 zai，未采纳 G2PW 的 zi。"
+    },
+    "622": {
+      "verdict": "keep_original",
+      "final": [
+        "zhe",
+        "zhang",
+        "zhuan",
+        "ji",
+        "de",
+        "zhi",
+        "zuo",
+        "ren",
+        "shi",
+        "shui",
+        "a"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "665": {
+      "verdict": "keep_original",
+      "final": [
+        "sai",
+        "lin",
+        "na",
+        "xian",
+        "zai",
+        "mei",
+        "shi",
+        "le",
+        "ba"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "塞 保留 sai，未采纳 G2PW 的 se。"
+    },
+    "710": {
+      "verdict": "keep_original",
+      "final": [
+        "xian",
+        "diao",
+        "yong",
+        "shua",
+        "guo",
+        "han",
+        "shu"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "调 保留 diao，未采纳 G2PW 的 tiao。"
+    },
+    "764": {
+      "verdict": "keep_original",
+      "final": [
+        "you",
+        "mei",
+        "you",
+        "shen",
+        "me",
+        "cheng",
+        "shu",
+        "de",
+        "si",
+        "xiang",
+        "xiang",
+        "fa"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "熟 保留 shu，未采纳 G2PW 的 shou。"
+    },
+    "770": {
+      "verdict": "keep_original",
+      "final": [
+        "zi",
+        "ji",
+        "gei",
+        "zi",
+        "ji",
+        "qian",
+        "fa",
+        "bei"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "呗 保留 bei，未采纳 G2PW 的 bai。"
+    },
+    "805": {
+      "verdict": "keep_original",
+      "final": [
+        "gong",
+        "zhan",
+        "tie",
+        "liang",
+        "ci"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "粘 保留 zhan，未采纳 G2PW 的 nian。"
+    },
+    "806": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "yi",
+        "ban",
+        "kan",
+        "xiang",
+        "mu",
+        "de",
+        "jian",
+        "rong",
+        "xing",
+        "xu",
+        "qiu"
+      ],
+      "changes": [
+        {
+          "index": 5,
+          "char": "的",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "结构助词“的”读 de"
+        }
+      ],
+      "confidence": "high"
+    },
+    "826": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "lun",
+        "shu",
+        "le",
+        "jie",
+        "he",
+        "zhong",
+        "guo",
+        "cheng",
+        "shi",
+        "shi",
+        "ji",
+        "qing",
+        "kuang"
+      ],
+      "changes": [
+        {
+          "index": 2,
+          "char": "了",
+          "original": "liao",
+          "g2pw": "le",
+          "final": "le",
+          "reason": "助词“了”读 le"
+        }
+      ],
+      "confidence": "high"
+    },
+    "847": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "zai",
+        "xing",
+        "wei",
+        "ren",
+        "wu",
+        "fa",
+        "ren",
+        "shi",
+        "dao",
+        "qie",
+        "dui",
+        "xiang",
+        "de",
+        "te",
+        "shu",
+        "jia",
+        "zhi",
+        "shi"
+      ],
+      "changes": [
+        {
+          "index": 1,
+          "char": "行",
+          "original": "hang",
+          "g2pw": "xing",
+          "final": "xing",
+          "reason": "“行为人”的“行”读 xíng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "894": {
+      "verdict": "keep_original",
+      "final": [
+        "jiu",
+        "suan",
+        "dai",
+        "le",
+        "bao",
+        "hu",
+        "tao",
+        "ye",
+        "bi",
+        "wo",
+        "de",
+        "shou",
+        "ji",
+        "bao",
+        "hao",
+        "duo"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "薄 保留 bao，未采纳 G2PW 的 bo。"
+    },
+    "902": {
+      "verdict": "keep_original",
+      "final": [
+        "zhi",
+        "neng",
+        "yong",
+        "wo",
+        "hua",
+        "wei",
+        "shou",
+        "ji",
+        "chong",
+        "dian",
+        "qi",
+        "gei",
+        "zan",
+        "shi",
+        "chong",
+        "dian"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "暂 保留 zan，未采纳 G2PW 的 zhan。"
+    },
+    "933": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "jie",
+        "guo",
+        "hai",
+        "dei",
+        "cou",
+        "dan",
+        "mian",
+        "you"
+      ],
+      "changes": [
+        {
+          "index": 3,
+          "char": "得",
+          "original": "de",
+          "g2pw": "dei",
+          "final": "dei",
+          "reason": "“得”作“必须/只好”讲读 děi"
+        }
+      ],
+      "confidence": "high"
+    },
+    "942": {
+      "verdict": "keep_original",
+      "final": [
+        "rou",
+        "duo",
+        "bing",
+        "bao",
+        "kou",
+        "wei",
+        "hao"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "薄 保留 bao，未采纳 G2PW 的 bo。"
+    },
+    "966": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "song",
+        "can",
+        "shi",
+        "jian",
+        "man",
+        "de",
+        "bu",
+        "de",
+        "liao"
+      ],
+      "changes": [
+        {
+          "index": 8,
+          "char": "了",
+          "original": "le",
+          "g2pw": "liao",
+          "final": "liao",
+          "reason": "“慢得不得了”的“了”读 liǎo"
+        }
+      ],
+      "confidence": "high",
+      "note": "“慢得不得了”的“了”读 liǎo（不得了 = bùdéliǎo），采纳 G2PW。"
+    },
+    "996": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "wo",
+        "bu",
+        "gei",
+        "ke",
+        "fu",
+        "da",
+        "dian",
+        "hua",
+        "ni",
+        "men",
+        "jiu",
+        "bu",
+        "tong",
+        "zhi",
+        "le"
+      ],
+      "changes": [
+        {
+          "index": 14,
+          "char": "了",
+          "original": "liao",
+          "g2pw": "le",
+          "final": "le",
+          "reason": "助词“了”读 le"
+        }
+      ],
+      "confidence": "high"
+    },
+    "999": {
+      "verdict": "keep_original",
+      "final": [
+        "shi",
+        "shui",
+        "song",
+        "ni",
+        "lai",
+        "dao",
+        "wo",
+        "shen",
+        "bian"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "1019": {
+      "verdict": "keep_original",
+      "final": [
+        "zhao",
+        "pian",
+        "zhong",
+        "na",
+        "wei",
+        "xing",
+        "yun",
+        "de",
+        "nan",
+        "shi",
+        "shi",
+        "shui",
+        "ya"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "1032": {
+      "verdict": "keep_original",
+      "final": [
+        "san",
+        "bu",
+        "zhan",
+        "an",
+        "na",
+        "shou"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "粘 保留 zhan，未采纳 G2PW 的 nian。"
+    },
+    "1061": {
+      "verdict": "keep_original",
+      "final": [
+        "shi",
+        "shang",
+        "chao",
+        "bao",
+        "yin",
+        "yue",
+        "bo",
+        "fang",
+        "qi"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "薄 保留 bao，未采纳 G2PW 的 bo。"
+    },
+    "1070": {
+      "verdict": "keep_original",
+      "final": [
+        "xin",
+        "lang",
+        "le",
+        "ju",
+        "cheng",
+        "pin",
+        "lou",
+        "shi",
+        "bian",
+        "ji",
+        "ji",
+        "zhe"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "聘 保留 pin，未采纳 G2PW 的 ping。"
+    },
+    "1092": {
+      "verdict": "keep_original",
+      "final": [
+        "zhao",
+        "hang",
+        "ji",
+        "jin",
+        "zhi",
+        "neng",
+        "ding",
+        "tou",
+        "you",
+        "te",
+        "se"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "行 保留 hang，未采纳 G2PW 的 xing。"
+    },
+    "1111": {
+      "verdict": "keep_original",
+      "final": [
+        "shi",
+        "shang",
+        "de",
+        "chao",
+        "bao",
+        "guang",
+        "jiao",
+        "ka",
+        "pian",
+        "ji"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "薄 保留 bao，未采纳 G2PW 的 bo。"
+    },
+    "1125": {
+      "verdict": "keep_original",
+      "final": [
+        "shi",
+        "fang",
+        "chu",
+        "da",
+        "liang",
+        "jia",
+        "zhuang",
+        "xian",
+        "ji",
+        "su",
+        "jin",
+        "ru",
+        "xue",
+        "ye"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "1131": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "ren",
+        "gong",
+        "liu",
+        "chan",
+        "hou",
+        "yi",
+        "ge",
+        "yue",
+        "dai",
+        "fu"
+      ],
+      "changes": [
+        {
+          "index": 8,
+          "char": "大",
+          "original": "da",
+          "g2pw": "dai",
+          "final": "dai",
+          "reason": "“大夫”指医生时读 dài"
+        }
+      ],
+      "confidence": "high"
+    },
+    "1148": {
+      "verdict": "keep_original",
+      "final": [
+        "ji",
+        "shi",
+        "hai",
+        "shi",
+        "xu",
+        "yao",
+        "zai",
+        "yi",
+        "sheng",
+        "zhi",
+        "dao",
+        "xia",
+        "ji",
+        "shi",
+        "kong",
+        "zhi",
+        "xue",
+        "tang"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "1150": {
+      "verdict": "keep_original",
+      "final": [
+        "mei",
+        "tian",
+        "yong",
+        "dian",
+        "fu",
+        "xiao",
+        "du",
+        "jiu",
+        "mei",
+        "shi",
+        "le"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "了 保留 le，未采纳 G2PW 的 liao。"
+    },
+    "1156": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "jing",
+        "zhui",
+        "bing",
+        "mei",
+        "you",
+        "te",
+        "xiao",
+        "yao",
+        "wu"
+      ],
+      "changes": [
+        {
+          "index": 1,
+          "char": "椎",
+          "original": "chui",
+          "g2pw": "zhui",
+          "final": "zhui",
+          "reason": "“颈椎”的“椎”读 zhuī"
+        }
+      ],
+      "confidence": "high"
+    },
+    "1268": {
+      "verdict": "keep_original",
+      "final": [
+        "di",
+        "lu",
+        "chu",
+        "yi",
+        "jie",
+        "jian",
+        "jian"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "露 保留 lu，未采纳 G2PW 的 lou。"
+    },
+    "1277": {
+      "verdict": "keep_original",
+      "final": [
+        "er",
+        "qie",
+        "shen",
+        "jian",
+        "lu",
+        "lin",
+        "dao",
+        "shang"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "绿 保留 lu，未采纳 G2PW 的 lv。"
+    },
+    "1283": {
+      "verdict": "keep_original",
+      "final": [
+        "wo",
+        "men",
+        "zhe",
+        "xie",
+        "ke",
+        "lian",
+        "chong",
+        "men",
+        "jiu",
+        "you",
+        "ke",
+        "neng",
+        "fa",
+        "xian",
+        "shi",
+        "qing",
+        "de",
+        "zhen",
+        "xiang"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "怜 保留 lian，未采纳 G2PW 的 ling。"
+    },
+    "1297": {
+      "verdict": "keep_original",
+      "final": [
+        "ming",
+        "ling",
+        "shi",
+        "cong",
+        "dao",
+        "yuan",
+        "shuai",
+        "fu",
+        "chuan",
+        "huan",
+        "lai",
+        "yin",
+        "ha",
+        "te"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "从 保留 cong，未采纳 G2PW 的 zong。"
+    },
+    "1301": {
+      "verdict": "keep_original",
+      "final": [
+        "na",
+        "yi",
+        "fu",
+        "bai",
+        "chi",
+        "de",
+        "mu",
+        "yang",
+        "xia",
+        "shi",
+        "fou",
+        "yin",
+        "cang",
+        "zhe",
+        "zhi",
+        "xing"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "模 保留 mu，未采纳 G2PW 的 mo。"
+    },
+    "1321": {
+      "verdict": "keep_original",
+      "final": [
+        "zan",
+        "wei",
+        "dui",
+        "nai",
+        "fen",
+        "jin",
+        "xing",
+        "xia",
+        "jia",
+        "chu",
+        "li"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "暂 保留 zan，未采纳 G2PW 的 zhan。"
+    },
+    "1332": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "dui",
+        "ren",
+        "ti",
+        "dou",
+        "hui",
+        "chan",
+        "sheng",
+        "fei",
+        "chang",
+        "da",
+        "de",
+        "ying",
+        "xiang"
+      ],
+      "changes": [
+        {
+          "index": 3,
+          "char": "都",
+          "original": "du",
+          "g2pw": "dou",
+          "final": "dou",
+          "reason": "副词“都”读 dōu"
+        }
+      ],
+      "confidence": "high"
+    },
+    "1334": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "bi",
+        "ru",
+        "ni",
+        "shang",
+        "wang",
+        "de",
+        "shi",
+        "jian",
+        "chang",
+        "le"
+      ],
+      "changes": [
+        {
+          "index": 8,
+          "char": "长",
+          "original": "zhang",
+          "g2pw": "chang",
+          "final": "chang",
+          "reason": "“长”表长度/长久，读 cháng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "1360": {
+      "verdict": "keep_original",
+      "final": [
+        "you",
+        "bao",
+        "liao",
+        "shuo",
+        "zhang",
+        "yi",
+        "shan",
+        "shi",
+        "yin",
+        "wei",
+        "bei",
+        "mou",
+        "ping",
+        "tai",
+        "pai",
+        "dao",
+        "lian",
+        "qing",
+        "you",
+        "bu",
+        "xiang",
+        "bao",
+        "guang"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "曝 保留 bao，未采纳 G2PW 的 pu。"
+    },
+    "1365": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "zhi",
+        "bu",
+        "zu",
+        "zhi",
+        "wei",
+        "re",
+        "dian",
+        "zhong",
+        "zheng",
+        "zhi",
+        "gong",
+        "yang",
+        "chang",
+        "gui",
+        "juan",
+        "kuan"
+      ],
+      "changes": [
+        {
+          "index": 12,
+          "char": "长",
+          "original": "zhang",
+          "g2pw": "chang",
+          "final": "chang",
+          "reason": "人名“杨长贵”中“长贵”按常见人名读法读 Chángguì"
+        }
+      ],
+      "confidence": "medium",
+      "note": "人名“杨长贵”中“长贵”按常见人名读法读 Chángguì（如“王长贵”），采纳 G2PW 的 chang；未能查得本人读音，置信度中。"
+    },
+    "1377": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "huan",
+        "niang",
+        "jia",
+        "liu",
+        "nian"
+      ],
+      "changes": [
+        {
+          "index": 0,
+          "char": "还",
+          "original": "hai",
+          "g2pw": "huan",
+          "final": "huan",
+          "reason": "“还”作“归还/返回”义时读 huán"
+        }
+      ],
+      "confidence": "high"
+    },
+    "1391": {
+      "verdict": "keep_original",
+      "final": [
+        "jia",
+        "ting",
+        "zhu",
+        "fu",
+        "ye",
+        "hui",
+        "li",
+        "huan",
+        "fei",
+        "ai"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "癌 保留 ai，未采纳 G2PW 的 yan。"
+    },
+    "1398": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "liang",
+        "nong",
+        "zu",
+        "zhi",
+        "man",
+        "yi",
+        "de",
+        "zhu",
+        "yi",
+        "dao"
+      ],
+      "changes": [
+        {
+          "index": 6,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "1409": {
+      "verdict": "keep_original",
+      "final": [
+        "suo",
+        "yi",
+        "dong",
+        "dang",
+        "xue",
+        "mai"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "1411": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "you",
+        "bai",
+        "dian",
+        "cang",
+        "shuang",
+        "sha",
+        "bu",
+        "tian",
+        "diao"
+      ],
+      "changes": [
+        {
+          "index": 6,
+          "char": "卜",
+          "original": "bo",
+          "g2pw": "bu",
+          "final": "bu",
+          "reason": "姓氏“卜”/“吉卜力”的“卜”读 bǔ"
+        }
+      ],
+      "confidence": "high"
+    },
+    "1448": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "mai",
+        "er",
+        "si",
+        "shen",
+        "zhuo",
+        "te",
+        "xiao",
+        "ban",
+        "bian",
+        "fu",
+        "xia",
+        "zhuang",
+        "cuo",
+        "bai",
+        "yi",
+        "xi",
+        "lie",
+        "fan",
+        "zui",
+        "qi",
+        "tu"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "着",
+          "original": "zhe",
+          "g2pw": "zhuo",
+          "final": "zhuo",
+          "reason": "“身着”的“着”读 zhuó"
+        }
+      ],
+      "confidence": "high"
+    },
+    "1461": {
+      "verdict": "keep_original",
+      "final": [
+        "lian",
+        "shang",
+        "lu",
+        "chu",
+        "man",
+        "yi",
+        "de",
+        "wei",
+        "xiao"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "露 保留 lu，未采纳 G2PW 的 lou。"
+    },
+    "1469": {
+      "verdict": "keep_original",
+      "final": [
+        "bing",
+        "zai",
+        "bo",
+        "wei",
+        "zhou",
+        "bian",
+        "bu",
+        "she",
+        "bian",
+        "xie",
+        "shi",
+        "fan",
+        "wa",
+        "ren",
+        "sheng",
+        "na",
+        "he",
+        "hai",
+        "shang",
+        "an",
+        "quan",
+        "jing",
+        "jie",
+        "wei",
+        "lan"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "携 保留 xie，未采纳 G2PW 的 xi。"
+    },
+    "1470": {
+      "verdict": "keep_original",
+      "final": [
+        "xia",
+        "dong",
+        "zheng",
+        "chu",
+        "yi",
+        "yuan",
+        "de",
+        "yong",
+        "xue",
+        "gao",
+        "feng",
+        "qi"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "1486": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "ji",
+        "zhe",
+        "cong",
+        "chong",
+        "qing",
+        "tie",
+        "lu",
+        "gong",
+        "an",
+        "chu",
+        "liao",
+        "jie",
+        "dao"
+      ],
+      "changes": [
+        {
+          "index": 3,
+          "char": "重",
+          "original": "zhong",
+          "g2pw": "chong",
+          "final": "chong",
+          "reason": "表示重复、多或再次，读 chóng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "1542": {
+      "verdict": "keep_original",
+      "final": [
+        "gen",
+        "ju",
+        "qi",
+        "wei",
+        "fa",
+        "de",
+        "qing",
+        "kuang",
+        "he",
+        "wei",
+        "sui",
+        "shen",
+        "xie",
+        "dai",
+        "jia",
+        "shi",
+        "zheng",
+        "yi",
+        "bing",
+        "yu",
+        "yi",
+        "chu",
+        "fa"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "携 保留 xie，未采纳 G2PW 的 xi。"
+    },
+    "1553": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "re",
+        "qi",
+        "qiu",
+        "li",
+        "de",
+        "nv",
+        "cheng",
+        "ke",
+        "xing",
+        "yun",
+        "de",
+        "tiao",
+        "dao",
+        "di",
+        "shang"
+      ],
+      "changes": [
+        {
+          "index": 10,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "1584": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "fan",
+        "shi",
+        "yong",
+        "dian",
+        "zi",
+        "hua",
+        "qi",
+        "huo",
+        "jiao",
+        "yi",
+        "wei",
+        "tuo",
+        "zhi",
+        "ling",
+        "de",
+        "que",
+        "ren",
+        "yi",
+        "dian",
+        "nao",
+        "ji",
+        "lu",
+        "zi",
+        "liao",
+        "wei",
+        "zhun"
+      ],
+      "changes": [
+        {
+          "index": 14,
+          "char": "的",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "结构助词“的”读 de"
+        }
+      ],
+      "confidence": "high"
+    },
+    "1585": {
+      "verdict": "keep_original",
+      "final": [
+        "ye",
+        "ke",
+        "neng",
+        "zao",
+        "dao",
+        "bu",
+        "shu",
+        "xi",
+        "zhong",
+        "guo",
+        "shi",
+        "chang",
+        "de",
+        "xi",
+        "fang",
+        "chu",
+        "ban",
+        "she",
+        "de",
+        "fan",
+        "dui"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "熟 保留 shu，未采纳 G2PW 的 shou。"
+    },
+    "1603": {
+      "verdict": "keep_original",
+      "final": [
+        "chu",
+        "rang",
+        "ren",
+        "you",
+        "quan",
+        "ti",
+        "qing",
+        "xiang",
+        "guan",
+        "zhi",
+        "neng",
+        "bu",
+        "men",
+        "zan",
+        "ting",
+        "shou",
+        "rang",
+        "ren",
+        "ban",
+        "li",
+        "xin",
+        "de",
+        "you",
+        "guan",
+        "guang",
+        "gao",
+        "fang",
+        "mian",
+        "shou",
+        "xu"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "暂 保留 zan，未采纳 G2PW 的 zhan。"
+    },
+    "1658": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "er",
+        "qie",
+        "hai",
+        "you",
+        "ge",
+        "chuan",
+        "zhe",
+        "guo",
+        "xi",
+        "wa",
+        "bang",
+        "shuang",
+        "ma",
+        "wei",
+        "de",
+        "mei",
+        "shao",
+        "nv",
+        "chu",
+        "xian"
+      ],
+      "changes": [
+        {
+          "index": 13,
+          "char": "尾",
+          "original": "yi",
+          "g2pw": "wei",
+          "final": "wei",
+          "reason": "“马尾”的“尾”读 wěi"
+        }
+      ],
+      "confidence": "high"
+    },
+    "1672": {
+      "verdict": "keep_original",
+      "final": [
+        "ben",
+        "pin",
+        "ke",
+        "yin",
+        "qi",
+        "xue",
+        "jiang",
+        "zhong",
+        "kui",
+        "ni",
+        "ding",
+        "nong",
+        "du",
+        "de",
+        "jiang",
+        "di"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "1678": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "fang",
+        "fo",
+        "you",
+        "shi",
+        "ti",
+        "qi",
+        "bi",
+        "lai",
+        "de",
+        "shi",
+        "hou",
+        "tian",
+        "chu",
+        "lai",
+        "de"
+      ],
+      "changes": [
+        {
+          "index": 1,
+          "char": "佛",
+          "original": "fu",
+          "g2pw": "fo",
+          "final": "fo",
+          "reason": "“仿佛”的“佛”读 fó"
+        }
+      ],
+      "confidence": "high"
+    },
+    "1704": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "you",
+        "hui",
+        "wei",
+        "ban",
+        "de",
+        "za",
+        "le",
+        "za",
+        "zui"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "1707": {
+      "verdict": "keep_original",
+      "final": [
+        "zai",
+        "bei",
+        "shi",
+        "kong",
+        "ji",
+        "xie",
+        "mo",
+        "ca",
+        "de",
+        "xian",
+        "xue",
+        "zhi",
+        "liu",
+        "shi",
+        "yi",
+        "lian",
+        "wu",
+        "wei"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "1723": {
+      "verdict": "keep_original",
+      "final": [
+        "zong",
+        "suan",
+        "zai",
+        "mei",
+        "xiao",
+        "chao",
+        "de",
+        "qing",
+        "kuang",
+        "xia",
+        "lv",
+        "shun",
+        "le"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "捋 保留 lv，未采纳 G2PW 的 le。"
+    },
+    "1732": {
+      "verdict": "keep_original",
+      "final": [
+        "bu",
+        "ye",
+        "yu",
+        "qi",
+        "han",
+        "liang",
+        "ling",
+        "wo",
+        "yi",
+        "zheng"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "怔 保留 zheng，未采纳 G2PW 的 leng。"
+    },
+    "1736": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "yan",
+        "qian",
+        "xiao",
+        "zai",
+        "ci",
+        "gong",
+        "zhu",
+        "ge",
+        "wei",
+        "xin",
+        "nian",
+        "fu",
+        "shou",
+        "mian",
+        "chang"
+      ],
+      "changes": [
+        {
+          "index": 14,
+          "char": "长",
+          "original": "zhang",
+          "g2pw": "chang",
+          "final": "chang",
+          "reason": "“长”表长度/长久，读 cháng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "1761": {
+      "verdict": "keep_original",
+      "final": [
+        "jia",
+        "xiao",
+        "zuo",
+        "lv",
+        "ji",
+        "ding",
+        "xi",
+        "ji",
+        "ying",
+        "yong",
+        "fu",
+        "dai",
+        "de",
+        "guan",
+        "xi",
+        "qi",
+        "jiang",
+        "yao",
+        "wu",
+        "song",
+        "ru",
+        "yin",
+        "dao"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "唑 保留 zuo，未采纳 G2PW 的 shi。"
+    },
+    "1774": {
+      "verdict": "keep_original",
+      "final": [
+        "chang",
+        "jian",
+        "de",
+        "qing",
+        "kuang",
+        "you",
+        "gao",
+        "jia",
+        "xue",
+        "zheng"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "1785": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "neng",
+        "gou",
+        "hen",
+        "hao",
+        "de",
+        "huan",
+        "jie",
+        "teng",
+        "tong"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "1788": {
+      "verdict": "keep_original",
+      "final": [
+        "yi",
+        "ji",
+        "pin",
+        "xue",
+        "jian",
+        "shang",
+        "shu",
+        "zheng",
+        "hou",
+        "zhe"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "1796": {
+      "verdict": "keep_original",
+      "final": [
+        "ju",
+        "bu",
+        "jin",
+        "zi",
+        "mi",
+        "lan",
+        "de",
+        "xian",
+        "ji",
+        "yu",
+        "peng",
+        "suan",
+        "rong",
+        "ye",
+        "huo",
+        "yi",
+        "sha",
+        "a",
+        "ding",
+        "rong",
+        "ye",
+        "shi",
+        "fu"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "吖 保留 a，未采纳 G2PW 的 ya。"
+    },
+    "1807": {
+      "verdict": "keep_original",
+      "final": [
+        "ke",
+        "neng",
+        "hui",
+        "chu",
+        "xian",
+        "xue",
+        "ya",
+        "guo",
+        "di",
+        "shi",
+        "ren",
+        "ti",
+        "chan",
+        "sheng",
+        "bu",
+        "shi"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "1850": {
+      "verdict": "keep_original",
+      "final": [
+        "yi",
+        "xian",
+        "zhu",
+        "chi",
+        "ren",
+        "nian",
+        "xin",
+        "bao",
+        "guang"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "曝 保留 bao，未采纳 G2PW 的 pu。"
+    },
+    "1904": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "zi",
+        "ji",
+        "hou",
+        "long",
+        "si",
+        "bei",
+        "yu",
+        "gu",
+        "ka",
+        "zhu"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "似",
+          "original": "shi",
+          "g2pw": "si",
+          "final": "si",
+          "reason": "“似”作“好像/类似”讲读 sì"
+        }
+      ],
+      "confidence": "high"
+    },
+    "1942": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "xing",
+        "qi",
+        "ji",
+        "dou",
+        "dei"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "得",
+          "original": "de",
+          "g2pw": "dei",
+          "final": "dei",
+          "reason": "“得”作“必须/只好”讲读 děi"
+        }
+      ],
+      "confidence": "high"
+    },
+    "1947": {
+      "verdict": "keep_original",
+      "final": [
+        "zhe",
+        "me",
+        "piao",
+        "yi",
+        "de",
+        "nv",
+        "zhi",
+        "shi",
+        "shui"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "1974": {
+      "verdict": "keep_original",
+      "final": [
+        "guo",
+        "qing",
+        "hui",
+        "da",
+        "zhou",
+        "shua",
+        "mei"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "没 保留 mei，未采纳 G2PW 的 mo。"
+    },
+    "1978": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "mei",
+        "zhi",
+        "bu",
+        "shi",
+        "jun",
+        "xun",
+        "jiu",
+        "ke",
+        "yi",
+        "liu",
+        "chang",
+        "le",
+        "ma",
+        "hou"
+      ],
+      "changes": [
+        {
+          "index": 10,
+          "char": "长",
+          "original": "zhang",
+          "g2pw": "chang",
+          "final": "chang",
+          "reason": "“长”表长度/长久，读 cháng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "1986": {
+      "verdict": "keep_original",
+      "final": [
+        "shi",
+        "shui",
+        "mei",
+        "dan",
+        "liang",
+        "wan"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "1998": {
+      "verdict": "keep_original",
+      "final": [
+        "ni",
+        "zhi",
+        "dao",
+        "dao",
+        "yan",
+        "shi",
+        "shui",
+        "ma"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "2007": {
+      "verdict": "keep_original",
+      "final": [
+        "wo",
+        "men",
+        "dui",
+        "ta",
+        "dou",
+        "hen",
+        "shu",
+        "xi"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "熟 保留 shu，未采纳 G2PW 的 shou。"
+    },
+    "2016": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "shi",
+        "zhang",
+        "bo",
+        "zhi",
+        "ba"
+      ],
+      "changes": [
+        {
+          "index": 2,
+          "char": "柏",
+          "original": "bai",
+          "g2pw": "bo",
+          "final": "bo",
+          "reason": "“张柏芝”普通话拼写为 Zhāng Bózhī（英文维基百科人物框 p 值，引新浪资料），读 bó"
+        }
+      ],
+      "confidence": "medium",
+      "note": "人名“张柏芝”普通话拼写为 Zhāng Bózhī（英文维基百科人物信息框 p 值，引新浪资料），故“柏”读 bó，采纳 G2PW；原 pypinyin 的 bai 系默认音。"
+    },
+    "2025": {
+      "verdict": "keep_original",
+      "final": [
+        "hai",
+        "ji",
+        "de",
+        "nv",
+        "zhu",
+        "shi",
+        "shui",
+        "yan",
+        "de",
+        "ma"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "2034": {
+      "verdict": "keep_original",
+      "final": [
+        "hai",
+        "zhi",
+        "dao",
+        "dou",
+        "you",
+        "shui",
+        "ma"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "2048": {
+      "verdict": "keep_original",
+      "final": [
+        "na",
+        "ni",
+        "zhi",
+        "dao",
+        "zhu",
+        "yan",
+        "dou",
+        "you",
+        "shui",
+        "ma"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "2054": {
+      "verdict": "keep_original",
+      "final": [
+        "zhe",
+        "shou",
+        "ge",
+        "bu",
+        "guang",
+        "ni",
+        "shu",
+        "xi"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "熟 保留 shu，未采纳 G2PW 的 shou。"
+    },
+    "2122": {
+      "verdict": "mixed",
+      "final": [
+        "ni",
+        "dei",
+        "shuo",
+        "ta",
+        "za",
+        "bu",
+        "dui",
+        "le"
+      ],
+      "changes": [
+        {
+          "index": 1,
+          "char": "得",
+          "original": "de",
+          "g2pw": "dei",
+          "final": "dei",
+          "reason": "“得”作“必须/只好”讲读 děi"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2146": {
+      "verdict": "keep_original",
+      "final": [
+        "di",
+        "yi",
+        "ci",
+        "jie",
+        "shu",
+        "zhi",
+        "hou",
+        "shu",
+        "ru",
+        "huan",
+        "chong",
+        "qu",
+        "li",
+        "can",
+        "liu",
+        "zhe",
+        "yi",
+        "ge",
+        "huan",
+        "hang",
+        "fu"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "行 保留 hang，未采纳 G2PW 的 xing。"
+    },
+    "2156": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "du",
+        "ru",
+        "di",
+        "yi",
+        "hang"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "行",
+          "original": "xing",
+          "g2pw": "hang",
+          "final": "hang",
+          "reason": "“第一行/一百多行”的“行”读 háng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2175": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "dei",
+        "kan",
+        "xia",
+        "mian",
+        "yun",
+        "xing",
+        "shi",
+        "dui",
+        "han",
+        "shu",
+        "shi",
+        "ji",
+        "diao",
+        "yong",
+        "de",
+        "qing",
+        "kuang"
+      ],
+      "changes": [
+        {
+          "index": 0,
+          "char": "得",
+          "original": "de",
+          "g2pw": "dei",
+          "final": "dei",
+          "reason": "“得”作“必须/只好”讲读 děi"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2184": {
+      "verdict": "keep_original",
+      "final": [
+        "fen",
+        "bu",
+        "zhou",
+        "lai",
+        "kan"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "骤 保留 zhou，未采纳 G2PW 的 zou。"
+    },
+    "2194": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "shao",
+        "wei",
+        "fu",
+        "za",
+        "yi",
+        "dian",
+        "er",
+        "de",
+        "zu",
+        "jian",
+        "hai",
+        "shi",
+        "dei",
+        "xie",
+        "yuan",
+        "sheng",
+        "pei",
+        "he"
+      ],
+      "changes": [
+        {
+          "index": 12,
+          "char": "得",
+          "original": "de",
+          "g2pw": "dei",
+          "final": "dei",
+          "reason": "“得”作“必须/只好”讲读 děi"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2222": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "zi",
+        "shu",
+        "zu",
+        "xian",
+        "qu",
+        "chong",
+        "zai",
+        "he",
+        "bing",
+        "de",
+        "jie",
+        "guo"
+      ],
+      "changes": [
+        {
+          "index": 5,
+          "char": "重",
+          "original": "zhong",
+          "g2pw": "chong",
+          "final": "chong",
+          "reason": "表示重复、多或再次，读 chóng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2228": {
+      "verdict": "keep_original",
+      "final": [
+        "guan",
+        "fang",
+        "de",
+        "bu",
+        "zhou"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "骤 保留 zhou，未采纳 G2PW 的 zou。"
+    },
+    "2231": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "da",
+        "bao",
+        "de",
+        "shi",
+        "hou",
+        "dou",
+        "hui",
+        "bei",
+        "da",
+        "jin",
+        "qu",
+        "de"
+      ],
+      "changes": [
+        {
+          "index": 5,
+          "char": "都",
+          "original": "du",
+          "g2pw": "dou",
+          "final": "dou",
+          "reason": "副词“都”读 dōu"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2232": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "tai",
+        "chang",
+        "bu",
+        "kan",
+        "ban"
+      ],
+      "changes": [
+        {
+          "index": 1,
+          "char": "长",
+          "original": "zhang",
+          "g2pw": "chang",
+          "final": "chang",
+          "reason": "“长”表长度/长久，读 cháng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2249": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "yi",
+        "jing",
+        "shen",
+        "ke",
+        "de",
+        "ying",
+        "xiang",
+        "le",
+        "ren",
+        "men",
+        "dui",
+        "cheng",
+        "shi",
+        "kong",
+        "jian",
+        "de",
+        "li",
+        "jie",
+        "he",
+        "zhuan",
+        "hua"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2272": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "yuan",
+        "yi",
+        "shi",
+        "jiang",
+        "fa",
+        "yao",
+        "tiao",
+        "pei",
+        "yu",
+        "kai",
+        "chu",
+        "fang",
+        "fen",
+        "kai"
+      ],
+      "changes": [
+        {
+          "index": 6,
+          "char": "调",
+          "original": "diao",
+          "g2pw": "tiao",
+          "final": "tiao",
+          "reason": "“调配”（分装、配合）读 tiáopèi"
+        }
+      ],
+      "confidence": "medium"
+    },
+    "2354": {
+      "verdict": "keep_original",
+      "final": [
+        "jiu",
+        "xiang",
+        "gang",
+        "cai",
+        "zhai",
+        "mei",
+        "ji",
+        "tian",
+        "de",
+        "kou",
+        "gan",
+        "shi",
+        "de"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "似 保留 shi，未采纳 G2PW 的 si。"
+    },
+    "2370": {
+      "verdict": "keep_original",
+      "final": [
+        "bao",
+        "kuo",
+        "tou",
+        "pi",
+        "de",
+        "jian",
+        "kang"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "括 保留 kuo，未采纳 G2PW 的 gua。"
+    },
+    "2380": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "jiu",
+        "shi",
+        "deng",
+        "de",
+        "shi",
+        "jian",
+        "you",
+        "dian",
+        "chang",
+        "le"
+      ],
+      "changes": [
+        {
+          "index": 8,
+          "char": "长",
+          "original": "zhang",
+          "g2pw": "chang",
+          "final": "chang",
+          "reason": "“长”表长度/长久，读 cháng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2441": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "kan",
+        "dao",
+        "nan",
+        "de",
+        "fa",
+        "zhang",
+        "wei",
+        "bo",
+        "de",
+        "ren",
+        "gei",
+        "wo",
+        "fa",
+        "le",
+        "ge",
+        "chang",
+        "wei",
+        "bo"
+      ],
+      "changes": [
+        {
+          "index": 15,
+          "char": "长",
+          "original": "zhang",
+          "g2pw": "chang",
+          "final": "chang",
+          "reason": "“长”表长度/长久，读 cháng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2518": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "duo",
+        "chong",
+        "yuan",
+        "yin",
+        "suo",
+        "zhi"
+      ],
+      "changes": [
+        {
+          "index": 1,
+          "char": "重",
+          "original": "zhong",
+          "g2pw": "chong",
+          "final": "chong",
+          "reason": "表示重复、多或再次，读 chóng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2533": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "lan",
+        "qiu",
+        "mai",
+        "jia",
+        "jin",
+        "ye",
+        "you",
+        "jian",
+        "mi",
+        "le",
+        "meng",
+        "yan"
+      ],
+      "changes": [
+        {
+          "index": 9,
+          "char": "勒",
+          "original": "lei",
+          "g2pw": "le",
+          "final": "le",
+          "reason": "音译名（米勒/泰勒/托勒/勒东）中的“勒”读 lè"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2546": {
+      "verdict": "keep_original",
+      "final": [
+        "cong",
+        "zhi",
+        "nen",
+        "dao",
+        "cheng",
+        "shu",
+        "lu",
+        "man",
+        "man"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "熟 保留 shu，未采纳 G2PW 的 shou。"
+    },
+    "2577": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "dan",
+        "shi",
+        "jiu",
+        "shi",
+        "gan",
+        "jue",
+        "nan",
+        "shou",
+        "qing",
+        "wen",
+        "dai",
+        "fu",
+        "wo",
+        "gai",
+        "qu",
+        "yi",
+        "yuan",
+        "jian",
+        "cha",
+        "shen",
+        "me"
+      ],
+      "changes": [
+        {
+          "index": 10,
+          "char": "大",
+          "original": "da",
+          "g2pw": "dai",
+          "final": "dai",
+          "reason": "“大夫”指医生时读 dài"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2578": {
+      "verdict": "keep_original",
+      "final": [
+        "lei",
+        "gu",
+        "gu",
+        "zhe",
+        "jiu",
+        "gen",
+        "suo",
+        "gu",
+        "gu",
+        "zhe",
+        "jian",
+        "jia",
+        "gu",
+        "gu",
+        "zhe",
+        "yi",
+        "xian",
+        "cuo",
+        "shang",
+        "xian",
+        "zai",
+        "bing",
+        "gan",
+        "ran",
+        "zi",
+        "dian",
+        "shen",
+        "yan",
+        "qing",
+        "wen",
+        "neng",
+        "ding",
+        "ji",
+        "ji",
+        "shang",
+        "can",
+        "xian",
+        "zai",
+        "bing",
+        "qing",
+        "wen",
+        "ding",
+        "ding",
+        "qi",
+        "fu",
+        "cha",
+        "qing",
+        "wen",
+        "neng",
+        "ding",
+        "ji",
+        "ji",
+        "shang",
+        "can"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "肋 保留 lei，未采纳 G2PW 的 le。"
+    },
+    "2586": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "si",
+        "zhi",
+        "ma",
+        "mu",
+        "yi",
+        "ban",
+        "shi",
+        "jing",
+        "zhui",
+        "bing",
+        "yin",
+        "qi"
+      ],
+      "changes": [
+        {
+          "index": 8,
+          "char": "椎",
+          "original": "chui",
+          "g2pw": "zhui",
+          "final": "zhui",
+          "reason": "“颈椎”的“椎”读 zhuī"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2592": {
+      "verdict": "keep_original",
+      "final": [
+        "you",
+        "shen",
+        "me",
+        "fang",
+        "fa",
+        "me"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "么 保留 me，未采纳 G2PW 的 ma。"
+    },
+    "2599": {
+      "verdict": "keep_original",
+      "final": [
+        "bao",
+        "kuo",
+        "yao",
+        "bu",
+        "li",
+        "liao"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "括 保留 kuo，未采纳 G2PW 的 gua。"
+    },
+    "2616": {
+      "verdict": "keep_original",
+      "final": [
+        "shi",
+        "gao",
+        "xue",
+        "ya",
+        "ma",
+        "xiang",
+        "zhi",
+        "dao",
+        "shi",
+        "bu",
+        "shi",
+        "gao",
+        "xue",
+        "ya"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie；血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "2640": {
+      "verdict": "keep_original",
+      "final": [
+        "xie",
+        "dai",
+        "ping",
+        "zhuang",
+        "de",
+        "liu",
+        "suan"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "携 保留 xie，未采纳 G2PW 的 xi。"
+    },
+    "2701": {
+      "verdict": "keep_original",
+      "final": [
+        "yi",
+        "juan",
+        "jiu",
+        "juan",
+        "dao",
+        "le",
+        "qu",
+        "jia",
+        "zi",
+        "mei",
+        "de",
+        "shen",
+        "ce"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "姊 保留 zi，未采纳 G2PW 的 jie。"
+    },
+    "2703": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "bu",
+        "duan",
+        "shen",
+        "qi",
+        "de",
+        "chu",
+        "xian",
+        "you",
+        "bu",
+        "duan",
+        "shen",
+        "mi",
+        "de",
+        "xiao",
+        "shi",
+        "de",
+        "san",
+        "ge",
+        "ren"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        },
+        {
+          "index": 12,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2713": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "jiu",
+        "dei",
+        "shi",
+        "zhan",
+        "shen",
+        "ji"
+      ],
+      "changes": [
+        {
+          "index": 1,
+          "char": "得",
+          "original": "de",
+          "g2pw": "dei",
+          "final": "dei",
+          "reason": "“得”作“必须/只好”讲读 děi"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2729": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "yi",
+        "zhi",
+        "ju",
+        "da",
+        "de",
+        "ci",
+        "li",
+        "xi",
+        "pan",
+        "huan",
+        "huan",
+        "de",
+        "cong",
+        "qian",
+        "ting",
+        "di",
+        "bu",
+        "shen",
+        "le",
+        "chu",
+        "lai"
+      ],
+      "changes": [
+        {
+          "index": 11,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2742": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "zi",
+        "xi",
+        "de",
+        "duan",
+        "xiang",
+        "zhe",
+        "ta"
+      ],
+      "changes": [
+        {
+          "index": 2,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2788": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "zi",
+        "chan",
+        "ping",
+        "gu",
+        "shi",
+        "yi",
+        "xiang",
+        "dui",
+        "te",
+        "ding",
+        "zi",
+        "chan",
+        "de",
+        "yun",
+        "ying",
+        "zhuang",
+        "kuang",
+        "he",
+        "jia",
+        "zhi",
+        "jin",
+        "xing",
+        "quan",
+        "mian",
+        "xi",
+        "tong",
+        "de",
+        "ping",
+        "ding",
+        "he",
+        "gu",
+        "suan",
+        "gong",
+        "zuo"
+      ],
+      "changes": [
+        {
+          "index": 26,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2810": {
+      "verdict": "keep_original",
+      "final": [
+        "hai",
+        "bao",
+        "kuo",
+        "ke",
+        "yi",
+        "gou",
+        "jian",
+        "she",
+        "bei",
+        "de",
+        "gong",
+        "cheng",
+        "shi"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "括 保留 kuo，未采纳 G2PW 的 gua。"
+    },
+    "2837": {
+      "verdict": "keep_original",
+      "final": [
+        "zun",
+        "xun",
+        "shui",
+        "zhu",
+        "zhang",
+        "shui",
+        "ju",
+        "zheng",
+        "de",
+        "yuan",
+        "ze"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei；谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "2845": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "zhi",
+        "shu",
+        "bu",
+        "yi",
+        "chang"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "长",
+          "original": "zhang",
+          "g2pw": "chang",
+          "final": "chang",
+          "reason": "“长”表长度/长久，读 cháng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2850": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "zhu",
+        "mi",
+        "shi",
+        "wu",
+        "wan",
+        "dan"
+      ],
+      "changes": [
+        {
+          "index": 5,
+          "char": "石",
+          "original": "shi",
+          "g2pw": "dan",
+          "final": "dan",
+          "reason": "“石”作容量单位读 dàn"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2862": {
+      "verdict": "keep_original",
+      "final": [
+        "xue",
+        "xi",
+        "tong",
+        "hang",
+        "xian",
+        "jin",
+        "jing",
+        "yan"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "行 保留 hang，未采纳 G2PW 的 xing。"
+    },
+    "2898": {
+      "verdict": "keep_original",
+      "final": [
+        "ceng",
+        "yu",
+        "duo",
+        "jia",
+        "ding",
+        "jian",
+        "gong",
+        "si",
+        "gong",
+        "zuo",
+        "bing",
+        "dan",
+        "ren",
+        "yao",
+        "zhi"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "曾 保留 ceng，未采纳 G2PW 的 zeng。"
+    },
+    "2916": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "ru",
+        "guo",
+        "wo",
+        "men",
+        "zhen",
+        "de",
+        "neng",
+        "gou",
+        "geng",
+        "hao",
+        "de",
+        "li",
+        "jie",
+        "jin",
+        "rong",
+        "shi",
+        "chang"
+      ],
+      "changes": [
+        {
+          "index": 10,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2923": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "xing",
+        "fen",
+        "de",
+        "wen",
+        "nv",
+        "you"
+      ],
+      "changes": [
+        {
+          "index": 2,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "2949": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "zai",
+        "chang",
+        "shi",
+        "jian",
+        "gao",
+        "wen",
+        "yun",
+        "zuo",
+        "xia"
+      ],
+      "changes": [
+        {
+          "index": 1,
+          "char": "长",
+          "original": "zhang",
+          "g2pw": "chang",
+          "final": "chang",
+          "reason": "“长”表长度/长久，读 cháng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3000": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "yi",
+        "fang",
+        "ying",
+        "zai",
+        "fa",
+        "sheng",
+        "zi",
+        "jin",
+        "bian",
+        "dong",
+        "de",
+        "dang",
+        "ri",
+        "fu",
+        "he",
+        "zhang",
+        "dan",
+        "nei",
+        "rong",
+        "shi",
+        "fou",
+        "zheng",
+        "que",
+        "wu",
+        "wu"
+      ],
+      "changes": [
+        {
+          "index": 10,
+          "char": "的",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "结构助词“的”读 de"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3012": {
+      "verdict": "keep_original",
+      "final": [
+        "ling",
+        "ying",
+        "ye",
+        "shui",
+        "bao",
+        "kuo",
+        "yu",
+        "tou",
+        "biao",
+        "zong",
+        "jia",
+        "nei"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "括 保留 kuo，未采纳 G2PW 的 gua。"
+    },
+    "3063": {
+      "verdict": "keep_original",
+      "final": [
+        "zhe",
+        "li",
+        "song",
+        "bai",
+        "chang",
+        "qing"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "柏 保留 bai，未采纳 G2PW 的 bo。"
+    },
+    "3065": {
+      "verdict": "mixed",
+      "final": [
+        "ru",
+        "han",
+        "bing",
+        "shi",
+        "de",
+        "di",
+        "chen",
+        "sang",
+        "yin",
+        "zhong",
+        "yu",
+        "cong",
+        "kong",
+        "qi",
+        "zhong",
+        "huan",
+        "huan",
+        "de",
+        "xiang",
+        "qi"
+      ],
+      "changes": [
+        {
+          "index": 17,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3066": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "ku",
+        "bo",
+        "zhuan",
+        "dao",
+        "ye",
+        "lu",
+        "shang",
+        "xue"
+      ],
+      "changes": [
+        {
+          "index": 1,
+          "char": "柏",
+          "original": "bai",
+          "g2pw": "bo",
+          "final": "bo",
+          "reason": "音译名“库柏”（Cooper）中“柏”按音译惯例读 bó"
+        }
+      ],
+      "confidence": "medium",
+      "note": "音译名“库柏”（Cooper）中“柏”按音译惯例读 bó，采纳 G2PW；原 pypinyin 的 bai 系默认音，置信度中。"
+    },
+    "3099": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "ding",
+        "mu",
+        "chuan",
+        "yao",
+        "xuan",
+        "ze",
+        "tian",
+        "ran",
+        "de",
+        "lao",
+        "ling",
+        "shan",
+        "mu"
+      ],
+      "changes": [
+        {
+          "index": 11,
+          "char": "杉",
+          "original": "sha",
+          "g2pw": "shan",
+          "final": "shan",
+          "reason": "“杉木”的“杉”读 shān"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3103": {
+      "verdict": "keep_original",
+      "final": [
+        "zhou",
+        "wang",
+        "chao",
+        "ri",
+        "jian",
+        "shi",
+        "wei"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "朝 保留 chao，未采纳 G2PW 的 zhao。"
+    },
+    "3109": {
+      "verdict": "mixed",
+      "final": [
+        "gai",
+        "kuo",
+        "xing",
+        "de",
+        "biao",
+        "da",
+        "le",
+        "tong",
+        "yang",
+        "de",
+        "ren",
+        "sheng",
+        "gan",
+        "shou"
+      ],
+      "changes": [
+        {
+          "index": 3,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3121": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "jin",
+        "guang",
+        "sui",
+        "zhe",
+        "bi",
+        "shi",
+        "die",
+        "dang"
+      ],
+      "changes": [
+        {
+          "index": 3,
+          "char": "着",
+          "original": "zhuo",
+          "g2pw": "zhe",
+          "final": "zhe",
+          "reason": "“随着/忙着”的“着”读 zhe"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3126": {
+      "verdict": "keep_original",
+      "final": [
+        "xing",
+        "hao",
+        "mei",
+        "zai",
+        "xiao",
+        "er",
+        "he",
+        "shang",
+        "gu",
+        "na",
+        "zuo",
+        "yuan",
+        "da",
+        "tou"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "贾 保留 gu，未采纳 G2PW 的 jia。"
+    },
+    "3132": {
+      "verdict": "keep_original",
+      "final": [
+        "xiang",
+        "yue",
+        "lian",
+        "hui",
+        "bao",
+        "zhan",
+        "kuang"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "怜 保留 lian，未采纳 G2PW 的 ling。"
+    },
+    "3148": {
+      "verdict": "keep_original",
+      "final": [
+        "xing",
+        "he",
+        "shen",
+        "shang",
+        "nong",
+        "yu",
+        "de",
+        "xue",
+        "xing",
+        "se",
+        "pu",
+        "mian",
+        "jie",
+        "shi"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "3158": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "jie",
+        "guo",
+        "ta",
+        "shou",
+        "zhong",
+        "de",
+        "wu",
+        "shi"
+      ],
+      "changes": [
+        {
+          "index": 7,
+          "char": "什",
+          "original": "shen",
+          "g2pw": "shi",
+          "final": "shi",
+          "reason": "“物什”的“什”读 shí"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3228": {
+      "verdict": "keep_original",
+      "final": [
+        "yi",
+        "jian",
+        "shao",
+        "xue",
+        "ya",
+        "de",
+        "bo",
+        "dong",
+        "cong",
+        "er",
+        "jian",
+        "shao",
+        "chu",
+        "xie"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "3230": {
+      "verdict": "keep_original",
+      "final": [
+        "san",
+        "qi",
+        "hua",
+        "yu",
+        "zhi",
+        "xue"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "3233": {
+      "verdict": "keep_original",
+      "final": [
+        "bian",
+        "hui",
+        "you",
+        "xue",
+        "xiao",
+        "ban",
+        "shu",
+        "zhi",
+        "de",
+        "yi",
+        "chang",
+        "pian",
+        "gao"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "3235": {
+      "verdict": "keep_original",
+      "final": [
+        "xue",
+        "liu",
+        "bu",
+        "chang",
+        "shi",
+        "zhi",
+        "quan",
+        "shen",
+        "xue",
+        "ye",
+        "xun",
+        "huan",
+        "bu",
+        "hao"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie；血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "3239": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "yin",
+        "ci",
+        "jing",
+        "zhui",
+        "ya",
+        "po",
+        "shen",
+        "jing",
+        "shou",
+        "ma",
+        "shi",
+        "ke",
+        "yi",
+        "jie",
+        "zhong",
+        "xin",
+        "guan",
+        "yi",
+        "miao",
+        "de"
+      ],
+      "changes": [
+        {
+          "index": 3,
+          "char": "椎",
+          "original": "chui",
+          "g2pw": "zhui",
+          "final": "zhui",
+          "reason": "“颈椎”的“椎”读 zhuī"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3253": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "jin",
+        "ge",
+        "chong",
+        "hui",
+        "fei",
+        "nei"
+      ],
+      "changes": [
+        {
+          "index": 2,
+          "char": "重",
+          "original": "zhong",
+          "g2pw": "chong",
+          "final": "chong",
+          "reason": "表示重复、多或再次，读 chóng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3256": {
+      "verdict": "keep_original",
+      "final": [
+        "zhu",
+        "jue",
+        "liang",
+        "qian",
+        "jiu",
+        "bai",
+        "wan"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "角 保留 jue，未采纳 G2PW 的 jiao。"
+    },
+    "3257": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "bi",
+        "mao",
+        "zhang",
+        "tai",
+        "chang"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "长",
+          "original": "zhang",
+          "g2pw": "chang",
+          "final": "chang",
+          "reason": "“长”表长度/长久，读 cháng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3287": {
+      "verdict": "keep_original",
+      "final": [
+        "zhe",
+        "mei",
+        "mao",
+        "zen",
+        "me",
+        "zhang",
+        "de"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "长 保留 zhang，未采纳 G2PW 的 chang。"
+    },
+    "3317": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "hun",
+        "shen",
+        "yi",
+        "wu",
+        "yi",
+        "jing",
+        "bei",
+        "jian",
+        "guang",
+        "xiao",
+        "cheng",
+        "le",
+        "yi",
+        "tiao",
+        "tiao"
+      ],
+      "changes": [
+        {
+          "index": 9,
+          "char": "削",
+          "original": "xue",
+          "g2pw": "xiao",
+          "final": "xiao",
+          "reason": "“削成”的“削”读 xiāo"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3328": {
+      "verdict": "keep_original",
+      "final": [
+        "yi",
+        "sheng",
+        "leng",
+        "heng",
+        "que",
+        "shi",
+        "zhou",
+        "ran",
+        "xiang",
+        "qi"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "骤 保留 zhou，未采纳 G2PW 的 zou。"
+    },
+    "3338": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "yi",
+        "shi",
+        "wang",
+        "dian",
+        "lian",
+        "zhi",
+        "shi",
+        "kui",
+        "de",
+        "neng",
+        "li"
+      ],
+      "changes": [
+        {
+          "index": 7,
+          "char": "傀",
+          "original": "gui",
+          "g2pw": "kui",
+          "final": "kui",
+          "reason": "“傀儡”的“傀”读 kuǐ"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3352": {
+      "verdict": "keep_original",
+      "final": [
+        "yi",
+        "quan",
+        "jiang",
+        "zhe",
+        "ming",
+        "wan",
+        "fu",
+        "zhang",
+        "ji",
+        "sha"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "长 保留 zhang，未采纳 G2PW 的 chang。"
+    },
+    "3355": {
+      "verdict": "keep_original",
+      "final": [
+        "deng",
+        "ta",
+        "zhi",
+        "dao",
+        "mu",
+        "hou",
+        "na",
+        "ren",
+        "shi",
+        "shui"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "3379": {
+      "verdict": "keep_original",
+      "final": [
+        "hao",
+        "xiang",
+        "hao",
+        "xiang",
+        "yu",
+        "jian",
+        "ni",
+        "san",
+        "nian",
+        "mei",
+        "jian",
+        "jiu",
+        "xiang",
+        "kan",
+        "kan",
+        "ni",
+        "xian",
+        "zai",
+        "de",
+        "mu",
+        "yang",
+        "a"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "模 保留 mu，未采纳 G2PW 的 mo。"
+    },
+    "3399": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "zai",
+        "ni",
+        "liao",
+        "tian",
+        "she",
+        "zhi",
+        "li",
+        "nong"
+      ],
+      "changes": [
+        {
+          "index": 7,
+          "char": "弄",
+          "original": "long",
+          "g2pw": "nong",
+          "final": "nong",
+          "reason": "“弄”读 nòng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3418": {
+      "verdict": "keep_original",
+      "final": [
+        "xie",
+        "xie",
+        "ni",
+        "shou",
+        "ji",
+        "yao",
+        "mei",
+        "dian",
+        "le",
+        "ke",
+        "bu",
+        "de",
+        "jin",
+        "le"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "劲 保留 jin，未采纳 G2PW 的 jing。"
+    },
+    "3436": {
+      "verdict": "keep_original",
+      "final": [
+        "zhe",
+        "ge",
+        "dao",
+        "yan",
+        "wo",
+        "hen",
+        "shu",
+        "xi",
+        "ne"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "熟 保留 shu，未采纳 G2PW 的 shou。"
+    },
+    "3485": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "er",
+        "ta",
+        "ye",
+        "chuang",
+        "li",
+        "le",
+        "ji",
+        "bu",
+        "li",
+        "gong",
+        "zuo",
+        "shi"
+      ],
+      "changes": [
+        {
+          "index": 7,
+          "char": "卜",
+          "original": "bo",
+          "g2pw": "bu",
+          "final": "bu",
+          "reason": "姓氏“卜”/“吉卜力”的“卜”读 bǔ"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3513": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "wo",
+        "men",
+        "hai",
+        "dei",
+        "zuo",
+        "dian",
+        "du"
+      ],
+      "changes": [
+        {
+          "index": 3,
+          "char": "得",
+          "original": "de",
+          "g2pw": "dei",
+          "final": "dei",
+          "reason": "“得”作“必须/只好”讲读 děi"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3572": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "zhong",
+        "liang",
+        "zen",
+        "me",
+        "ke",
+        "neng",
+        "shi",
+        "chang",
+        "zheng",
+        "shu",
+        "ne"
+      ],
+      "changes": [
+        {
+          "index": 7,
+          "char": "长",
+          "original": "zhang",
+          "g2pw": "chang",
+          "final": "chang",
+          "reason": "“长”表长度/长久，读 cháng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3575": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "na",
+        "jiu",
+        "dei",
+        "fang",
+        "zai",
+        "zi",
+        "fu",
+        "gai",
+        "fang",
+        "de",
+        "huan",
+        "jing"
+      ],
+      "changes": [
+        {
+          "index": 2,
+          "char": "得",
+          "original": "de",
+          "g2pw": "dei",
+          "final": "dei",
+          "reason": "“得”作“必须/只好”讲读 děi"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3603": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "neng",
+        "jie",
+        "shi",
+        "xia",
+        "wo",
+        "na",
+        "ge",
+        "jie",
+        "fa",
+        "wei",
+        "shen",
+        "me",
+        "bu",
+        "xing",
+        "ma"
+      ],
+      "changes": [
+        {
+          "index": 7,
+          "char": "解",
+          "original": "xie",
+          "g2pw": "jie",
+          "final": "jie",
+          "reason": "“解法”的“解”读 jiě"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3619": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "er",
+        "hui",
+        "liu",
+        "bi",
+        "ran",
+        "hui",
+        "chong",
+        "hui"
+      ],
+      "changes": [
+        {
+          "index": 6,
+          "char": "重",
+          "original": "zhong",
+          "g2pw": "chong",
+          "final": "chong",
+          "reason": "表示重复、多或再次，读 chóng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3657": {
+      "verdict": "keep_original",
+      "final": [
+        "qiu",
+        "da",
+        "shen",
+        "ci",
+        "jiao"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "赐 保留 ci，未采纳 G2PW 的 si。"
+    },
+    "3673": {
+      "verdict": "keep_original",
+      "final": [
+        "ta",
+        "bing",
+        "bu",
+        "shi",
+        "wei",
+        "le",
+        "ti",
+        "dai",
+        "shui"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "3873": {
+      "verdict": "mixed",
+      "final": [
+        "jiu",
+        "shi",
+        "bei",
+        "shao",
+        "nian",
+        "pai",
+        "zhua",
+        "zhu",
+        "hou",
+        "xun",
+        "su",
+        "tui",
+        "se",
+        "de",
+        "na",
+        "ge"
+      ],
+      "changes": [
+        {
+          "index": 12,
+          "char": "色",
+          "original": "shai",
+          "g2pw": "se",
+          "final": "se",
+          "reason": "“褪色”的“色”读 sè"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3914": {
+      "verdict": "keep_original",
+      "final": [
+        "zhi",
+        "ben",
+        "zhong",
+        "guan",
+        "cun",
+        "tu",
+        "shu",
+        "da",
+        "sha",
+        "mai",
+        "le",
+        "yi",
+        "xie"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "厦 保留 sha，未采纳 G2PW 的 xia。"
+    },
+    "3917": {
+      "verdict": "keep_original",
+      "final": [
+        "kan",
+        "kan",
+        "shui",
+        "neng",
+        "dou",
+        "zhao",
+        "chu",
+        "lai"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "3919": {
+      "verdict": "keep_original",
+      "final": [
+        "sai",
+        "er",
+        "wei",
+        "ya",
+        "hai",
+        "shi",
+        "sai",
+        "li",
+        "wei",
+        "ya"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "塞 保留 sai，未采纳 G2PW 的 se；塞 保留 sai，未采纳 G2PW 的 se。"
+    },
+    "3932": {
+      "verdict": "keep_original",
+      "final": [
+        "mei",
+        "zan",
+        "huan",
+        "zhi",
+        "xing",
+        "bu",
+        "zhong",
+        "yao",
+        "di",
+        "jie",
+        "an"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "暂 保留 zan，未采纳 G2PW 的 zhan。"
+    },
+    "3944": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "tai",
+        "le",
+        "mi",
+        "ni",
+        "lian",
+        "yi",
+        "qun",
+        "da",
+        "pei",
+        "quan",
+        "gong",
+        "lve"
+      ],
+      "changes": [
+        {
+          "index": 1,
+          "char": "勒",
+          "original": "lei",
+          "g2pw": "le",
+          "final": "le",
+          "reason": "音译名（米勒/泰勒/托勒/勒东）中的“勒”读 lè"
+        }
+      ],
+      "confidence": "high"
+    },
+    "3948": {
+      "verdict": "keep_original",
+      "final": [
+        "jing",
+        "shun",
+        "chang",
+        "cheng",
+        "jing",
+        "xuan",
+        "lan",
+        "chou",
+        "ji",
+        "jin",
+        "ji",
+        "xu",
+        "zan",
+        "ting",
+        "shen",
+        "gou",
+        "ye",
+        "wu"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "暂 保留 zan，未采纳 G2PW 的 zhan。"
+    },
+    "3950": {
+      "verdict": "keep_original",
+      "final": [
+        "hang",
+        "zhou",
+        "lian",
+        "zu",
+        "fang",
+        "xian",
+        "qi",
+        "qiao",
+        "shi"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "蹊 保留 qi，未采纳 G2PW 的 xi。"
+    },
+    "3956": {
+      "verdict": "keep_original",
+      "final": [
+        "zhong",
+        "nv",
+        "jiang",
+        "jin",
+        "ge",
+        "xue",
+        "xi",
+        "jiang",
+        "chang"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "3995": {
+      "verdict": "keep_original",
+      "final": [
+        "jie",
+        "nai",
+        "qi",
+        "jian",
+        "ke",
+        "yi",
+        "wei",
+        "bu",
+        "xue",
+        "lei",
+        "de",
+        "bao",
+        "bao",
+        "chi",
+        "ma"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "4012": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "bao",
+        "bao",
+        "dou",
+        "hui",
+        "hen",
+        "xi",
+        "huan",
+        "de"
+      ],
+      "changes": [
+        {
+          "index": 2,
+          "char": "都",
+          "original": "du",
+          "g2pw": "dou",
+          "final": "dou",
+          "reason": "副词“都”读 dōu"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4040": {
+      "verdict": "keep_original",
+      "final": [
+        "suo",
+        "yi",
+        "ni",
+        "wan",
+        "quan",
+        "mei",
+        "you",
+        "bi",
+        "yao",
+        "shi",
+        "yong",
+        "ke",
+        "mei",
+        "zuo",
+        "ru",
+        "gao"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "唑 保留 zuo，未采纳 G2PW 的 shi。"
+    },
+    "4055": {
+      "verdict": "uncertain",
+      "final": [
+        "bei",
+        "gao",
+        "ren",
+        "zhong",
+        "mou",
+        "zhi",
+        "hang",
+        "zhou",
+        "shi",
+        "gong",
+        "shu",
+        "qu",
+        "mi",
+        "shi",
+        "xiang",
+        "dong",
+        "liang",
+        "po",
+        "xiang",
+        "kao",
+        "de",
+        "sheng",
+        "dong",
+        "lu",
+        "fu",
+        "jin"
+      ],
+      "changes": [],
+      "confidence": "low",
+      "note": "地名“东粮泊巷”（杭州市拱墅区米市巷街道）中“泊”的当地规范读音未能核实：pō/bó 两读均有可能，暂保留原音 po，未采纳 G2PW 的 bo；建议查杭州市地名录或向当地确认后定稿。"
+    },
+    "4117": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "suo",
+        "you",
+        "ren",
+        "jiu",
+        "mang",
+        "zhe",
+        "zhuang",
+        "che",
+        "da",
+        "bao"
+      ],
+      "changes": [
+        {
+          "index": 5,
+          "char": "着",
+          "original": "zhuo",
+          "g2pw": "zhe",
+          "final": "zhe",
+          "reason": "“随着/忙着”的“着”读 zhe"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4118": {
+      "verdict": "keep_original",
+      "final": [
+        "wo",
+        "pie",
+        "zui",
+        "kan",
+        "zhe",
+        "er",
+        "ge",
+        "yi",
+        "fu",
+        "huo",
+        "bao",
+        "mu",
+        "yang"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "模 保留 mu，未采纳 G2PW 的 mo。"
+    },
+    "4120": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "cai",
+        "man",
+        "you",
+        "you",
+        "de",
+        "shuo",
+        "wo",
+        "de",
+        "shen",
+        "zi",
+        "bing",
+        "mei",
+        "you",
+        "wen",
+        "ti"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4125": {
+      "verdict": "keep_original",
+      "final": [
+        "tong",
+        "shi",
+        "hai",
+        "zai",
+        "hai",
+        "bian",
+        "de",
+        "yi",
+        "sou",
+        "kuai",
+        "ting",
+        "zhong",
+        "xiang",
+        "qi"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "艘 保留 sou，未采纳 G2PW 的 sao。"
+    },
+    "4151": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "xu",
+        "duo",
+        "mi",
+        "ji",
+        "xing",
+        "yong",
+        "hu",
+        "dou",
+        "hui",
+        "jiang",
+        "xin",
+        "xi",
+        "liu",
+        "zhuan",
+        "xiang",
+        "zhe",
+        "li"
+      ],
+      "changes": [
+        {
+          "index": 7,
+          "char": "都",
+          "original": "du",
+          "g2pw": "dou",
+          "final": "dou",
+          "reason": "副词“都”读 dōu"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4156": {
+      "verdict": "keep_original",
+      "final": [
+        "shui",
+        "jia",
+        "de",
+        "chui",
+        "yan",
+        "jiang",
+        "xi"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "4161": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "ting",
+        "zhe",
+        "qiao",
+        "qiao",
+        "de",
+        "ni",
+        "kan",
+        "kan",
+        "wo"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4164": {
+      "verdict": "mixed",
+      "final": [
+        "huan",
+        "huan",
+        "de",
+        "diao",
+        "zhuan",
+        "le",
+        "tou"
+      ],
+      "changes": [
+        {
+          "index": 2,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4173": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "er",
+        "shi",
+        "ji",
+        "wo",
+        "hao",
+        "xiang",
+        "ye",
+        "bi",
+        "zhe",
+        "ge",
+        "de"
+      ],
+      "changes": [
+        {
+          "index": 8,
+          "char": "著",
+          "original": "zhu",
+          "g2pw": "zhe",
+          "final": "zhe",
+          "reason": "“避著”即“避着”，读 zhe"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4176": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "tuo",
+        "le",
+        "xiang",
+        "ta",
+        "zou",
+        "jin",
+        "yi",
+        "bu"
+      ],
+      "changes": [
+        {
+          "index": 1,
+          "char": "勒",
+          "original": "lei",
+          "g2pw": "le",
+          "final": "le",
+          "reason": "音译名（米勒/泰勒/托勒/勒东）中的“勒”读 lè"
+        }
+      ],
+      "confidence": "medium"
+    },
+    "4179": {
+      "verdict": "keep_original",
+      "final": [
+        "hou",
+        "dian",
+        "gen",
+        "shang",
+        "de",
+        "bai",
+        "jia",
+        "jun"
+      ],
+      "changes": [],
+      "confidence": "medium",
+      "note": "柏 保留 bai，未采纳 G2PW 的 bo。"
+    },
+    "4189": {
+      "verdict": "keep_original",
+      "final": [
+        "shen",
+        "wei",
+        "yi",
+        "ge",
+        "hun",
+        "xue",
+        "er",
+        "shi",
+        "zen",
+        "yang",
+        "yi",
+        "fan",
+        "ti",
+        "yan"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "4199": {
+      "verdict": "keep_original",
+      "final": [
+        "zhong",
+        "guo",
+        "hong",
+        "lao",
+        "zai",
+        "hai",
+        "hen",
+        "yan",
+        "zhong"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "涝 保留 lao，未采纳 G2PW 的 liao。"
+    },
+    "4208": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "zha",
+        "ge",
+        "chi",
+        "cun",
+        "ke",
+        "tiao"
+      ],
+      "changes": [
+        {
+          "index": 5,
+          "char": "调",
+          "original": "diao",
+          "g2pw": "tiao",
+          "final": "tiao",
+          "reason": "“可调”的“调”读 tiáo"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4226": {
+      "verdict": "keep_original",
+      "final": [
+        "shen",
+        "zhen",
+        "shi",
+        "guang",
+        "ming",
+        "qu",
+        "gong",
+        "gong",
+        "wen",
+        "hua",
+        "yi",
+        "shu",
+        "he",
+        "ti",
+        "yu",
+        "zhong",
+        "xin",
+        "cheng",
+        "ban"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "圳 保留 zhen，未采纳 G2PW 的 zun。"
+    },
+    "4234": {
+      "verdict": "keep_original",
+      "final": [
+        "shi",
+        "ren",
+        "ti",
+        "xun",
+        "su",
+        "cong",
+        "gan",
+        "zang",
+        "jiang",
+        "da",
+        "liang",
+        "pu",
+        "tao",
+        "tang",
+        "yi",
+        "ji",
+        "cong",
+        "fei",
+        "zang",
+        "jiang",
+        "da",
+        "liang",
+        "yang",
+        "qi",
+        "gong",
+        "ji",
+        "zhi",
+        "quan",
+        "shen",
+        "xue",
+        "ye",
+        "zhong"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "4244": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "she",
+        "zhi",
+        "le",
+        "pao",
+        "tai",
+        "he",
+        "le",
+        "wang",
+        "ta"
+      ],
+      "changes": [
+        {
+          "index": 5,
+          "char": "和",
+          "original": "hu",
+          "g2pw": "he",
+          "final": "he",
+          "reason": "连词“和”读 hé"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4254": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "ye",
+        "qu",
+        "chu",
+        "dan",
+        "bai",
+        "zhi",
+        "de",
+        "shui",
+        "jin",
+        "ye"
+      ],
+      "changes": [
+        {
+          "index": 6,
+          "char": "的",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "结构助词“的”读 de"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4272": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "xiang",
+        "dang",
+        "yu",
+        "su",
+        "zhi",
+        "po",
+        "yue",
+        "diao",
+        "li",
+        "de",
+        "bian",
+        "zhi",
+        "sheng",
+        "de",
+        "ying",
+        "sheng",
+        "de",
+        "da",
+        "lv",
+        "yin",
+        "de",
+        "qing",
+        "gong",
+        "yin"
+      ],
+      "changes": [
+        {
+          "index": 6,
+          "char": "乐",
+          "original": "le",
+          "g2pw": "yue",
+          "final": "yue",
+          "reason": "“乐调”读 yuèdiào"
+        },
+        {
+          "index": 11,
+          "char": "征",
+          "original": "zheng",
+          "g2pw": "zhi",
+          "final": "zhi",
+          "reason": "古乐“变徵”的“徵”读 zhǐ，文中借作“征”"
+        }
+      ],
+      "confidence": "high",
+      "note": "古乐“变徵”之“徵”读 zhǐ，文中借作“征”；“乐调”读 yuèdiào。两处均采纳 G2PW。"
+    },
+    "4283": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "ji",
+        "dian",
+        "ming",
+        "le",
+        "ji",
+        "jie"
+      ],
+      "changes": [
+        {
+          "index": 3,
+          "char": "了",
+          "original": "liao",
+          "g2pw": "le",
+          "final": "le",
+          "reason": "助词“了”读 le"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4286": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "zhen",
+        "shi",
+        "de",
+        "zhan",
+        "xian",
+        "le",
+        "yi",
+        "ge",
+        "xian",
+        "huo",
+        "ke",
+        "ai",
+        "de",
+        "lei",
+        "feng"
+      ],
+      "changes": [
+        {
+          "index": 2,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4299": {
+      "verdict": "keep_original",
+      "final": [
+        "zui",
+        "zhong",
+        "da",
+        "dao",
+        "fu",
+        "shu",
+        "wen",
+        "ding"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "熟 保留 shu，未采纳 G2PW 的 shou。"
+    },
+    "4314": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "ran",
+        "er",
+        "zai",
+        "li",
+        "jing",
+        "le",
+        "wu",
+        "shu",
+        "ci",
+        "qing",
+        "fei",
+        "de",
+        "yi",
+        "hou"
+      ],
+      "changes": [
+        {
+          "index": 5,
+          "char": "了",
+          "original": "liao",
+          "g2pw": "le",
+          "final": "le",
+          "reason": "助词“了”读 le"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4317": {
+      "verdict": "keep_original",
+      "final": [
+        "jiang",
+        "fa",
+        "ding",
+        "cun",
+        "kuan",
+        "zhun",
+        "bei",
+        "jin",
+        "bi",
+        "lv",
+        "jiang",
+        "zhi",
+        "zheng",
+        "chang",
+        "shui",
+        "ping",
+        "de",
+        "tiao",
+        "jian",
+        "zhu",
+        "jian",
+        "cheng",
+        "shu"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "熟 保留 shu，未采纳 G2PW 的 shou。"
+    },
+    "4327": {
+      "verdict": "keep_original",
+      "final": [
+        "bu",
+        "guo",
+        "que",
+        "shi",
+        "shi",
+        "yi",
+        "pian",
+        "ling",
+        "pi",
+        "xi",
+        "jing",
+        "de",
+        "hao",
+        "wen"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "辟 保留 pi，未采纳 G2PW 的 bi。"
+    },
+    "4341": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "qiu",
+        "he",
+        "yu",
+        "zhao",
+        "li",
+        "li",
+        "de",
+        "guan",
+        "xi"
+      ],
+      "changes": [
+        {
+          "index": 0,
+          "char": "仇",
+          "original": "chou",
+          "g2pw": "qiu",
+          "final": "qiu",
+          "reason": "姓氏“仇”读 Qiú"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4349": {
+      "verdict": "keep_original",
+      "final": [
+        "fa",
+        "zhan",
+        "zhong",
+        "guo",
+        "jia",
+        "ru",
+        "zhong",
+        "guo",
+        "de",
+        "xin",
+        "zi",
+        "zhang",
+        "fu",
+        "jiao",
+        "da"
+      ],
+      "changes": [],
+      "confidence": "medium",
+      "note": "“长幅”疑为“涨幅”之误；按“增长”义读 zhǎng，保留原音；G2PW 的 chang 未采纳，置信度中。"
+    },
+    "4351": {
+      "verdict": "keep_original",
+      "final": [
+        "er",
+        "nai",
+        "bao",
+        "guang",
+        "zhe",
+        "jiang",
+        "shao",
+        "xing",
+        "guan",
+        "yuan",
+        "bu",
+        "ya",
+        "shi",
+        "pin"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "曝 保留 bao，未采纳 G2PW 的 pu。"
+    },
+    "4358": {
+      "verdict": "keep_original",
+      "final": [
+        "zhao",
+        "hang",
+        "ji",
+        "nan",
+        "fen",
+        "hang",
+        "zheng",
+        "shi"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "行 保留 hang，未采纳 G2PW 的 xing；行 保留 hang，未采纳 G2PW 的 xing。"
+    },
+    "4410": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "lao",
+        "xiong",
+        "hai",
+        "shi",
+        "ba",
+        "qian",
+        "kuan",
+        "huan",
+        "le"
+      ],
+      "changes": [
+        {
+          "index": 7,
+          "char": "还",
+          "original": "hai",
+          "g2pw": "huan",
+          "final": "huan",
+          "reason": "“还”作“归还/返回”义时读 huán"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4424": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "kua",
+        "jie",
+        "che",
+        "xing",
+        "jiu",
+        "shi",
+        "qi",
+        "zhong",
+        "zui",
+        "yin",
+        "ren",
+        "zhu",
+        "mu",
+        "de",
+        "yi",
+        "ge"
+      ],
+      "changes": [
+        {
+          "index": 13,
+          "char": "的",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "结构助词“的”读 de"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4463": {
+      "verdict": "keep_original",
+      "final": [
+        "jia",
+        "fang",
+        "you",
+        "yi",
+        "fang",
+        "pin",
+        "ren",
+        "wei",
+        "yan",
+        "jiu",
+        "suo",
+        "de",
+        "zhu",
+        "ren"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "聘 保留 pin，未采纳 G2PW 的 ping。"
+    },
+    "4550": {
+      "verdict": "keep_original",
+      "final": [
+        "zuo",
+        "you",
+        "ke",
+        "dui",
+        "chen"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "称 保留 chen，未采纳 G2PW 的 cheng。"
+    },
+    "4553": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "an",
+        "xin",
+        "de",
+        "zuo",
+        "shi"
+      ],
+      "changes": [
+        {
+          "index": 2,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4557": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "a",
+        "gu",
+        "ji",
+        "dong",
+        "de",
+        "jiao",
+        "le",
+        "wo",
+        "men",
+        "yi",
+        "sheng"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4564": {
+      "verdict": "keep_original",
+      "final": [
+        "wo",
+        "men",
+        "yi",
+        "lu",
+        "zou",
+        "zhi",
+        "gu",
+        "jiao",
+        "chang",
+        "ru",
+        "kou"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "校 保留 jiao，未采纳 G2PW 的 xiao。"
+    },
+    "4570": {
+      "verdict": "mixed",
+      "final": [
+        "ye",
+        "lv",
+        "yan",
+        "ting",
+        "hou",
+        "chang",
+        "xu",
+        "le",
+        "yi",
+        "kou",
+        "qi"
+      ],
+      "changes": [
+        {
+          "index": 5,
+          "char": "长",
+          "original": "zhang",
+          "g2pw": "chang",
+          "final": "chang",
+          "reason": "“长”表长度/长久，读 cháng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4590": {
+      "verdict": "keep_original",
+      "final": [
+        "shui",
+        "zhi",
+        "dao",
+        "gang",
+        "zhao",
+        "dao",
+        "jun",
+        "zhu"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "4601": {
+      "verdict": "keep_original",
+      "final": [
+        "shang",
+        "yi",
+        "que",
+        "you",
+        "yi",
+        "wu",
+        "yi",
+        "shi",
+        "shi",
+        "ti",
+        "xie",
+        "xuan",
+        "shi",
+        "xiong"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "携 保留 xie，未采纳 G2PW 的 xi。"
+    },
+    "4611": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "yan",
+        "qian",
+        "xiao",
+        "hai",
+        "re",
+        "qing",
+        "de",
+        "dui",
+        "zhe",
+        "ta",
+        "de",
+        "bei",
+        "ying",
+        "da",
+        "li",
+        "hui",
+        "shou"
+      ],
+      "changes": [
+        {
+          "index": 6,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4627": {
+      "verdict": "keep_original",
+      "final": [
+        "mu",
+        "qian",
+        "zan",
+        "wu",
+        "ming",
+        "xian",
+        "zheng",
+        "ju",
+        "zheng",
+        "ming",
+        "xin",
+        "guan",
+        "yi",
+        "miao",
+        "cheng",
+        "fen",
+        "yu",
+        "xia",
+        "pi",
+        "cheng",
+        "fen",
+        "zhi",
+        "jian",
+        "cun",
+        "zai",
+        "jin",
+        "ji"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "暂 保留 zan，未采纳 G2PW 的 zhan。"
+    },
+    "4640": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "bing",
+        "qing",
+        "jin",
+        "zhan",
+        "ke",
+        "she",
+        "ji",
+        "quan",
+        "shen",
+        "duo",
+        "chu",
+        "pi",
+        "fu",
+        "nian",
+        "mo"
+      ],
+      "changes": [
+        {
+          "index": 13,
+          "char": "粘",
+          "original": "zhan",
+          "g2pw": "nian",
+          "final": "nian",
+          "reason": "“粘膜（黏膜）”的“粘”读 nián"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4642": {
+      "verdict": "mixed",
+      "final": [
+        "bao",
+        "pi",
+        "hai",
+        "ke",
+        "yi",
+        "zai",
+        "hou",
+        "tian",
+        "fa",
+        "yu",
+        "zhong",
+        "ji",
+        "xu",
+        "zhang",
+        "chang"
+      ],
+      "changes": [
+        {
+          "index": 13,
+          "char": "长",
+          "original": "chang",
+          "g2pw": "zhang",
+          "final": "zhang",
+          "reason": "“继续长长”第一个“长”作动词“生长”，读 zhǎng"
+        }
+      ],
+      "confidence": "high",
+      "note": "“继续长长”中前一“长”为动词“生长”读 zhǎng，后一“长”表更长读 cháng；G2PW 把两处都标 zhang，只采纳前一处。"
+    },
+    "4643": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "yong",
+        "yao",
+        "qian",
+        "ke",
+        "xian",
+        "jin",
+        "xing",
+        "tan",
+        "ye",
+        "huo",
+        "nong",
+        "ye",
+        "de",
+        "xi",
+        "jun",
+        "pei",
+        "yang",
+        "he",
+        "yao",
+        "min",
+        "shi",
+        "yan"
+      ],
+      "changes": [
+        {
+          "index": 17,
+          "char": "和",
+          "original": "huo",
+          "g2pw": "he",
+          "final": "he",
+          "reason": "连词“和”读 hé"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4646": {
+      "verdict": "keep_original",
+      "final": [
+        "jian",
+        "shao",
+        "huan",
+        "gao",
+        "xue",
+        "ya",
+        "huo",
+        "zhe",
+        "tang",
+        "niao",
+        "bing",
+        "de",
+        "ji",
+        "hui"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "4661": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "ri",
+        "chang",
+        "ying",
+        "shi",
+        "chang",
+        "qing",
+        "xi",
+        "bao",
+        "pi",
+        "yin",
+        "jing",
+        "tou",
+        "chu"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "长",
+          "original": "zhang",
+          "g2pw": "chang",
+          "final": "chang",
+          "reason": "“长”表长度/长久，读 cháng"
+        }
+      ],
+      "confidence": "medium",
+      "note": "“时长清洗”疑为“时常清洗”之误；无论“时长”或“时常”均读 cháng，采纳 G2PW。"
+    },
+    "4666": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "bu",
+        "fen",
+        "huan",
+        "zhe",
+        "ru",
+        "guo",
+        "dong",
+        "zuo",
+        "bu",
+        "dao",
+        "wei",
+        "huo",
+        "zhe",
+        "yun",
+        "dong",
+        "shi",
+        "jian",
+        "chang",
+        "ke",
+        "dao",
+        "zhi",
+        "gang",
+        "men",
+        "zhou",
+        "wei",
+        "de",
+        "ji",
+        "rou",
+        "qun",
+        "jiang",
+        "ying"
+      ],
+      "changes": [
+        {
+          "index": 17,
+          "char": "长",
+          "original": "zhang",
+          "g2pw": "chang",
+          "final": "chang",
+          "reason": "“长”表长度/长久，读 cháng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4679": {
+      "verdict": "keep_original",
+      "final": [
+        "xue",
+        "yi",
+        "hou",
+        "bei",
+        "sha",
+        "si"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "4680": {
+      "verdict": "keep_original",
+      "final": [
+        "ju",
+        "ji",
+        "shou",
+        "she",
+        "ji",
+        "ba",
+        "le",
+        "si",
+        "tan",
+        "ren",
+        "shi",
+        "pin",
+        "bao",
+        "guang"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "曝 保留 bao，未采纳 G2PW 的 pu。"
+    },
+    "4690": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "zai",
+        "nong",
+        "cun",
+        "hai",
+        "dei",
+        "yang",
+        "yi",
+        "zhi",
+        "mao",
+        "mi"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "得",
+          "original": "de",
+          "g2pw": "dei",
+          "final": "dei",
+          "reason": "“得”作“必须/只好”讲读 děi"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4716": {
+      "verdict": "keep_original",
+      "final": [
+        "zhao",
+        "wu",
+        "ji",
+        "za",
+        "zhe",
+        "me",
+        "ke",
+        "ai"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "咋 保留 za，未采纳 G2PW 的 zha。"
+    },
+    "4723": {
+      "verdict": "keep_original",
+      "final": [
+        "bao",
+        "lu",
+        "hou",
+        "nao",
+        "xiu",
+        "cheng",
+        "nu",
+        "sha",
+        "ren",
+        "duo",
+        "cai"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "暴 保留 bao，未采纳 G2PW 的 pu。"
+    },
+    "4734": {
+      "verdict": "mixed",
+      "final": [
+        "shan",
+        "dong",
+        "huo",
+        "chong",
+        "dao",
+        "shen",
+        "she",
+        "chu",
+        "zou",
+        "fu",
+        "zhe"
+      ],
+      "changes": [
+        {
+          "index": 3,
+          "char": "重",
+          "original": "zhong",
+          "g2pw": "chong",
+          "final": "chong",
+          "reason": "表示重复、多或再次，读 chóng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4735": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "tang",
+        "jing",
+        "mei",
+        "kong",
+        "rang",
+        "le",
+        "dong",
+        "guo",
+        "lai",
+        "kan",
+        "gu"
+      ],
+      "changes": [
+        {
+          "index": 5,
+          "char": "勒",
+          "original": "lei",
+          "g2pw": "le",
+          "final": "le",
+          "reason": "音译名（米勒/泰勒/托勒/勒东）中的“勒”读 lè"
+        }
+      ],
+      "confidence": "medium",
+      "note": "“勒东”疑为“靳东”之误，作人名读 lè，采纳 G2PW；置信度中。"
+    },
+    "4750": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "ru",
+        "guo",
+        "ni",
+        "neng",
+        "zai",
+        "yi",
+        "yue",
+        "nei",
+        "huan",
+        "wo",
+        "men"
+      ],
+      "changes": [
+        {
+          "index": 8,
+          "char": "还",
+          "original": "hai",
+          "g2pw": "huan",
+          "final": "huan",
+          "reason": "“还”作“归还/返回”义时读 huán"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4761": {
+      "verdict": "keep_original",
+      "final": [
+        "ting",
+        "dao",
+        "shi",
+        "xue",
+        "yan",
+        "luo",
+        "de",
+        "si",
+        "xun"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "4804": {
+      "verdict": "keep_original",
+      "final": [
+        "wo",
+        "ye",
+        "xiang",
+        "zhi",
+        "dao",
+        "zen",
+        "me",
+        "da",
+        "tuan",
+        "shua",
+        "xue"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "4850": {
+      "verdict": "keep_original",
+      "final": [
+        "zhe",
+        "nan",
+        "dao",
+        "bu",
+        "shi",
+        "yuan",
+        "shi",
+        "yuan",
+        "yin",
+        "shi",
+        "zhang",
+        "de",
+        "hao",
+        "kan",
+        "ma"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "长 保留 zhang，未采纳 G2PW 的 chang。"
+    },
+    "4874": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "dui",
+        "ta",
+        "ren",
+        "liao",
+        "bu",
+        "liao",
+        "jie"
+      ],
+      "changes": [
+        {
+          "index": 3,
+          "char": "了",
+          "original": "le",
+          "g2pw": "liao",
+          "final": "liao",
+          "reason": "“了不了解”的第一个“了”读 liǎo"
+        }
+      ],
+      "confidence": "high",
+      "note": "“了不了解”的第一个“了”读 liǎo（了解 = liǎojiě），采纳 G2PW。"
+    },
+    "4881": {
+      "verdict": "keep_original",
+      "final": [
+        "shi",
+        "shui",
+        "dao",
+        "yan",
+        "de",
+        "ne"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "4897": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "yong",
+        "you",
+        "duo",
+        "chong",
+        "shen",
+        "fen",
+        "ne"
+      ],
+      "changes": [
+        {
+          "index": 3,
+          "char": "重",
+          "original": "zhong",
+          "g2pw": "chong",
+          "final": "chong",
+          "reason": "表示重复、多或再次，读 chóng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "4904": {
+      "verdict": "keep_original",
+      "final": [
+        "na",
+        "ni",
+        "hai",
+        "ji",
+        "de",
+        "zhu",
+        "yan",
+        "dou",
+        "you",
+        "shui",
+        "ma"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "4908": {
+      "verdict": "keep_original",
+      "final": [
+        "zhi",
+        "dao",
+        "zhu",
+        "yan",
+        "shi",
+        "shui",
+        "ma"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "4951": {
+      "verdict": "keep_original",
+      "final": [
+        "ni",
+        "na",
+        "bian",
+        "de",
+        "jia",
+        "shi",
+        "shi",
+        "shui",
+        "ne"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "4996": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "hui",
+        "geng",
+        "kuai",
+        "de",
+        "xue",
+        "hui",
+        "bian",
+        "cheng"
+      ],
+      "changes": [
+        {
+          "index": 3,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "5005": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "zhi",
+        "qian",
+        "cheng",
+        "guo",
+        "mi",
+        "fan",
+        "de",
+        "jiu",
+        "you",
+        "liang",
+        "li",
+        "mi",
+        "zai",
+        "shang",
+        "mian"
+      ],
+      "changes": [
+        {
+          "index": 2,
+          "char": "盛",
+          "original": "sheng",
+          "g2pw": "cheng",
+          "final": "cheng",
+          "reason": "“盛放/盛过”的“盛”读 chéng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "5040": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "zhe",
+        "san",
+        "ge",
+        "han",
+        "shu",
+        "jun",
+        "shi",
+        "san",
+        "ge",
+        "xing",
+        "shen",
+        "de",
+        "she",
+        "ji"
+      ],
+      "changes": [
+        {
+          "index": 10,
+          "char": "参",
+          "original": "can",
+          "g2pw": "shen",
+          "final": "shen",
+          "reason": "“形参/人参”的“参”读 shēn"
+        }
+      ],
+      "confidence": "high"
+    },
+    "5058": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "zai",
+        "shi",
+        "ji",
+        "xiang",
+        "mu",
+        "zhong",
+        "yu",
+        "dao",
+        "yuan",
+        "su",
+        "hai",
+        "mei",
+        "xuan",
+        "ran",
+        "chu",
+        "lai",
+        "jiu",
+        "zhi",
+        "xing",
+        "le",
+        "shi",
+        "jian"
+      ],
+      "changes": [
+        {
+          "index": 19,
+          "char": "了",
+          "original": "liao",
+          "g2pw": "le",
+          "final": "le",
+          "reason": "助词“了”读 le"
+        }
+      ],
+      "confidence": "high"
+    },
+    "5083": {
+      "verdict": "keep_original",
+      "final": [
+        "deng",
+        "yu",
+        "dao",
+        "zai",
+        "shuo",
+        "bei"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "呗 保留 bei，未采纳 G2PW 的 bai。"
+    },
+    "5107": {
+      "verdict": "keep_original",
+      "final": [
+        "bu",
+        "shi",
+        "yi",
+        "yang",
+        "neng",
+        "mo",
+        "ni",
+        "fa",
+        "ye",
+        "mian",
+        "qing",
+        "qiu",
+        "me"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "么 保留 me，未采纳 G2PW 的 ma。"
+    },
+    "5108": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "bu",
+        "xu",
+        "yao",
+        "tai",
+        "duo",
+        "yi",
+        "bai",
+        "duo",
+        "hang",
+        "jiu",
+        "xing"
+      ],
+      "changes": [
+        {
+          "index": 8,
+          "char": "行",
+          "original": "xing",
+          "g2pw": "hang",
+          "final": "hang",
+          "reason": "“第一行/一百多行”的“行”读 háng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "5110": {
+      "verdict": "keep_original",
+      "final": [
+        "ba",
+        "zhe",
+        "xie",
+        "xiang",
+        "tong",
+        "de",
+        "ye",
+        "wu",
+        "cao",
+        "zuo",
+        "chou",
+        "li",
+        "fang",
+        "dao",
+        "yi",
+        "qi",
+        "bei"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "呗 保留 bei，未采纳 G2PW 的 bai。"
+    },
+    "5115": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "dui",
+        "ge",
+        "zhong",
+        "neng",
+        "yuan",
+        "he",
+        "li",
+        "de",
+        "kai",
+        "fa",
+        "li",
+        "yong"
+      ],
+      "changes": [
+        {
+          "index": 7,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "5151": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "zhi",
+        "jin",
+        "bi",
+        "jiao",
+        "wan",
+        "zheng",
+        "de",
+        "bao",
+        "chi",
+        "zhe",
+        "ming",
+        "dai",
+        "jiang",
+        "nan",
+        "han",
+        "zu",
+        "wen",
+        "hua",
+        "de",
+        "xing",
+        "shi",
+        "yu",
+        "nei",
+        "rong"
+      ],
+      "changes": [
+        {
+          "index": 6,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "5193": {
+      "verdict": "keep_original",
+      "final": [
+        "ji",
+        "qi",
+        "hai",
+        "mei",
+        "yong",
+        "zan",
+        "shi",
+        "bu",
+        "zuo",
+        "ping",
+        "jia"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "暂 保留 zan，未采纳 G2PW 的 zhan。"
+    },
+    "5225": {
+      "verdict": "keep_original",
+      "final": [
+        "shui",
+        "mai",
+        "shui",
+        "shang",
+        "dang"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei；谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "5243": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "sui",
+        "ran",
+        "shi",
+        "jian",
+        "bi",
+        "jiao",
+        "chang"
+      ],
+      "changes": [
+        {
+          "index": 6,
+          "char": "长",
+          "original": "zhang",
+          "g2pw": "chang",
+          "final": "chang",
+          "reason": "“长”表长度/长久，读 cháng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "5246": {
+      "verdict": "keep_original",
+      "final": [
+        "shui",
+        "zhong",
+        "wu",
+        "fan",
+        "zhe",
+        "me",
+        "zao",
+        "chi",
+        "a"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "5265": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "tang",
+        "he",
+        "mian",
+        "mei",
+        "fen",
+        "kai",
+        "cheng",
+        "fang"
+      ],
+      "changes": [
+        {
+          "index": 1,
+          "char": "和",
+          "original": "huo",
+          "g2pw": "he",
+          "final": "he",
+          "reason": "连词“和”读 hé"
+        },
+        {
+          "index": 6,
+          "char": "盛",
+          "original": "sheng",
+          "g2pw": "cheng",
+          "final": "cheng",
+          "reason": "“盛放/盛过”的“盛”读 chéng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "5266": {
+      "verdict": "keep_original",
+      "final": [
+        "yi",
+        "ge",
+        "ban",
+        "xiao",
+        "shi",
+        "ei"
+      ],
+      "changes": [],
+      "confidence": "medium",
+      "note": "句末叹词“诶”读 éi/ei，保留原音 ei；G2PW 的 ai 为“诶”的另一读法，不取。"
+    },
+    "5308": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "bi",
+        "xu",
+        "da",
+        "da",
+        "de",
+        "yang",
+        "mei"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "5325": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "ni",
+        "ren",
+        "cuo",
+        "lao",
+        "gong",
+        "le"
+      ],
+      "changes": [
+        {
+          "index": 5,
+          "char": "了",
+          "original": "liao",
+          "g2pw": "le",
+          "final": "le",
+          "reason": "助词“了”读 le"
+        }
+      ],
+      "confidence": "high"
+    },
+    "5329": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "fei",
+        "chang",
+        "ren",
+        "zhen",
+        "de",
+        "zuo",
+        "hao",
+        "ta"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "5330": {
+      "verdict": "keep_original",
+      "final": [
+        "wo",
+        "men",
+        "xu",
+        "yao",
+        "na",
+        "xie",
+        "cheng",
+        "lai",
+        "chao",
+        "zuo",
+        "ma"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "携 保留 xie，未采纳 G2PW 的 xi。"
+    },
+    "5371": {
+      "verdict": "keep_original",
+      "final": [
+        "shui",
+        "lai",
+        "wei",
+        "di",
+        "lie",
+        "xing",
+        "zheng",
+        "neng",
+        "li",
+        "mai",
+        "dan"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "5380": {
+      "verdict": "keep_original",
+      "final": [
+        "gu",
+        "tian",
+        "le",
+        "jiang",
+        "dai",
+        "shang",
+        "chu",
+        "xi",
+        "qing",
+        "gong"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "乐 保留 le，未采纳 G2PW 的 yue。"
+    },
+    "5398": {
+      "verdict": "mixed",
+      "final": [
+        "chi",
+        "xue",
+        "bo",
+        "sha",
+        "nei",
+        "yi",
+        "yan",
+        "yi",
+        "lu",
+        "lin",
+        "xian",
+        "zi"
+      ],
+      "changes": [
+        {
+          "index": 2,
+          "char": "薄",
+          "original": "bao",
+          "g2pw": "bo",
+          "final": "bo",
+          "reason": "“薄纱”规范读 bóshā（维基词典注音 bóshā；原 pypinyin 的 báo 为口语读法），采纳 G2PW"
+        }
+      ],
+      "confidence": "medium",
+      "note": "“薄纱”规范读 bóshā（维基词典注音 bóshā，原 pypinyin 的 báo 仅为口语音），故“薄”采纳 G2PW 的 bo；“绿林”读 lùlín，保留原音 lu，不取 G2PW 的 lv。"
+    },
+    "5414": {
+      "verdict": "keep_original",
+      "final": [
+        "bao",
+        "luo",
+        "xue",
+        "ji",
+        "sheng",
+        "li"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "5422": {
+      "verdict": "keep_original",
+      "final": [
+        "xing",
+        "ye",
+        "ji",
+        "jin",
+        "kai",
+        "tong",
+        "zhao",
+        "hang",
+        "ka",
+        "wang",
+        "shang",
+        "zhi",
+        "xiao"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "行 保留 hang，未采纳 G2PW 的 xing。"
+    },
+    "5435": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "ke",
+        "yi",
+        "fu",
+        "ren",
+        "shen",
+        "zai",
+        "zao",
+        "wan"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "参",
+          "original": "can",
+          "g2pw": "shen",
+          "final": "shen",
+          "reason": "“形参/人参”的“参”读 shēn"
+        }
+      ],
+      "confidence": "high"
+    },
+    "5444": {
+      "verdict": "keep_original",
+      "final": [
+        "you",
+        "xue",
+        "kuai",
+        "ye",
+        "bing",
+        "fei",
+        "yi",
+        "chang"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "5446": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "yu",
+        "qu",
+        "he",
+        "bian",
+        "chang"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "长",
+          "original": "zhang",
+          "g2pw": "chang",
+          "final": "chang",
+          "reason": "“长”表长度/长久，读 cháng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "5461": {
+      "verdict": "keep_original",
+      "final": [
+        "yue",
+        "jing",
+        "qi",
+        "jian",
+        "you",
+        "yu",
+        "pen",
+        "qiang",
+        "chong",
+        "xue",
+        "ji",
+        "qian",
+        "lie",
+        "xian",
+        "su",
+        "sheng",
+        "gao"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "5476": {
+      "verdict": "keep_original",
+      "final": [
+        "xue",
+        "chang",
+        "gui",
+        "deng",
+        "xiang",
+        "guan",
+        "de",
+        "jian",
+        "cha",
+        "ming",
+        "que",
+        "ji",
+        "bing",
+        "de",
+        "zhen",
+        "duan"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "5481": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "yi",
+        "jing",
+        "hen",
+        "chang",
+        "shi",
+        "jian",
+        "le"
+      ],
+      "changes": [
+        {
+          "index": 3,
+          "char": "长",
+          "original": "zhang",
+          "g2pw": "chang",
+          "final": "chang",
+          "reason": "“长”表长度/长久，读 cháng"
+        }
+      ],
+      "confidence": "high"
+    },
+    "5482": {
+      "verdict": "keep_original",
+      "final": [
+        "ge",
+        "shu",
+        "bu",
+        "duo",
+        "ye",
+        "ke",
+        "zan",
+        "bu",
+        "zhi",
+        "liao"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "暂 保留 zan，未采纳 G2PW 的 zhan。"
+    },
+    "5540": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "zang",
+        "wu",
+        "bei",
+        "zhui",
+        "jiao",
+        "bing",
+        "fa",
+        "huan",
+        "bei",
+        "hai",
+        "ren"
+      ],
+      "changes": [
+        {
+          "index": 7,
+          "char": "还",
+          "original": "hai",
+          "g2pw": "huan",
+          "final": "huan",
+          "reason": "“还”作“归还/返回”义时读 huán"
+        }
+      ],
+      "confidence": "high"
+    },
+    "5545": {
+      "verdict": "keep_original",
+      "final": [
+        "yong",
+        "sui",
+        "shen",
+        "xie",
+        "dai",
+        "de",
+        "qian",
+        "zi",
+        "jian",
+        "kai",
+        "che",
+        "suo"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "携 保留 xie，未采纳 G2PW 的 xi。"
+    },
+    "5547": {
+      "verdict": "keep_original",
+      "final": [
+        "zhu",
+        "dong",
+        "dao",
+        "luan",
+        "nan",
+        "xian",
+        "ba",
+        "chi",
+        "gang",
+        "zhen",
+        "pai",
+        "chu",
+        "suo",
+        "tou",
+        "an"
+      ],
+      "changes": [],
+      "confidence": "medium",
+      "note": "“扒齿港镇”（河北滦南）通行拼写为 Bachigang（英文维基百科条目名，中文维基同条目链至 Bachigang），按标准拼音“扒”读 bā，保留原音；G2PW 的 pa 未采纳。"
+    },
+    "5555": {
+      "verdict": "keep_original",
+      "final": [
+        "shui",
+        "ye",
+        "shuo",
+        "bu",
+        "zhun",
+        "zhe",
+        "zhong",
+        "yi",
+        "bian",
+        "shi",
+        "hao",
+        "de",
+        "hai",
+        "shi",
+        "huai",
+        "de"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    },
+    "5578": {
+      "verdict": "keep_original",
+      "final": [
+        "leng",
+        "xue",
+        "geng",
+        "yong",
+        "xin",
+        "de",
+        "ting",
+        "zhe"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "5585": {
+      "verdict": "keep_original",
+      "final": [
+        "yi",
+        "ceng",
+        "qing",
+        "ai",
+        "yun",
+        "wang",
+        "xia",
+        "ya",
+        "zhe",
+        "lun",
+        "dan",
+        "huang",
+        "ye",
+        "shi",
+        "de",
+        "hong",
+        "ri"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "似 保留 shi，未采纳 G2PW 的 si。"
+    },
+    "5605": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "ben",
+        "jie",
+        "ming",
+        "gui",
+        "mi",
+        "de",
+        "xiao",
+        "le",
+        "xiao"
+      ],
+      "changes": [
+        {
+          "index": 5,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "5607": {
+      "verdict": "accept_g2pw",
+      "final": [
+        "jiao",
+        "bu",
+        "wu",
+        "sheng",
+        "de",
+        "luo",
+        "zai",
+        "luo",
+        "xuan",
+        "xing",
+        "di",
+        "zhuan",
+        "shang"
+      ],
+      "changes": [
+        {
+          "index": 4,
+          "char": "地",
+          "original": "di",
+          "g2pw": "de",
+          "final": "de",
+          "reason": "状语助词“地”读 de（“咋地”同）"
+        }
+      ],
+      "confidence": "high"
+    },
+    "5652": {
+      "verdict": "keep_original",
+      "final": [
+        "zeng",
+        "qiang",
+        "le",
+        "wo",
+        "men",
+        "zai",
+        "wan",
+        "he",
+        "zhi",
+        "shang",
+        "zheng",
+        "zhu",
+        "feng",
+        "de",
+        "di",
+        "qi"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "壑 保留 he，未采纳 G2PW 的 huo。"
+    },
+    "5655": {
+      "verdict": "keep_original",
+      "final": [
+        "mian",
+        "dui",
+        "zhu",
+        "li",
+        "lu",
+        "chu",
+        "wei",
+        "nan",
+        "de",
+        "lian",
+        "se"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "露 保留 lu，未采纳 G2PW 的 lou。"
+    },
+    "5694": {
+      "verdict": "keep_original",
+      "final": [
+        "ji",
+        "xing",
+        "huo",
+        "man",
+        "xing",
+        "jiu",
+        "jing",
+        "she",
+        "ru",
+        "ke",
+        "neng",
+        "yi",
+        "mou",
+        "zhong",
+        "bu",
+        "ke",
+        "yu",
+        "zhi",
+        "de",
+        "fang",
+        "shi",
+        "zeng",
+        "qiang",
+        "huo",
+        "zhe",
+        "jian",
+        "ruo",
+        "ge",
+        "lie",
+        "mei",
+        "niao",
+        "pian",
+        "de",
+        "jiang",
+        "xue",
+        "tang",
+        "zuo",
+        "yong"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "血 保留 xue，未采纳 G2PW 的 xie。"
+    },
+    "5719": {
+      "verdict": "keep_original",
+      "final": [
+        "na",
+        "lan",
+        "xing",
+        "de",
+        "zhi",
+        "ji",
+        "yi",
+        "ren",
+        "shui",
+        "shi"
+      ],
+      "changes": [],
+      "confidence": "high",
+      "note": "谁 保留 shui，未采纳 G2PW 的 shei。"
+    }
+  },
+  "other_issues": [
+    {
+      "case_id": "4244",
+      "sentence": "设置了炮台和了望塔",
+      "index": 6,
+      "char": "了",
+      "original": "le",
+      "g2pw": "le",
+      "suggested": "liao",
+      "reason": "“了望塔”即“瞭望塔”，读 liàowàngtǎ；“了”在此读 liào。两家标注均为 le，但该位置不在 diffs 内，未改动。"
+    }
+  ]
+}

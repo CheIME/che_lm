@@ -1,0 +1,13939 @@
+{
+ "meta": {
+  "source_cases": "evals\\rime\\cases\\nova_full.json",
+  "generated_at": "2026-12-31 12:37:53",
+  "g2pw_model_dir": "D:\\coding\\che_lm\\G2PWModel",
+  "g2pw_device": "cuda",
+  "batch_size": 256,
+  "n_cases": 5725,
+  "normalize": "no-tone mainland pinyin (normalize_syl), u:->v",
+  "not_reviewed_yet": true
+ },
+ "summary": {
+  "n_sentences": 5725,
+  "same_sentences": 5409,
+  "different_sentences": 316,
+  "total_char_positions": 61134,
+  "different_char_positions": 335
+ },
+ "top_char_changes": [
+  {
+   "char": "血",
+   "original": "xue",
+   "g2pw": "xie",
+   "count": 35
+  },
+  {
+   "char": "地",
+   "original": "di",
+   "g2pw": "de",
+   "count": 33
+  },
+  {
+   "char": "谁",
+   "original": "shui",
+   "g2pw": "shei",
+   "count": 31
+  },
+  {
+   "char": "长",
+   "original": "zhang",
+   "g2pw": "chang",
+   "count": 23
+  },
+  {
+   "char": "暂",
+   "original": "zan",
+   "g2pw": "zhan",
+   "count": 10
+  },
+  {
+   "char": "得",
+   "original": "de",
+   "g2pw": "dei",
+   "count": 10
+  },
+  {
+   "char": "行",
+   "original": "hang",
+   "g2pw": "xing",
+   "count": 9
+  },
+  {
+   "char": "熟",
+   "original": "shu",
+   "g2pw": "shou",
+   "count": 8
+  },
+  {
+   "char": "重",
+   "original": "zhong",
+   "g2pw": "chong",
+   "count": 7
+  },
+  {
+   "char": "括",
+   "original": "kuo",
+   "g2pw": "gua",
+   "count": 6
+  },
+  {
+   "char": "了",
+   "original": "liao",
+   "g2pw": "le",
+   "count": 6
+  },
+  {
+   "char": "携",
+   "original": "xie",
+   "g2pw": "xi",
+   "count": 6
+  },
+  {
+   "char": "还",
+   "original": "hai",
+   "g2pw": "huan",
+   "count": 5
+  },
+  {
+   "char": "似",
+   "original": "shi",
+   "g2pw": "si",
+   "count": 5
+  },
+  {
+   "char": "么",
+   "original": "me",
+   "g2pw": "ma",
+   "count": 5
+  },
+  {
+   "char": "的",
+   "original": "di",
+   "g2pw": "de",
+   "count": 5
+  },
+  {
+   "char": "薄",
+   "original": "bao",
+   "g2pw": "bo",
+   "count": 5
+  },
+  {
+   "char": "调",
+   "original": "diao",
+   "g2pw": "tiao",
+   "count": 4
+  },
+  {
+   "char": "都",
+   "original": "du",
+   "g2pw": "dou",
+   "count": 4
+  },
+  {
+   "char": "曝",
+   "original": "bao",
+   "g2pw": "pu",
+   "count": 4
+  },
+  {
+   "char": "柏",
+   "original": "bai",
+   "g2pw": "bo",
+   "count": 4
+  },
+  {
+   "char": "勒",
+   "original": "lei",
+   "g2pw": "le",
+   "count": 4
+  },
+  {
+   "char": "长",
+   "original": "chang",
+   "g2pw": "zhang",
+   "count": 3
+  },
+  {
+   "char": "塞",
+   "original": "sai",
+   "g2pw": "se",
+   "count": 3
+  },
+  {
+   "char": "呗",
+   "original": "bei",
+   "g2pw": "bai",
+   "count": 3
+  },
+  {
+   "char": "粘",
+   "original": "zhan",
+   "g2pw": "nian",
+   "count": 3
+  },
+  {
+   "char": "了",
+   "original": "le",
+   "g2pw": "liao",
+   "count": 3
+  },
+  {
+   "char": "椎",
+   "original": "chui",
+   "g2pw": "zhui",
+   "count": 3
+  },
+  {
+   "char": "露",
+   "original": "lu",
+   "g2pw": "lou",
+   "count": 3
+  },
+  {
+   "char": "模",
+   "original": "mu",
+   "g2pw": "mo",
+   "count": 3
+  },
+  {
+   "char": "骤",
+   "original": "zhou",
+   "g2pw": "zou",
+   "count": 3
+  },
+  {
+   "char": "校",
+   "original": "jiao",
+   "g2pw": "xiao",
+   "count": 2
+  },
+  {
+   "char": "佛",
+   "original": "fu",
+   "g2pw": "fo",
+   "count": 2
+  },
+  {
+   "char": "咋",
+   "original": "za",
+   "g2pw": "zha",
+   "count": 2
+  },
+  {
+   "char": "聘",
+   "original": "pin",
+   "g2pw": "ping",
+   "count": 2
+  },
+  {
+   "char": "大",
+   "original": "da",
+   "g2pw": "dai",
+   "count": 2
+  },
+  {
+   "char": "绿",
+   "original": "lu",
+   "g2pw": "lv",
+   "count": 2
+  },
+  {
+   "char": "怜",
+   "original": "lian",
+   "g2pw": "ling",
+   "count": 2
+  },
+  {
+   "char": "卜",
+   "original": "bo",
+   "g2pw": "bu",
+   "count": 2
+  },
+  {
+   "char": "唑",
+   "original": "zuo",
+   "g2pw": "shi",
+   "count": 2
+  },
+  {
+   "char": "行",
+   "original": "xing",
+   "g2pw": "hang",
+   "count": 2
+  },
+  {
+   "char": "着",
+   "original": "zhuo",
+   "g2pw": "zhe",
+   "count": 2
+  },
+  {
+   "char": "乐",
+   "original": "le",
+   "g2pw": "yue",
+   "count": 2
+  },
+  {
+   "char": "和",
+   "original": "huo",
+   "g2pw": "he",
+   "count": 2
+  },
+  {
+   "char": "盛",
+   "original": "sheng",
+   "g2pw": "cheng",
+   "count": 2
+  },
+  {
+   "char": "参",
+   "original": "can",
+   "g2pw": "shen",
+   "count": 2
+  },
+  {
+   "char": "苹",
+   "original": "ping",
+   "g2pw": "pin",
+   "count": 1
+  },
+  {
+   "char": "柞",
+   "original": "zha",
+   "g2pw": "zuo",
+   "count": 1
+  },
+  {
+   "char": "提",
+   "original": "di",
+   "g2pw": "ti",
+   "count": 1
+  },
+  {
+   "char": "攒",
+   "original": "zan",
+   "g2pw": "cuan",
+   "count": 1
+  },
+  {
+   "char": "仔",
+   "original": "zai",
+   "g2pw": "zi",
+   "count": 1
+  },
+  {
+   "char": "从",
+   "original": "cong",
+   "g2pw": "zong",
+   "count": 1
+  },
+  {
+   "char": "癌",
+   "original": "ai",
+   "g2pw": "yan",
+   "count": 1
+  },
+  {
+   "char": "着",
+   "original": "zhe",
+   "g2pw": "zhuo",
+   "count": 1
+  },
+  {
+   "char": "尾",
+   "original": "yi",
+   "g2pw": "wei",
+   "count": 1
+  },
+  {
+   "char": "捋",
+   "original": "lv",
+   "g2pw": "le",
+   "count": 1
+  },
+  {
+   "char": "怔",
+   "original": "zheng",
+   "g2pw": "leng",
+   "count": 1
+  },
+  {
+   "char": "吖",
+   "original": "a",
+   "g2pw": "ya",
+   "count": 1
+  },
+  {
+   "char": "没",
+   "original": "mei",
+   "g2pw": "mo",
+   "count": 1
+  },
+  {
+   "char": "咋",
+   "original": "za",
+   "g2pw": "ze",
+   "count": 1
+  }
+ ],
+ "diffs": [
+  {
+   "case_id": "2",
+   "domain": "ime-cscd",
+   "sentence": "杨苹已因涉嫌受贿罪被提起公诉",
+   "context": "日前，",
+   "original": [
+    "yang",
+    "ping",
+    "yi",
+    "yin",
+    "she",
+    "xian",
+    "shou",
+    "hui",
+    "zui",
+    "bei",
+    "ti",
+    "qi",
+    "gong",
+    "su"
+   ],
+   "g2pw": [
+    "yang",
+    "pin",
+    "yi",
+    "yin",
+    "she",
+    "xian",
+    "shou",
+    "hui",
+    "zui",
+    "bei",
+    "ti",
+    "qi",
+    "gong",
+    "su"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "苹",
+     "original": "ping",
+     "g2pw": "pin"
+    }
+   ]
+  },
+  {
+   "case_id": "9",
+   "domain": "ime-cscd",
+   "sentence": "陕西国家级贫困县柞水县的",
+   "context": "",
+   "original": [
+    "shan",
+    "xi",
+    "guo",
+    "jia",
+    "ji",
+    "pin",
+    "kun",
+    "xian",
+    "zha",
+    "shui",
+    "xian",
+    "de"
+   ],
+   "g2pw": [
+    "shan",
+    "xi",
+    "guo",
+    "jia",
+    "ji",
+    "pin",
+    "kun",
+    "xian",
+    "zuo",
+    "shui",
+    "xian",
+    "de"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "柞",
+     "original": "zha",
+     "g2pw": "zuo"
+    }
+   ]
+  },
+  {
+   "case_id": "13",
+   "domain": "ime-cscd",
+   "sentence": "切尔西也继续暂居积分榜第一的宝座",
+   "context": "1-0埃弗顿，比赛结束前兰帕德直接任意球打在霍华德身上破门，",
+   "original": [
+    "qie",
+    "er",
+    "xi",
+    "ye",
+    "ji",
+    "xu",
+    "zan",
+    "ju",
+    "ji",
+    "fen",
+    "bang",
+    "di",
+    "yi",
+    "de",
+    "bao",
+    "zuo"
+   ],
+   "g2pw": [
+    "qie",
+    "er",
+    "xi",
+    "ye",
+    "ji",
+    "xu",
+    "zhan",
+    "ju",
+    "ji",
+    "fen",
+    "bang",
+    "di",
+    "yi",
+    "de",
+    "bao",
+    "zuo"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "暂",
+     "original": "zan",
+     "g2pw": "zhan"
+    }
+   ]
+  },
+  {
+   "case_id": "33",
+   "domain": "ime-cscd",
+   "sentence": "先以土地向中联信托质借未还",
+   "context": "开发公司套利案，意外查出台北101董事长林鸿明主导整起弊案：",
+   "original": [
+    "xian",
+    "yi",
+    "tu",
+    "di",
+    "xiang",
+    "zhong",
+    "lian",
+    "xin",
+    "tuo",
+    "zhi",
+    "jie",
+    "wei",
+    "hai"
+   ],
+   "g2pw": [
+    "xian",
+    "yi",
+    "tu",
+    "di",
+    "xiang",
+    "zhong",
+    "lian",
+    "xin",
+    "tuo",
+    "zhi",
+    "jie",
+    "wei",
+    "huan"
+   ],
+   "diffs": [
+    {
+     "index": 12,
+     "char": "还",
+     "original": "hai",
+     "g2pw": "huan"
+    }
+   ]
+  },
+  {
+   "case_id": "42",
+   "domain": "ime-cscd",
+   "sentence": "工行上半年的利润比",
+   "context": "利润1232亿元，如果你觉得这数字不够直观，那么小编告诉你，",
+   "original": [
+    "gong",
+    "hang",
+    "shang",
+    "ban",
+    "nian",
+    "de",
+    "li",
+    "run",
+    "bi"
+   ],
+   "g2pw": [
+    "gong",
+    "xing",
+    "shang",
+    "ban",
+    "nian",
+    "de",
+    "li",
+    "run",
+    "bi"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "行",
+     "original": "hang",
+     "g2pw": "xing"
+    }
+   ]
+  },
+  {
+   "case_id": "66",
+   "domain": "csc-lemon-car",
+   "sentence": "都忘了滴滴事实给乘客包括折腾者带来了出行的便利",
+   "context": "天天折腾,鸡蛋挑骨,",
+   "original": [
+    "dou",
+    "wang",
+    "le",
+    "di",
+    "di",
+    "shi",
+    "shi",
+    "gei",
+    "cheng",
+    "ke",
+    "bao",
+    "kuo",
+    "zhe",
+    "teng",
+    "zhe",
+    "dai",
+    "lai",
+    "le",
+    "chu",
+    "xing",
+    "de",
+    "bian",
+    "li"
+   ],
+   "g2pw": [
+    "dou",
+    "wang",
+    "le",
+    "di",
+    "di",
+    "shi",
+    "shi",
+    "gei",
+    "cheng",
+    "ke",
+    "bao",
+    "gua",
+    "zhe",
+    "teng",
+    "zhe",
+    "dai",
+    "lai",
+    "le",
+    "chu",
+    "xing",
+    "de",
+    "bian",
+    "li"
+   ],
+   "diffs": [
+    {
+     "index": 11,
+     "char": "括",
+     "original": "kuo",
+     "g2pw": "gua"
+    }
+   ]
+  },
+  {
+   "case_id": "132",
+   "domain": "csc-lemon-cot",
+   "sentence": "办理车辆过户或转籍手续时工商行政管理部门留存一份",
+   "context": "甲、乙双方各持一份,",
+   "original": [
+    "ban",
+    "li",
+    "che",
+    "liang",
+    "guo",
+    "hu",
+    "huo",
+    "zhuan",
+    "ji",
+    "shou",
+    "xu",
+    "shi",
+    "gong",
+    "shang",
+    "hang",
+    "zheng",
+    "guan",
+    "li",
+    "bu",
+    "men",
+    "liu",
+    "cun",
+    "yi",
+    "fen"
+   ],
+   "g2pw": [
+    "ban",
+    "li",
+    "che",
+    "liang",
+    "guo",
+    "hu",
+    "huo",
+    "zhuan",
+    "ji",
+    "shou",
+    "xu",
+    "shi",
+    "gong",
+    "shang",
+    "xing",
+    "zheng",
+    "guan",
+    "li",
+    "bu",
+    "men",
+    "liu",
+    "cun",
+    "yi",
+    "fen"
+   ],
+   "diffs": [
+    {
+     "index": 14,
+     "char": "行",
+     "original": "hang",
+     "g2pw": "xing"
+    }
+   ]
+  },
+  {
+   "case_id": "193",
+   "domain": "csc-lemon-enc",
+   "sentence": "我们怒不可遏地喘息着",
+   "context": "",
+   "original": [
+    "wo",
+    "men",
+    "nu",
+    "bu",
+    "ke",
+    "e",
+    "di",
+    "chuan",
+    "xi",
+    "zhe"
+   ],
+   "g2pw": [
+    "wo",
+    "men",
+    "nu",
+    "bu",
+    "ke",
+    "e",
+    "de",
+    "chuan",
+    "xi",
+    "zhe"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "198",
+   "domain": "csc-lemon-enc",
+   "sentence": "为了避免游戏时间过于长导致玩家疲惫",
+   "context": "",
+   "original": [
+    "wei",
+    "le",
+    "bi",
+    "mian",
+    "you",
+    "xi",
+    "shi",
+    "jian",
+    "guo",
+    "yu",
+    "zhang",
+    "dao",
+    "zhi",
+    "wan",
+    "jia",
+    "pi",
+    "bei"
+   ],
+   "g2pw": [
+    "wei",
+    "le",
+    "bi",
+    "mian",
+    "you",
+    "xi",
+    "shi",
+    "jian",
+    "guo",
+    "yu",
+    "chang",
+    "dao",
+    "zhi",
+    "wan",
+    "jia",
+    "pi",
+    "bei"
+   ],
+   "diffs": [
+    {
+     "index": 10,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "199",
+   "domain": "csc-lemon-enc",
+   "sentence": "雄性前足跗节上长毛",
+   "context": "腹部较短,眼上无毛,",
+   "original": [
+    "xiong",
+    "xing",
+    "qian",
+    "zu",
+    "fu",
+    "jie",
+    "shang",
+    "chang",
+    "mao"
+   ],
+   "g2pw": [
+    "xiong",
+    "xing",
+    "qian",
+    "zu",
+    "fu",
+    "jie",
+    "shang",
+    "zhang",
+    "mao"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "长",
+     "original": "chang",
+     "g2pw": "zhang"
+    }
+   ]
+  },
+  {
+   "case_id": "203",
+   "domain": "csc-lemon-enc",
+   "sentence": "具有校验复合量程被检表的优点",
+   "context": "1、手持式压力泵结构简单、操作省力,正负压集于一体,",
+   "original": [
+    "ju",
+    "you",
+    "jiao",
+    "yan",
+    "fu",
+    "he",
+    "liang",
+    "cheng",
+    "bei",
+    "jian",
+    "biao",
+    "de",
+    "you",
+    "dian"
+   ],
+   "g2pw": [
+    "ju",
+    "you",
+    "xiao",
+    "yan",
+    "fu",
+    "he",
+    "liang",
+    "cheng",
+    "bei",
+    "jian",
+    "biao",
+    "de",
+    "you",
+    "dian"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "校",
+     "original": "jiao",
+     "g2pw": "xiao"
+    }
+   ]
+  },
+  {
+   "case_id": "232",
+   "domain": "csc-lemon-enc",
+   "sentence": "预防高血压",
+   "context": "蜜含有丰富的钾,能促使人体排出多余的钠离子,",
+   "original": [
+    "yu",
+    "fang",
+    "gao",
+    "xue",
+    "ya"
+   ],
+   "g2pw": [
+    "yu",
+    "fang",
+    "gao",
+    "xie",
+    "ya"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "280",
+   "domain": "csc-lemon-gam",
+   "sentence": "我仿佛听到她心内之声",
+   "context": "木微霜郑重地将金匣端到我面前,目光烁烁,",
+   "original": [
+    "wo",
+    "fang",
+    "fu",
+    "ting",
+    "dao",
+    "ta",
+    "xin",
+    "nei",
+    "zhi",
+    "sheng"
+   ],
+   "g2pw": [
+    "wo",
+    "fang",
+    "fo",
+    "ting",
+    "dao",
+    "ta",
+    "xin",
+    "nei",
+    "zhi",
+    "sheng"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "佛",
+     "original": "fu",
+     "g2pw": "fo"
+    }
+   ]
+  },
+  {
+   "case_id": "289",
+   "domain": "csc-lemon-gam",
+   "sentence": "我这症状似和她前期有几分相似",
+   "context": "说起财主夫人,俞先生你可一定要帮我看看,",
+   "original": [
+    "wo",
+    "zhe",
+    "zheng",
+    "zhuang",
+    "shi",
+    "he",
+    "ta",
+    "qian",
+    "qi",
+    "you",
+    "ji",
+    "fen",
+    "xiang",
+    "si"
+   ],
+   "g2pw": [
+    "wo",
+    "zhe",
+    "zheng",
+    "zhuang",
+    "si",
+    "he",
+    "ta",
+    "qian",
+    "qi",
+    "you",
+    "ji",
+    "fen",
+    "xiang",
+    "si"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "似",
+     "original": "shi",
+     "g2pw": "si"
+    }
+   ]
+  },
+  {
+   "case_id": "303",
+   "domain": "csc-lemon-gam",
+   "sentence": "世上有恶人需提防",
+   "context": "吗?[v][n]这说不定还是一件好事。他们身体力行地告诉你,",
+   "original": [
+    "shi",
+    "shang",
+    "you",
+    "e",
+    "ren",
+    "xu",
+    "di",
+    "fang"
+   ],
+   "g2pw": [
+    "shi",
+    "shang",
+    "you",
+    "e",
+    "ren",
+    "xu",
+    "ti",
+    "fang"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "提",
+     "original": "di",
+     "g2pw": "ti"
+    }
+   ]
+  },
+  {
+   "case_id": "311",
+   "domain": "csc-lemon-mec",
+   "sentence": "日常时间坚持快步走或慢跑增加臀部肌肉力量也能较好地缓解疼痛",
+   "context": "",
+   "original": [
+    "ri",
+    "chang",
+    "shi",
+    "jian",
+    "jian",
+    "chi",
+    "kuai",
+    "bu",
+    "zou",
+    "huo",
+    "man",
+    "pao",
+    "zeng",
+    "jia",
+    "tun",
+    "bu",
+    "ji",
+    "rou",
+    "li",
+    "liang",
+    "ye",
+    "neng",
+    "jiao",
+    "hao",
+    "di",
+    "huan",
+    "jie",
+    "teng",
+    "tong"
+   ],
+   "g2pw": [
+    "ri",
+    "chang",
+    "shi",
+    "jian",
+    "jian",
+    "chi",
+    "kuai",
+    "bu",
+    "zou",
+    "huo",
+    "man",
+    "pao",
+    "zeng",
+    "jia",
+    "tun",
+    "bu",
+    "ji",
+    "rou",
+    "li",
+    "liang",
+    "ye",
+    "neng",
+    "jiao",
+    "hao",
+    "de",
+    "huan",
+    "jie",
+    "teng",
+    "tong"
+   ],
+   "diffs": [
+    {
+     "index": 24,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "326",
+   "domain": "csc-lemon-mec",
+   "sentence": "肠镜查验是能够立即清楚地观察肠道内的状况",
+   "context": "",
+   "original": [
+    "chang",
+    "jing",
+    "cha",
+    "yan",
+    "shi",
+    "neng",
+    "gou",
+    "li",
+    "ji",
+    "qing",
+    "chu",
+    "di",
+    "guan",
+    "cha",
+    "chang",
+    "dao",
+    "nei",
+    "de",
+    "zhuang",
+    "kuang"
+   ],
+   "g2pw": [
+    "chang",
+    "jing",
+    "cha",
+    "yan",
+    "shi",
+    "neng",
+    "gou",
+    "li",
+    "ji",
+    "qing",
+    "chu",
+    "de",
+    "guan",
+    "cha",
+    "chang",
+    "dao",
+    "nei",
+    "de",
+    "zhuang",
+    "kuang"
+   ],
+   "diffs": [
+    {
+     "index": 11,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "340",
+   "domain": "csc-lemon-mec",
+   "sentence": "不要盲目等待血管瘤自愈",
+   "context": "身上出现血管瘤时,要及时到医院进行相关的检查和治疗,",
+   "original": [
+    "bu",
+    "yao",
+    "mang",
+    "mu",
+    "deng",
+    "dai",
+    "xue",
+    "guan",
+    "liu",
+    "zi",
+    "yu"
+   ],
+   "g2pw": [
+    "bu",
+    "yao",
+    "mang",
+    "mu",
+    "deng",
+    "dai",
+    "xie",
+    "guan",
+    "liu",
+    "zi",
+    "yu"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "343",
+   "domain": "csc-lemon-mec",
+   "sentence": "脖子上起的痘痘如果长时间不消退",
+   "context": "",
+   "original": [
+    "bo",
+    "zi",
+    "shang",
+    "qi",
+    "de",
+    "dou",
+    "dou",
+    "ru",
+    "guo",
+    "zhang",
+    "shi",
+    "jian",
+    "bu",
+    "xiao",
+    "tui"
+   ],
+   "g2pw": [
+    "bo",
+    "zi",
+    "shang",
+    "qi",
+    "de",
+    "dou",
+    "dou",
+    "ru",
+    "guo",
+    "chang",
+    "shi",
+    "jian",
+    "bu",
+    "xiao",
+    "tui"
+   ],
+   "diffs": [
+    {
+     "index": 9,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "347",
+   "domain": "csc-lemon-mec",
+   "sentence": "由于凝血因子的消耗和继发性纤溶导致严重出血",
+   "context": "另一方面,",
+   "original": [
+    "you",
+    "yu",
+    "ning",
+    "xue",
+    "yin",
+    "zi",
+    "de",
+    "xiao",
+    "hao",
+    "he",
+    "ji",
+    "fa",
+    "xing",
+    "xian",
+    "rong",
+    "dao",
+    "zhi",
+    "yan",
+    "zhong",
+    "chu",
+    "xie"
+   ],
+   "g2pw": [
+    "you",
+    "yu",
+    "ning",
+    "xie",
+    "yin",
+    "zi",
+    "de",
+    "xiao",
+    "hao",
+    "he",
+    "ji",
+    "fa",
+    "xing",
+    "xian",
+    "rong",
+    "dao",
+    "zhi",
+    "yan",
+    "zhong",
+    "chu",
+    "xie"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "360",
+   "domain": "csc-lemon-mec",
+   "sentence": "故角膜塑形镜的效果是暂时的",
+   "context": "但由于角膜具有记忆性,摘掉角膜塑形镜后角膜会复原,",
+   "original": [
+    "gu",
+    "jiao",
+    "mo",
+    "su",
+    "xing",
+    "jing",
+    "de",
+    "xiao",
+    "guo",
+    "shi",
+    "zan",
+    "shi",
+    "de"
+   ],
+   "g2pw": [
+    "gu",
+    "jiao",
+    "mo",
+    "su",
+    "xing",
+    "jing",
+    "de",
+    "xiao",
+    "guo",
+    "shi",
+    "zhan",
+    "shi",
+    "de"
+   ],
+   "diffs": [
+    {
+     "index": 10,
+     "char": "暂",
+     "original": "zan",
+     "g2pw": "zhan"
+    }
+   ]
+  },
+  {
+   "case_id": "370",
+   "domain": "csc-lemon-mec",
+   "sentence": "导致回吸鼻涕带血",
+   "context": "患者鼻腔干燥时毛细血管可能破裂,",
+   "original": [
+    "dao",
+    "zhi",
+    "hui",
+    "xi",
+    "bi",
+    "ti",
+    "dai",
+    "xue"
+   ],
+   "g2pw": [
+    "dao",
+    "zhi",
+    "hui",
+    "xi",
+    "bi",
+    "ti",
+    "dai",
+    "xie"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "374",
+   "domain": "csc-lemon-new",
+   "sentence": "你们攒好钱了吗",
+   "context": "余承东:华为mate20将至,",
+   "original": [
+    "ni",
+    "men",
+    "zan",
+    "hao",
+    "qian",
+    "le",
+    "ma"
+   ],
+   "g2pw": [
+    "ni",
+    "men",
+    "cuan",
+    "hao",
+    "qian",
+    "le",
+    "ma"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "攒",
+     "original": "zan",
+     "g2pw": "cuan"
+    }
+   ]
+  },
+  {
+   "case_id": "386",
+   "domain": "csc-lemon-new",
+   "sentence": "你知道潮汕这个地方么",
+   "context": "",
+   "original": [
+    "ni",
+    "zhi",
+    "dao",
+    "chao",
+    "shan",
+    "zhe",
+    "ge",
+    "di",
+    "fang",
+    "me"
+   ],
+   "g2pw": [
+    "ni",
+    "zhi",
+    "dao",
+    "chao",
+    "shan",
+    "zhe",
+    "ge",
+    "di",
+    "fang",
+    "ma"
+   ],
+   "diffs": [
+    {
+     "index": 9,
+     "char": "么",
+     "original": "me",
+     "g2pw": "ma"
+    }
+   ]
+  },
+  {
+   "case_id": "463",
+   "domain": "csc-lemon-nov",
+   "sentence": "愤恨地瞪着那南宫璇",
+   "context": "玉山在一旁听着,",
+   "original": [
+    "fen",
+    "hen",
+    "di",
+    "deng",
+    "zhe",
+    "na",
+    "nan",
+    "gong",
+    "xuan"
+   ],
+   "g2pw": [
+    "fen",
+    "hen",
+    "de",
+    "deng",
+    "zhe",
+    "na",
+    "nan",
+    "gong",
+    "xuan"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "488",
+   "domain": "csc-lemon-nov",
+   "sentence": "当真能与那些天骄争锋么",
+   "context": "“师父,便是他来,",
+   "original": [
+    "dang",
+    "zhen",
+    "neng",
+    "yu",
+    "na",
+    "xie",
+    "tian",
+    "jiao",
+    "zheng",
+    "feng",
+    "me"
+   ],
+   "g2pw": [
+    "dang",
+    "zhen",
+    "neng",
+    "yu",
+    "na",
+    "xie",
+    "tian",
+    "jiao",
+    "zheng",
+    "feng",
+    "ma"
+   ],
+   "diffs": [
+    {
+     "index": 10,
+     "char": "么",
+     "original": "me",
+     "g2pw": "ma"
+    }
+   ]
+  },
+  {
+   "case_id": "525",
+   "domain": "chat-lccc",
+   "sentence": "像我这月光族我得骗点钱呢呀",
+   "context": "我现在闲的蛋疼 要不要来找我耍",
+   "original": [
+    "xiang",
+    "wo",
+    "zhe",
+    "yue",
+    "guang",
+    "zu",
+    "wo",
+    "de",
+    "pian",
+    "dian",
+    "qian",
+    "ne",
+    "ya"
+   ],
+   "g2pw": [
+    "xiang",
+    "wo",
+    "zhe",
+    "yue",
+    "guang",
+    "zu",
+    "wo",
+    "dei",
+    "pian",
+    "dian",
+    "qian",
+    "ne",
+    "ya"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "得",
+     "original": "de",
+     "g2pw": "dei"
+    }
+   ]
+  },
+  {
+   "case_id": "540",
+   "domain": "chat-lccc",
+   "sentence": "咋地不服奥",
+   "context": "骗银～照片里有你的那张怎嘛回事～ 三角架，",
+   "original": [
+    "za",
+    "di",
+    "bu",
+    "fu",
+    "ao"
+   ],
+   "g2pw": [
+    "zha",
+    "de",
+    "bu",
+    "fu",
+    "ao"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "咋",
+     "original": "za",
+     "g2pw": "zha"
+    },
+    {
+     "index": 1,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "566",
+   "domain": "chat-kdconv",
+   "sentence": "这么好的影片知道是谁执导的吗",
+   "context": "票房冠军，还获得了香港电影金像奖最佳新演员提名。 可不是吗，",
+   "original": [
+    "zhe",
+    "me",
+    "hao",
+    "de",
+    "ying",
+    "pian",
+    "zhi",
+    "dao",
+    "shi",
+    "shui",
+    "zhi",
+    "dao",
+    "de",
+    "ma"
+   ],
+   "g2pw": [
+    "zhe",
+    "me",
+    "hao",
+    "de",
+    "ying",
+    "pian",
+    "zhi",
+    "dao",
+    "shi",
+    "shei",
+    "zhi",
+    "dao",
+    "de",
+    "ma"
+   ],
+   "diffs": [
+    {
+     "index": 9,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "575",
+   "domain": "chat-kdconv",
+   "sentence": "你没感觉么",
+   "context": "司没少出卖座的电影。 反正也是。不过这部片的主演都挺大牌的，",
+   "original": [
+    "ni",
+    "mei",
+    "gan",
+    "jue",
+    "me"
+   ],
+   "g2pw": [
+    "ni",
+    "mei",
+    "gan",
+    "jue",
+    "ma"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "么",
+     "original": "me",
+     "g2pw": "ma"
+    }
+   ]
+  },
+  {
+   "case_id": "587",
+   "domain": "chat-kdconv",
+   "sentence": "谁不知道他是日本著名的动画导演",
+   "context": "曲家久石让也合力创作工作室。 都是大人物啊，龙尤其是宫崎骏，",
+   "original": [
+    "shui",
+    "bu",
+    "zhi",
+    "dao",
+    "ta",
+    "shi",
+    "ri",
+    "ben",
+    "zhu",
+    "ming",
+    "de",
+    "dong",
+    "hua",
+    "dao",
+    "yan"
+   ],
+   "g2pw": [
+    "shei",
+    "bu",
+    "zhi",
+    "dao",
+    "ta",
+    "shi",
+    "ri",
+    "ben",
+    "zhu",
+    "ming",
+    "de",
+    "dong",
+    "hua",
+    "dao",
+    "yan"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "591",
+   "domain": "chat-kdconv",
+   "sentence": "知道编剧是谁吗",
+   "context": "92年的影片。 还记得是什么类型的影片吗？ 这是一部剧情片，",
+   "original": [
+    "zhi",
+    "dao",
+    "bian",
+    "ju",
+    "shi",
+    "shui",
+    "ma"
+   ],
+   "g2pw": [
+    "zhi",
+    "dao",
+    "bian",
+    "ju",
+    "shi",
+    "shei",
+    "ma"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "598",
+   "domain": "chat-kdconv",
+   "sentence": "知道影片编剧是谁吗",
+   "context": "公司出品的呢？ 出品公司是Les Films Corona，",
+   "original": [
+    "zhi",
+    "dao",
+    "ying",
+    "pian",
+    "bian",
+    "ju",
+    "shi",
+    "shui",
+    "ma"
+   ],
+   "g2pw": [
+    "zhi",
+    "dao",
+    "ying",
+    "pian",
+    "bian",
+    "ju",
+    "shi",
+    "shei",
+    "ma"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "603",
+   "domain": "chat-kdconv",
+   "sentence": "还有谁我也不知道了",
+   "context": "他的我就记不住了。 我知道的还有迭戈·佩雷蒂与里卡杜·达林，",
+   "original": [
+    "hai",
+    "you",
+    "shui",
+    "wo",
+    "ye",
+    "bu",
+    "zhi",
+    "dao",
+    "le"
+   ],
+   "g2pw": [
+    "hai",
+    "you",
+    "shei",
+    "wo",
+    "ye",
+    "bu",
+    "zhi",
+    "dao",
+    "le"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "604",
+   "domain": "chat-kdconv",
+   "sentence": "在我心中永远还是那个星仔",
+   "context": "当年那个风采了。 这有什么关系，他的电影我都是定期重复观看，",
+   "original": [
+    "zai",
+    "wo",
+    "xin",
+    "zhong",
+    "yong",
+    "yuan",
+    "hai",
+    "shi",
+    "na",
+    "ge",
+    "xing",
+    "zai"
+   ],
+   "g2pw": [
+    "zai",
+    "wo",
+    "xin",
+    "zhong",
+    "yong",
+    "yuan",
+    "hai",
+    "shi",
+    "na",
+    "ge",
+    "xing",
+    "zi"
+   ],
+   "diffs": [
+    {
+     "index": 11,
+     "char": "仔",
+     "original": "zai",
+     "g2pw": "zi"
+    }
+   ]
+  },
+  {
+   "case_id": "622",
+   "domain": "chat-kdconv",
+   "sentence": "这张专辑的制作人是谁啊",
+   "context": "寞》吗？ 还真听过，它是2000.04.12发行的。 是的，",
+   "original": [
+    "zhe",
+    "zhang",
+    "zhuan",
+    "ji",
+    "de",
+    "zhi",
+    "zuo",
+    "ren",
+    "shi",
+    "shui",
+    "a"
+   ],
+   "g2pw": [
+    "zhe",
+    "zhang",
+    "zhuan",
+    "ji",
+    "de",
+    "zhi",
+    "zuo",
+    "ren",
+    "shi",
+    "shei",
+    "a"
+   ],
+   "diffs": [
+    {
+     "index": 9,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "665",
+   "domain": "subtitle",
+   "sentence": "塞琳娜现在没事了吧",
+   "context": "你今天不必来工作 工作让我不想事",
+   "original": [
+    "sai",
+    "lin",
+    "na",
+    "xian",
+    "zai",
+    "mei",
+    "shi",
+    "le",
+    "ba"
+   ],
+   "g2pw": [
+    "se",
+    "lin",
+    "na",
+    "xian",
+    "zai",
+    "mei",
+    "shi",
+    "le",
+    "ba"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "塞",
+     "original": "sai",
+     "g2pw": "se"
+    }
+   ]
+  },
+  {
+   "case_id": "710",
+   "domain": "tech-csdn",
+   "sentence": "先调用刷锅函数",
+   "context": "数。锅里居然是空的，先调用做饭函数。然而上次用完后锅还没刷，",
+   "original": [
+    "xian",
+    "diao",
+    "yong",
+    "shua",
+    "guo",
+    "han",
+    "shu"
+   ],
+   "g2pw": [
+    "xian",
+    "tiao",
+    "yong",
+    "shua",
+    "guo",
+    "han",
+    "shu"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "调",
+     "original": "diao",
+     "g2pw": "tiao"
+    }
+   ]
+  },
+  {
+   "case_id": "764",
+   "domain": "tech-segmentfault",
+   "sentence": "有没有什么成熟的思想想法",
+   "context": "务进程多了，服务进程间的通讯多了，该做那些监控，该怎么监控？",
+   "original": [
+    "you",
+    "mei",
+    "you",
+    "shen",
+    "me",
+    "cheng",
+    "shu",
+    "de",
+    "si",
+    "xiang",
+    "xiang",
+    "fa"
+   ],
+   "g2pw": [
+    "you",
+    "mei",
+    "you",
+    "shen",
+    "me",
+    "cheng",
+    "shou",
+    "de",
+    "si",
+    "xiang",
+    "xiang",
+    "fa"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "熟",
+     "original": "shu",
+     "g2pw": "shou"
+    }
+   ]
+  },
+  {
+   "case_id": "770",
+   "domain": "tech-segmentfault",
+   "sentence": "自己给自己签发呗",
+   "context": "。而且这个证还分三六九等，越权威的越值钱。 不想花钱怎么办？",
+   "original": [
+    "zi",
+    "ji",
+    "gei",
+    "zi",
+    "ji",
+    "qian",
+    "fa",
+    "bei"
+   ],
+   "g2pw": [
+    "zi",
+    "ji",
+    "gei",
+    "zi",
+    "ji",
+    "qian",
+    "fa",
+    "bai"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "呗",
+     "original": "bei",
+     "g2pw": "bai"
+    }
+   ]
+  },
+  {
+   "case_id": "805",
+   "domain": "tech-segmentfault",
+   "sentence": "共粘贴两次",
+   "context": "lo, world!</title>`为粘贴内容的测试结果，",
+   "original": [
+    "gong",
+    "zhan",
+    "tie",
+    "liang",
+    "ci"
+   ],
+   "g2pw": [
+    "gong",
+    "nian",
+    "tie",
+    "liang",
+    "ci"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "粘",
+     "original": "zhan",
+     "g2pw": "nian"
+    }
+   ]
+  },
+  {
+   "case_id": "806",
+   "domain": "tech-segmentfault",
+   "sentence": "一般看项目的兼容性需求",
+   "context": "性了？那这个低版本有没有一个具体的分界点？  看项目需求吧，",
+   "original": [
+    "yi",
+    "ban",
+    "kan",
+    "xiang",
+    "mu",
+    "di",
+    "jian",
+    "rong",
+    "xing",
+    "xu",
+    "qiu"
+   ],
+   "g2pw": [
+    "yi",
+    "ban",
+    "kan",
+    "xiang",
+    "mu",
+    "de",
+    "jian",
+    "rong",
+    "xing",
+    "xu",
+    "qiu"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "的",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "826",
+   "domain": "academic-csl",
+   "sentence": "论述了结合中国城市实际情况",
+   "context": "交通信息融合集成与计算实验等问题;分析了我国城市交通的特点;",
+   "original": [
+    "lun",
+    "shu",
+    "liao",
+    "jie",
+    "he",
+    "zhong",
+    "guo",
+    "cheng",
+    "shi",
+    "shi",
+    "ji",
+    "qing",
+    "kuang"
+   ],
+   "g2pw": [
+    "lun",
+    "shu",
+    "le",
+    "jie",
+    "he",
+    "zhong",
+    "guo",
+    "cheng",
+    "shi",
+    "shi",
+    "ji",
+    "qing",
+    "kuang"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "了",
+     "original": "liao",
+     "g2pw": "le"
+    }
+   ]
+  },
+  {
+   "case_id": "847",
+   "domain": "academic-csl",
+   "sentence": "在行为人无法认识盗窃对象的特殊价值时",
+   "context": "盗窃行为的成立并不需要行为人对盗窃对象的价值有所认识.其次,",
+   "original": [
+    "zai",
+    "hang",
+    "wei",
+    "ren",
+    "wu",
+    "fa",
+    "ren",
+    "shi",
+    "dao",
+    "qie",
+    "dui",
+    "xiang",
+    "de",
+    "te",
+    "shu",
+    "jia",
+    "zhi",
+    "shi"
+   ],
+   "g2pw": [
+    "zai",
+    "xing",
+    "wei",
+    "ren",
+    "wu",
+    "fa",
+    "ren",
+    "shi",
+    "dao",
+    "qie",
+    "dui",
+    "xiang",
+    "de",
+    "te",
+    "shu",
+    "jia",
+    "zhi",
+    "shi"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "行",
+     "original": "hang",
+     "g2pw": "xing"
+    }
+   ]
+  },
+  {
+   "case_id": "894",
+   "domain": "review-shopping",
+   "sentence": "就算带了保护套也比我的手机薄好多",
+   "context": "超薄，",
+   "original": [
+    "jiu",
+    "suan",
+    "dai",
+    "le",
+    "bao",
+    "hu",
+    "tao",
+    "ye",
+    "bi",
+    "wo",
+    "de",
+    "shou",
+    "ji",
+    "bao",
+    "hao",
+    "duo"
+   ],
+   "g2pw": [
+    "jiu",
+    "suan",
+    "dai",
+    "le",
+    "bao",
+    "hu",
+    "tao",
+    "ye",
+    "bi",
+    "wo",
+    "de",
+    "shou",
+    "ji",
+    "bo",
+    "hao",
+    "duo"
+   ],
+   "diffs": [
+    {
+     "index": 13,
+     "char": "薄",
+     "original": "bao",
+     "g2pw": "bo"
+    }
+   ]
+  },
+  {
+   "case_id": "902",
+   "domain": "review-shopping",
+   "sentence": "只能用我华为手机充电器给暂时充电",
+   "context": "刚买的平板，充电器无法插入平板充电，",
+   "original": [
+    "zhi",
+    "neng",
+    "yong",
+    "wo",
+    "hua",
+    "wei",
+    "shou",
+    "ji",
+    "chong",
+    "dian",
+    "qi",
+    "gei",
+    "zan",
+    "shi",
+    "chong",
+    "dian"
+   ],
+   "g2pw": [
+    "zhi",
+    "neng",
+    "yong",
+    "wo",
+    "hua",
+    "wei",
+    "shou",
+    "ji",
+    "chong",
+    "dian",
+    "qi",
+    "gei",
+    "zhan",
+    "shi",
+    "chong",
+    "dian"
+   ],
+   "diffs": [
+    {
+     "index": 12,
+     "char": "暂",
+     "original": "zan",
+     "g2pw": "zhan"
+    }
+   ]
+  },
+  {
+   "case_id": "933",
+   "domain": "review-shopping",
+   "sentence": "结果还得凑单免邮",
+   "context": "不好意思，评价晚了，等优惠活动买的，便宜了一块了，",
+   "original": [
+    "jie",
+    "guo",
+    "hai",
+    "de",
+    "cou",
+    "dan",
+    "mian",
+    "you"
+   ],
+   "g2pw": [
+    "jie",
+    "guo",
+    "hai",
+    "dei",
+    "cou",
+    "dan",
+    "mian",
+    "you"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "得",
+     "original": "de",
+     "g2pw": "dei"
+    }
+   ]
+  },
+  {
+   "case_id": "942",
+   "domain": "review-waimai",
+   "sentence": "肉多饼薄口味好",
+   "context": "",
+   "original": [
+    "rou",
+    "duo",
+    "bing",
+    "bao",
+    "kou",
+    "wei",
+    "hao"
+   ],
+   "g2pw": [
+    "rou",
+    "duo",
+    "bing",
+    "bo",
+    "kou",
+    "wei",
+    "hao"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "薄",
+     "original": "bao",
+     "g2pw": "bo"
+    }
+   ]
+  },
+  {
+   "case_id": "966",
+   "domain": "review-waimai",
+   "sentence": "送餐时间慢得不得了",
+   "context": "",
+   "original": [
+    "song",
+    "can",
+    "shi",
+    "jian",
+    "man",
+    "de",
+    "bu",
+    "de",
+    "le"
+   ],
+   "g2pw": [
+    "song",
+    "can",
+    "shi",
+    "jian",
+    "man",
+    "de",
+    "bu",
+    "de",
+    "liao"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "了",
+     "original": "le",
+     "g2pw": "liao"
+    }
+   ]
+  },
+  {
+   "case_id": "996",
+   "domain": "review-waimai",
+   "sentence": "我不给客服打电话你们就不通知了",
+   "context": "，客服帮催了，然后餐厅才给我来电话。东西多你早点通知可以吗？",
+   "original": [
+    "wo",
+    "bu",
+    "gei",
+    "ke",
+    "fu",
+    "da",
+    "dian",
+    "hua",
+    "ni",
+    "men",
+    "jiu",
+    "bu",
+    "tong",
+    "zhi",
+    "liao"
+   ],
+   "g2pw": [
+    "wo",
+    "bu",
+    "gei",
+    "ke",
+    "fu",
+    "da",
+    "dian",
+    "hua",
+    "ni",
+    "men",
+    "jiu",
+    "bu",
+    "tong",
+    "zhi",
+    "le"
+   ],
+   "diffs": [
+    {
+     "index": 14,
+     "char": "了",
+     "original": "liao",
+     "g2pw": "le"
+    }
+   ]
+  },
+  {
+   "case_id": "999",
+   "domain": "weibo",
+   "sentence": "是谁送你来到我身边",
+   "context": "很俏皮 //@我说呀姑娘你别害怕:一呼哈我就无法自制的要唱“",
+   "original": [
+    "shi",
+    "shui",
+    "song",
+    "ni",
+    "lai",
+    "dao",
+    "wo",
+    "shen",
+    "bian"
+   ],
+   "g2pw": [
+    "shi",
+    "shei",
+    "song",
+    "ni",
+    "lai",
+    "dao",
+    "wo",
+    "shen",
+    "bian"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "1019",
+   "domain": "weibo",
+   "sentence": "照片中那位幸运的男士是谁呀",
+   "context": "哇！！ 美眉配MS Bonbon的下午茶。。。",
+   "original": [
+    "zhao",
+    "pian",
+    "zhong",
+    "na",
+    "wei",
+    "xing",
+    "yun",
+    "de",
+    "nan",
+    "shi",
+    "shi",
+    "shui",
+    "ya"
+   ],
+   "g2pw": [
+    "zhao",
+    "pian",
+    "zhong",
+    "na",
+    "wei",
+    "xing",
+    "yun",
+    "de",
+    "nan",
+    "shi",
+    "shi",
+    "shei",
+    "ya"
+   ],
+   "diffs": [
+    {
+     "index": 11,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "1032",
+   "domain": "weibo",
+   "sentence": "三不粘俺拿手",
+   "context": "",
+   "original": [
+    "san",
+    "bu",
+    "zhan",
+    "an",
+    "na",
+    "shou"
+   ],
+   "g2pw": [
+    "san",
+    "bu",
+    "nian",
+    "an",
+    "na",
+    "shou"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "粘",
+     "original": "zhan",
+     "g2pw": "nian"
+    }
+   ]
+  },
+  {
+   "case_id": "1061",
+   "domain": "news-thucnews",
+   "sentence": "时尚超薄音乐播放器",
+   "context": "",
+   "original": [
+    "shi",
+    "shang",
+    "chao",
+    "bao",
+    "yin",
+    "yue",
+    "bo",
+    "fang",
+    "qi"
+   ],
+   "g2pw": [
+    "shi",
+    "shang",
+    "chao",
+    "bo",
+    "yin",
+    "yue",
+    "bo",
+    "fang",
+    "qi"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "薄",
+     "original": "bao",
+     "g2pw": "bo"
+    }
+   ]
+  },
+  {
+   "case_id": "1070",
+   "domain": "news-thucnews",
+   "sentence": "新浪乐居诚聘楼市编辑记者",
+   "context": "",
+   "original": [
+    "xin",
+    "lang",
+    "le",
+    "ju",
+    "cheng",
+    "pin",
+    "lou",
+    "shi",
+    "bian",
+    "ji",
+    "ji",
+    "zhe"
+   ],
+   "g2pw": [
+    "xin",
+    "lang",
+    "le",
+    "ju",
+    "cheng",
+    "ping",
+    "lou",
+    "shi",
+    "bian",
+    "ji",
+    "ji",
+    "zhe"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "聘",
+     "original": "pin",
+     "g2pw": "ping"
+    }
+   ]
+  },
+  {
+   "case_id": "1092",
+   "domain": "news-thucnews",
+   "sentence": "招行基金智能定投有特色",
+   "context": "",
+   "original": [
+    "zhao",
+    "hang",
+    "ji",
+    "jin",
+    "zhi",
+    "neng",
+    "ding",
+    "tou",
+    "you",
+    "te",
+    "se"
+   ],
+   "g2pw": [
+    "zhao",
+    "xing",
+    "ji",
+    "jin",
+    "zhi",
+    "neng",
+    "ding",
+    "tou",
+    "you",
+    "te",
+    "se"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "行",
+     "original": "hang",
+     "g2pw": "xing"
+    }
+   ]
+  },
+  {
+   "case_id": "1111",
+   "domain": "news-thucnews",
+   "sentence": "时尚的超薄广角卡片机",
+   "context": "",
+   "original": [
+    "shi",
+    "shang",
+    "de",
+    "chao",
+    "bao",
+    "guang",
+    "jiao",
+    "ka",
+    "pian",
+    "ji"
+   ],
+   "g2pw": [
+    "shi",
+    "shang",
+    "de",
+    "chao",
+    "bo",
+    "guang",
+    "jiao",
+    "ka",
+    "pian",
+    "ji"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "薄",
+     "original": "bao",
+     "g2pw": "bo"
+    }
+   ]
+  },
+  {
+   "case_id": "1125",
+   "domain": "medical-cmedqa",
+   "sentence": "释放出大量甲状腺激素进入血液",
+   "context": "在数天内即可消失。服碘[131I]后由于射线破坏甲状腺组织，",
+   "original": [
+    "shi",
+    "fang",
+    "chu",
+    "da",
+    "liang",
+    "jia",
+    "zhuang",
+    "xian",
+    "ji",
+    "su",
+    "jin",
+    "ru",
+    "xue",
+    "ye"
+   ],
+   "g2pw": [
+    "shi",
+    "fang",
+    "chu",
+    "da",
+    "liang",
+    "jia",
+    "zhuang",
+    "xian",
+    "ji",
+    "su",
+    "jin",
+    "ru",
+    "xie",
+    "ye"
+   ],
+   "diffs": [
+    {
+     "index": 12,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "1131",
+   "domain": "medical-cmedqa",
+   "sentence": "人工流产后一个月大夫",
+   "context": "",
+   "original": [
+    "ren",
+    "gong",
+    "liu",
+    "chan",
+    "hou",
+    "yi",
+    "ge",
+    "yue",
+    "da",
+    "fu"
+   ],
+   "g2pw": [
+    "ren",
+    "gong",
+    "liu",
+    "chan",
+    "hou",
+    "yi",
+    "ge",
+    "yue",
+    "dai",
+    "fu"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "大",
+     "original": "da",
+     "g2pw": "dai"
+    }
+   ]
+  },
+  {
+   "case_id": "1148",
+   "domain": "medical-cmedqa",
+   "sentence": "及时还是需要在医生指导下及时控制血糖",
+   "context": "控制血糖的。并发症就是不容易治愈的。那你不要相信广告药物的。",
+   "original": [
+    "ji",
+    "shi",
+    "hai",
+    "shi",
+    "xu",
+    "yao",
+    "zai",
+    "yi",
+    "sheng",
+    "zhi",
+    "dao",
+    "xia",
+    "ji",
+    "shi",
+    "kong",
+    "zhi",
+    "xue",
+    "tang"
+   ],
+   "g2pw": [
+    "ji",
+    "shi",
+    "hai",
+    "shi",
+    "xu",
+    "yao",
+    "zai",
+    "yi",
+    "sheng",
+    "zhi",
+    "dao",
+    "xia",
+    "ji",
+    "shi",
+    "kong",
+    "zhi",
+    "xie",
+    "tang"
+   ],
+   "diffs": [
+    {
+     "index": 16,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "1150",
+   "domain": "medical-cmedqa",
+   "sentence": "每天用碘伏消毒就没事了",
+   "context": "怎么办，每天晚上都有勃起，是不是拆完之后，以后都不用包上了，",
+   "original": [
+    "mei",
+    "tian",
+    "yong",
+    "dian",
+    "fu",
+    "xiao",
+    "du",
+    "jiu",
+    "mei",
+    "shi",
+    "le"
+   ],
+   "g2pw": [
+    "mei",
+    "tian",
+    "yong",
+    "dian",
+    "fu",
+    "xiao",
+    "du",
+    "jiu",
+    "mei",
+    "shi",
+    "liao"
+   ],
+   "diffs": [
+    {
+     "index": 10,
+     "char": "了",
+     "original": "le",
+     "g2pw": "liao"
+    }
+   ]
+  },
+  {
+   "case_id": "1156",
+   "domain": "medical-cmedqa",
+   "sentence": "颈椎病没有特效药物",
+   "context": "颈椎病，这个颈椎病老会引起头晕，眼前发黑，很不舒服，怎么办",
+   "original": [
+    "jing",
+    "chui",
+    "bing",
+    "mei",
+    "you",
+    "te",
+    "xiao",
+    "yao",
+    "wu"
+   ],
+   "g2pw": [
+    "jing",
+    "zhui",
+    "bing",
+    "mei",
+    "you",
+    "te",
+    "xiao",
+    "yao",
+    "wu"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "椎",
+     "original": "chui",
+     "g2pw": "zhui"
+    }
+   ]
+  },
+  {
+   "case_id": "1268",
+   "domain": "novel-webnovel",
+   "sentence": "地露出一截剑尖",
+   "context": "费洪和费晓，只见姑母高举起劈挂刀，只到一半，忽见她背后“突”",
+   "original": [
+    "di",
+    "lu",
+    "chu",
+    "yi",
+    "jie",
+    "jian",
+    "jian"
+   ],
+   "g2pw": [
+    "di",
+    "lou",
+    "chu",
+    "yi",
+    "jie",
+    "jian",
+    "jian"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "露",
+     "original": "lu",
+     "g2pw": "lou"
+    }
+   ]
+  },
+  {
+   "case_id": "1277",
+   "domain": "novel-webnovel",
+   "sentence": "而且身兼绿林道上",
+   "context": "衡且互相制约。 不过，以大将军的淫威声势，不但私下练有精兵，",
+   "original": [
+    "er",
+    "qie",
+    "shen",
+    "jian",
+    "lu",
+    "lin",
+    "dao",
+    "shang"
+   ],
+   "g2pw": [
+    "er",
+    "qie",
+    "shen",
+    "jian",
+    "lv",
+    "lin",
+    "dao",
+    "shang"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "绿",
+     "original": "lu",
+     "g2pw": "lv"
+    }
+   ]
+  },
+  {
+   "case_id": "1283",
+   "domain": "novel-webnovel",
+   "sentence": "我们这些可怜虫们就有可能发现事情的真相",
+   "context": "不允许周末休假。进程循环的时间越长，隔离的程度就越深。否则，",
+   "original": [
+    "wo",
+    "men",
+    "zhe",
+    "xie",
+    "ke",
+    "lian",
+    "chong",
+    "men",
+    "jiu",
+    "you",
+    "ke",
+    "neng",
+    "fa",
+    "xian",
+    "shi",
+    "qing",
+    "de",
+    "zhen",
+    "xiang"
+   ],
+   "g2pw": [
+    "wo",
+    "men",
+    "zhe",
+    "xie",
+    "ke",
+    "ling",
+    "chong",
+    "men",
+    "jiu",
+    "you",
+    "ke",
+    "neng",
+    "fa",
+    "xian",
+    "shi",
+    "qing",
+    "de",
+    "zhen",
+    "xiang"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "怜",
+     "original": "lian",
+     "g2pw": "ling"
+    }
+   ]
+  },
+  {
+   "case_id": "1297",
+   "domain": "novel-webnovel",
+   "sentence": "命令侍从到元帅府传唤莱因哈特",
+   "context": "职奏章。 仍是以那有气无力的衰弱样子听取国务尚书报告的皇帝，",
+   "original": [
+    "ming",
+    "ling",
+    "shi",
+    "cong",
+    "dao",
+    "yuan",
+    "shuai",
+    "fu",
+    "chuan",
+    "huan",
+    "lai",
+    "yin",
+    "ha",
+    "te"
+   ],
+   "g2pw": [
+    "ming",
+    "ling",
+    "shi",
+    "zong",
+    "dao",
+    "yuan",
+    "shuai",
+    "fu",
+    "chuan",
+    "huan",
+    "lai",
+    "yin",
+    "ha",
+    "te"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "从",
+     "original": "cong",
+     "g2pw": "zong"
+    }
+   ]
+  },
+  {
+   "case_id": "1301",
+   "domain": "novel-webnovel",
+   "sentence": "那一副白痴的模样下是否隐藏着知性",
+   "context": "放下碗，直起身，慢慢走回去坐下。一个星期了，它始终拒绝进食。",
+   "original": [
+    "na",
+    "yi",
+    "fu",
+    "bai",
+    "chi",
+    "de",
+    "mu",
+    "yang",
+    "xia",
+    "shi",
+    "fou",
+    "yin",
+    "cang",
+    "zhe",
+    "zhi",
+    "xing"
+   ],
+   "g2pw": [
+    "na",
+    "yi",
+    "fu",
+    "bai",
+    "chi",
+    "de",
+    "mo",
+    "yang",
+    "xia",
+    "shi",
+    "fou",
+    "yin",
+    "cang",
+    "zhe",
+    "zhi",
+    "xing"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "模",
+     "original": "mu",
+     "g2pw": "mo"
+    }
+   ]
+  },
+  {
+   "case_id": "1321",
+   "domain": "web-cwt2",
+   "sentence": "暂未对奶粉进行下架处理",
+   "context": "货架上.据百盛超市工作人员介绍,由于尚未接到工商部门的通知,",
+   "original": [
+    "zan",
+    "wei",
+    "dui",
+    "nai",
+    "fen",
+    "jin",
+    "xing",
+    "xia",
+    "jia",
+    "chu",
+    "li"
+   ],
+   "g2pw": [
+    "zhan",
+    "wei",
+    "dui",
+    "nai",
+    "fen",
+    "jin",
+    "xing",
+    "xia",
+    "jia",
+    "chu",
+    "li"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "暂",
+     "original": "zan",
+     "g2pw": "zhan"
+    }
+   ]
+  },
+  {
+   "case_id": "1332",
+   "domain": "web-cwt2",
+   "sentence": "对人体都会产生非常大的影响",
+   "context": "至37度,腋窝温度超过37度,就可以诊断为发热,每升高一度,",
+   "original": [
+    "dui",
+    "ren",
+    "ti",
+    "du",
+    "hui",
+    "chan",
+    "sheng",
+    "fei",
+    "chang",
+    "da",
+    "de",
+    "ying",
+    "xiang"
+   ],
+   "g2pw": [
+    "dui",
+    "ren",
+    "ti",
+    "dou",
+    "hui",
+    "chan",
+    "sheng",
+    "fei",
+    "chang",
+    "da",
+    "de",
+    "ying",
+    "xiang"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "都",
+     "original": "du",
+     "g2pw": "dou"
+    }
+   ]
+  },
+  {
+   "case_id": "1334",
+   "domain": "web-cwt2",
+   "sentence": "比如你上网的时间长了",
+   "context": "影响你打开新的浏览窗口.超级广告杀手还能帮助你清除上网纪录,",
+   "original": [
+    "bi",
+    "ru",
+    "ni",
+    "shang",
+    "wang",
+    "de",
+    "shi",
+    "jian",
+    "zhang",
+    "le"
+   ],
+   "g2pw": [
+    "bi",
+    "ru",
+    "ni",
+    "shang",
+    "wang",
+    "de",
+    "shi",
+    "jian",
+    "chang",
+    "le"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "1360",
+   "domain": "web-cwt2",
+   "sentence": "有爆料说张一山是因为被某平台拍到恋情又不想曝光",
+   "context": "只眼睛处肿胀如核桃、眼周发紫,脖子处也有伤口.在年初的时候,",
+   "original": [
+    "you",
+    "bao",
+    "liao",
+    "shuo",
+    "zhang",
+    "yi",
+    "shan",
+    "shi",
+    "yin",
+    "wei",
+    "bei",
+    "mou",
+    "ping",
+    "tai",
+    "pai",
+    "dao",
+    "lian",
+    "qing",
+    "you",
+    "bu",
+    "xiang",
+    "bao",
+    "guang"
+   ],
+   "g2pw": [
+    "you",
+    "bao",
+    "liao",
+    "shuo",
+    "zhang",
+    "yi",
+    "shan",
+    "shi",
+    "yin",
+    "wei",
+    "bei",
+    "mou",
+    "ping",
+    "tai",
+    "pai",
+    "dao",
+    "lian",
+    "qing",
+    "you",
+    "bu",
+    "xiang",
+    "pu",
+    "guang"
+   ],
+   "diffs": [
+    {
+     "index": 21,
+     "char": "曝",
+     "original": "bao",
+     "g2pw": "pu"
+    }
+   ]
+  },
+  {
+   "case_id": "1365",
+   "domain": "web-cwt2",
+   "sentence": "支部组织为热电重症职工杨长贵捐款",
+   "context": "路积冰、积雪,受到职工的好评,有的职工主动加入到清理 行列.",
+   "original": [
+    "zhi",
+    "bu",
+    "zu",
+    "zhi",
+    "wei",
+    "re",
+    "dian",
+    "zhong",
+    "zheng",
+    "zhi",
+    "gong",
+    "yang",
+    "zhang",
+    "gui",
+    "juan",
+    "kuan"
+   ],
+   "g2pw": [
+    "zhi",
+    "bu",
+    "zu",
+    "zhi",
+    "wei",
+    "re",
+    "dian",
+    "zhong",
+    "zheng",
+    "zhi",
+    "gong",
+    "yang",
+    "chang",
+    "gui",
+    "juan",
+    "kuan"
+   ],
+   "diffs": [
+    {
+     "index": 12,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "1377",
+   "domain": "web-fineweb",
+   "sentence": "还娘家留念",
+   "context": "7、妇人，死还须准备转祖衫，一疋蓝布，一疋黑布，各八尺长，",
+   "original": [
+    "hai",
+    "niang",
+    "jia",
+    "liu",
+    "nian"
+   ],
+   "g2pw": [
+    "huan",
+    "niang",
+    "jia",
+    "liu",
+    "nian"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "还",
+     "original": "hai",
+     "g2pw": "huan"
+    }
+   ]
+  },
+  {
+   "case_id": "1391",
+   "domain": "web-fineweb",
+   "sentence": "家庭主妇也会罹患肺癌",
+   "context": "统计报告指出,肺癌并不是只有吸烟会造成,许多非吸烟年轻女性,",
+   "original": [
+    "jia",
+    "ting",
+    "zhu",
+    "fu",
+    "ye",
+    "hui",
+    "li",
+    "huan",
+    "fei",
+    "ai"
+   ],
+   "g2pw": [
+    "jia",
+    "ting",
+    "zhu",
+    "fu",
+    "ye",
+    "hui",
+    "li",
+    "huan",
+    "fei",
+    "yan"
+   ],
+   "diffs": [
+    {
+     "index": 9,
+     "char": "癌",
+     "original": "ai",
+     "g2pw": "yan"
+    }
+   ]
+  },
+  {
+   "case_id": "1398",
+   "domain": "web-fineweb",
+   "sentence": "粮农组织满意地注意到",
+   "context": "以凸显在当今高度互联的粮食系统中食品安全这一日益重要的问题。",
+   "original": [
+    "liang",
+    "nong",
+    "zu",
+    "zhi",
+    "man",
+    "yi",
+    "di",
+    "zhu",
+    "yi",
+    "dao"
+   ],
+   "g2pw": [
+    "liang",
+    "nong",
+    "zu",
+    "zhi",
+    "man",
+    "yi",
+    "de",
+    "zhu",
+    "yi",
+    "dao"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "1409",
+   "domain": "web-fineweb",
+   "sentence": "所以动荡血脉",
+   "context": ",则臣视君如寇雠. \"孟子·离娄章句下·第三节\" 故音乐者,",
+   "original": [
+    "suo",
+    "yi",
+    "dong",
+    "dang",
+    "xue",
+    "mai"
+   ],
+   "g2pw": [
+    "suo",
+    "yi",
+    "dong",
+    "dang",
+    "xie",
+    "mai"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "1411",
+   "domain": "web-fineweb",
+   "sentence": "又拜点苍双煞卜天雕",
+   "context": ",其子取名杨华.杨华七岁时被孟元超好友宋腾霄抢接出杨府之后,",
+   "original": [
+    "you",
+    "bai",
+    "dian",
+    "cang",
+    "shuang",
+    "sha",
+    "bo",
+    "tian",
+    "diao"
+   ],
+   "g2pw": [
+    "you",
+    "bai",
+    "dian",
+    "cang",
+    "shuang",
+    "sha",
+    "bu",
+    "tian",
+    "diao"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "卜",
+     "original": "bo",
+     "g2pw": "bu"
+    }
+   ]
+  },
+  {
+   "case_id": "1448",
+   "domain": "ime-cscd",
+   "sentence": "迈尔斯身着特小版蝙蝠侠装挫败一系列犯罪企图",
+   "context": "",
+   "original": [
+    "mai",
+    "er",
+    "si",
+    "shen",
+    "zhe",
+    "te",
+    "xiao",
+    "ban",
+    "bian",
+    "fu",
+    "xia",
+    "zhuang",
+    "cuo",
+    "bai",
+    "yi",
+    "xi",
+    "lie",
+    "fan",
+    "zui",
+    "qi",
+    "tu"
+   ],
+   "g2pw": [
+    "mai",
+    "er",
+    "si",
+    "shen",
+    "zhuo",
+    "te",
+    "xiao",
+    "ban",
+    "bian",
+    "fu",
+    "xia",
+    "zhuang",
+    "cuo",
+    "bai",
+    "yi",
+    "xi",
+    "lie",
+    "fan",
+    "zui",
+    "qi",
+    "tu"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "着",
+     "original": "zhe",
+     "g2pw": "zhuo"
+    }
+   ]
+  },
+  {
+   "case_id": "1461",
+   "domain": "ime-cscd",
+   "sentence": "脸上露出满意的微笑",
+   "context": "邓、陈等老同志同这些朝气蓬勃的年轻干部一一握手，仔细端详着，",
+   "original": [
+    "lian",
+    "shang",
+    "lu",
+    "chu",
+    "man",
+    "yi",
+    "de",
+    "wei",
+    "xiao"
+   ],
+   "g2pw": [
+    "lian",
+    "shang",
+    "lou",
+    "chu",
+    "man",
+    "yi",
+    "de",
+    "wei",
+    "xiao"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "露",
+     "original": "lu",
+     "g2pw": "lou"
+    }
+   ]
+  },
+  {
+   "case_id": "1469",
+   "domain": "ime-cscd",
+   "sentence": "并在泊位周边布设便携式反蛙人声纳和海上安全警戒围栏",
+   "context": "的安全形势，与吉布提海军进行了两国海军首次海上联合警戒巡逻，",
+   "original": [
+    "bing",
+    "zai",
+    "bo",
+    "wei",
+    "zhou",
+    "bian",
+    "bu",
+    "she",
+    "bian",
+    "xie",
+    "shi",
+    "fan",
+    "wa",
+    "ren",
+    "sheng",
+    "na",
+    "he",
+    "hai",
+    "shang",
+    "an",
+    "quan",
+    "jing",
+    "jie",
+    "wei",
+    "lan"
+   ],
+   "g2pw": [
+    "bing",
+    "zai",
+    "bo",
+    "wei",
+    "zhou",
+    "bian",
+    "bu",
+    "she",
+    "bian",
+    "xi",
+    "shi",
+    "fan",
+    "wa",
+    "ren",
+    "sheng",
+    "na",
+    "he",
+    "hai",
+    "shang",
+    "an",
+    "quan",
+    "jing",
+    "jie",
+    "wei",
+    "lan"
+   ],
+   "diffs": [
+    {
+     "index": 9,
+     "char": "携",
+     "original": "xie",
+     "g2pw": "xi"
+    }
+   ]
+  },
+  {
+   "case_id": "1470",
+   "domain": "ime-cscd",
+   "sentence": "夏冬正处医院的用血高峰期",
+   "context": "",
+   "original": [
+    "xia",
+    "dong",
+    "zheng",
+    "chu",
+    "yi",
+    "yuan",
+    "de",
+    "yong",
+    "xue",
+    "gao",
+    "feng",
+    "qi"
+   ],
+   "g2pw": [
+    "xia",
+    "dong",
+    "zheng",
+    "chu",
+    "yi",
+    "yuan",
+    "de",
+    "yong",
+    "xie",
+    "gao",
+    "feng",
+    "qi"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "1486",
+   "domain": "ime-cscd",
+   "sentence": "记者从重庆铁路公安处了解到",
+   "context": "今日，",
+   "original": [
+    "ji",
+    "zhe",
+    "cong",
+    "zhong",
+    "qing",
+    "tie",
+    "lu",
+    "gong",
+    "an",
+    "chu",
+    "liao",
+    "jie",
+    "dao"
+   ],
+   "g2pw": [
+    "ji",
+    "zhe",
+    "cong",
+    "chong",
+    "qing",
+    "tie",
+    "lu",
+    "gong",
+    "an",
+    "chu",
+    "liao",
+    "jie",
+    "dao"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "重",
+     "original": "zhong",
+     "g2pw": "chong"
+    }
+   ]
+  },
+  {
+   "case_id": "1542",
+   "domain": "csc-lemon-car",
+   "sentence": "根据其违法的情况和未随身携带驾驶证一并予以处罚",
+   "context": "b)如若提供的驾驶证真实、合法但在驾驶时有违法行为的,",
+   "original": [
+    "gen",
+    "ju",
+    "qi",
+    "wei",
+    "fa",
+    "de",
+    "qing",
+    "kuang",
+    "he",
+    "wei",
+    "sui",
+    "shen",
+    "xie",
+    "dai",
+    "jia",
+    "shi",
+    "zheng",
+    "yi",
+    "bing",
+    "yu",
+    "yi",
+    "chu",
+    "fa"
+   ],
+   "g2pw": [
+    "gen",
+    "ju",
+    "qi",
+    "wei",
+    "fa",
+    "de",
+    "qing",
+    "kuang",
+    "he",
+    "wei",
+    "sui",
+    "shen",
+    "xi",
+    "dai",
+    "jia",
+    "shi",
+    "zheng",
+    "yi",
+    "bing",
+    "yu",
+    "yi",
+    "chu",
+    "fa"
+   ],
+   "diffs": [
+    {
+     "index": 12,
+     "char": "携",
+     "original": "xie",
+     "g2pw": "xi"
+    }
+   ]
+  },
+  {
+   "case_id": "1553",
+   "domain": "csc-lemon-car",
+   "sentence": "热气球里的女乘客幸运地跳到地上",
+   "context": "",
+   "original": [
+    "re",
+    "qi",
+    "qiu",
+    "li",
+    "de",
+    "nv",
+    "cheng",
+    "ke",
+    "xing",
+    "yun",
+    "di",
+    "tiao",
+    "dao",
+    "di",
+    "shang"
+   ],
+   "g2pw": [
+    "re",
+    "qi",
+    "qiu",
+    "li",
+    "de",
+    "nv",
+    "cheng",
+    "ke",
+    "xing",
+    "yun",
+    "de",
+    "tiao",
+    "dao",
+    "di",
+    "shang"
+   ],
+   "diffs": [
+    {
+     "index": 10,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "1584",
+   "domain": "csc-lemon-cot",
+   "sentence": "凡使用电子化期货交易委托指令的确认以电脑记录资料为准",
+   "context": "",
+   "original": [
+    "fan",
+    "shi",
+    "yong",
+    "dian",
+    "zi",
+    "hua",
+    "qi",
+    "huo",
+    "jiao",
+    "yi",
+    "wei",
+    "tuo",
+    "zhi",
+    "ling",
+    "di",
+    "que",
+    "ren",
+    "yi",
+    "dian",
+    "nao",
+    "ji",
+    "lu",
+    "zi",
+    "liao",
+    "wei",
+    "zhun"
+   ],
+   "g2pw": [
+    "fan",
+    "shi",
+    "yong",
+    "dian",
+    "zi",
+    "hua",
+    "qi",
+    "huo",
+    "jiao",
+    "yi",
+    "wei",
+    "tuo",
+    "zhi",
+    "ling",
+    "de",
+    "que",
+    "ren",
+    "yi",
+    "dian",
+    "nao",
+    "ji",
+    "lu",
+    "zi",
+    "liao",
+    "wei",
+    "zhun"
+   ],
+   "diffs": [
+    {
+     "index": 14,
+     "char": "的",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "1585",
+   "domain": "csc-lemon-cot",
+   "sentence": "也可能遭到不熟悉中国市场的西方出版社的反对",
+   "context": "不同的,因为在世界版权许可中的惯例是适用版权输出方国家法律,",
+   "original": [
+    "ye",
+    "ke",
+    "neng",
+    "zao",
+    "dao",
+    "bu",
+    "shu",
+    "xi",
+    "zhong",
+    "guo",
+    "shi",
+    "chang",
+    "de",
+    "xi",
+    "fang",
+    "chu",
+    "ban",
+    "she",
+    "de",
+    "fan",
+    "dui"
+   ],
+   "g2pw": [
+    "ye",
+    "ke",
+    "neng",
+    "zao",
+    "dao",
+    "bu",
+    "shou",
+    "xi",
+    "zhong",
+    "guo",
+    "shi",
+    "chang",
+    "de",
+    "xi",
+    "fang",
+    "chu",
+    "ban",
+    "she",
+    "de",
+    "fan",
+    "dui"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "熟",
+     "original": "shu",
+     "g2pw": "shou"
+    }
+   ]
+  },
+  {
+   "case_id": "1603",
+   "domain": "csc-lemon-cot",
+   "sentence": "出让人有权提请相关职能部门暂停受让人办理新的有关广告方面手续",
+   "context": "在受让方欠款未缴交之前,",
+   "original": [
+    "chu",
+    "rang",
+    "ren",
+    "you",
+    "quan",
+    "ti",
+    "qing",
+    "xiang",
+    "guan",
+    "zhi",
+    "neng",
+    "bu",
+    "men",
+    "zan",
+    "ting",
+    "shou",
+    "rang",
+    "ren",
+    "ban",
+    "li",
+    "xin",
+    "de",
+    "you",
+    "guan",
+    "guang",
+    "gao",
+    "fang",
+    "mian",
+    "shou",
+    "xu"
+   ],
+   "g2pw": [
+    "chu",
+    "rang",
+    "ren",
+    "you",
+    "quan",
+    "ti",
+    "qing",
+    "xiang",
+    "guan",
+    "zhi",
+    "neng",
+    "bu",
+    "men",
+    "zhan",
+    "ting",
+    "shou",
+    "rang",
+    "ren",
+    "ban",
+    "li",
+    "xin",
+    "de",
+    "you",
+    "guan",
+    "guang",
+    "gao",
+    "fang",
+    "mian",
+    "shou",
+    "xu"
+   ],
+   "diffs": [
+    {
+     "index": 13,
+     "char": "暂",
+     "original": "zan",
+     "g2pw": "zhan"
+    }
+   ]
+  },
+  {
+   "case_id": "1658",
+   "domain": "csc-lemon-enc",
+   "sentence": "而且还有个穿着过膝袜绑双马尾的美少女出现",
+   "context": "",
+   "original": [
+    "er",
+    "qie",
+    "hai",
+    "you",
+    "ge",
+    "chuan",
+    "zhe",
+    "guo",
+    "xi",
+    "wa",
+    "bang",
+    "shuang",
+    "ma",
+    "yi",
+    "de",
+    "mei",
+    "shao",
+    "nv",
+    "chu",
+    "xian"
+   ],
+   "g2pw": [
+    "er",
+    "qie",
+    "hai",
+    "you",
+    "ge",
+    "chuan",
+    "zhe",
+    "guo",
+    "xi",
+    "wa",
+    "bang",
+    "shuang",
+    "ma",
+    "wei",
+    "de",
+    "mei",
+    "shao",
+    "nv",
+    "chu",
+    "xian"
+   ],
+   "diffs": [
+    {
+     "index": 13,
+     "char": "尾",
+     "original": "yi",
+     "g2pw": "wei"
+    }
+   ]
+  },
+  {
+   "case_id": "1672",
+   "domain": "csc-lemon-enc",
+   "sentence": "本品可引起血浆中奎尼丁浓度的降低",
+   "context": "个别病例中,",
+   "original": [
+    "ben",
+    "pin",
+    "ke",
+    "yin",
+    "qi",
+    "xue",
+    "jiang",
+    "zhong",
+    "kui",
+    "ni",
+    "ding",
+    "nong",
+    "du",
+    "de",
+    "jiang",
+    "di"
+   ],
+   "g2pw": [
+    "ben",
+    "pin",
+    "ke",
+    "yin",
+    "qi",
+    "xie",
+    "jiang",
+    "zhong",
+    "kui",
+    "ni",
+    "ding",
+    "nong",
+    "du",
+    "de",
+    "jiang",
+    "di"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "1678",
+   "domain": "csc-lemon-enc",
+   "sentence": "仿佛又是提起笔来的时候添出来的",
+   "context": "然而,这些口实,",
+   "original": [
+    "fang",
+    "fu",
+    "you",
+    "shi",
+    "ti",
+    "qi",
+    "bi",
+    "lai",
+    "de",
+    "shi",
+    "hou",
+    "tian",
+    "chu",
+    "lai",
+    "de"
+   ],
+   "g2pw": [
+    "fang",
+    "fo",
+    "you",
+    "shi",
+    "ti",
+    "qi",
+    "bi",
+    "lai",
+    "de",
+    "shi",
+    "hou",
+    "tian",
+    "chu",
+    "lai",
+    "de"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "佛",
+     "original": "fu",
+     "g2pw": "fo"
+    }
+   ]
+  },
+  {
+   "case_id": "1704",
+   "domain": "csc-lemon-gam",
+   "sentence": "又回味般地咂了咂嘴",
+   "context": "间系的钱袋中仔细地掏出银两,一文文仔细点了点,递给了老板娘,",
+   "original": [
+    "you",
+    "hui",
+    "wei",
+    "ban",
+    "di",
+    "za",
+    "le",
+    "za",
+    "zui"
+   ],
+   "g2pw": [
+    "you",
+    "hui",
+    "wei",
+    "ban",
+    "de",
+    "za",
+    "le",
+    "za",
+    "zui"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "1707",
+   "domain": "csc-lemon-gam",
+   "sentence": "在被失控机械摩擦得鲜血直流时一脸无畏",
+   "context": "这个倔强的小少年,",
+   "original": [
+    "zai",
+    "bei",
+    "shi",
+    "kong",
+    "ji",
+    "xie",
+    "mo",
+    "ca",
+    "de",
+    "xian",
+    "xue",
+    "zhi",
+    "liu",
+    "shi",
+    "yi",
+    "lian",
+    "wu",
+    "wei"
+   ],
+   "g2pw": [
+    "zai",
+    "bei",
+    "shi",
+    "kong",
+    "ji",
+    "xie",
+    "mo",
+    "ca",
+    "de",
+    "xian",
+    "xie",
+    "zhi",
+    "liu",
+    "shi",
+    "yi",
+    "lian",
+    "wu",
+    "wei"
+   ],
+   "diffs": [
+    {
+     "index": 10,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "1723",
+   "domain": "csc-lemon-gam",
+   "sentence": "总算在没小抄的情况下捋顺了",
+   "context": "眼长吸了口气,白蕊儿连忙出声将暗号顺了一遍,我跟着重复数次,",
+   "original": [
+    "zong",
+    "suan",
+    "zai",
+    "mei",
+    "xiao",
+    "chao",
+    "de",
+    "qing",
+    "kuang",
+    "xia",
+    "lv",
+    "shun",
+    "le"
+   ],
+   "g2pw": [
+    "zong",
+    "suan",
+    "zai",
+    "mei",
+    "xiao",
+    "chao",
+    "de",
+    "qing",
+    "kuang",
+    "xia",
+    "le",
+    "shun",
+    "le"
+   ],
+   "diffs": [
+    {
+     "index": 10,
+     "char": "捋",
+     "original": "lv",
+     "g2pw": "le"
+    }
+   ]
+  },
+  {
+   "case_id": "1732",
+   "domain": "csc-lemon-gam",
+   "sentence": "步夜语气寒凉令我一怔",
+   "context": "",
+   "original": [
+    "bu",
+    "ye",
+    "yu",
+    "qi",
+    "han",
+    "liang",
+    "ling",
+    "wo",
+    "yi",
+    "zheng"
+   ],
+   "g2pw": [
+    "bu",
+    "ye",
+    "yu",
+    "qi",
+    "han",
+    "liang",
+    "ling",
+    "wo",
+    "yi",
+    "leng"
+   ],
+   "diffs": [
+    {
+     "index": 9,
+     "char": "怔",
+     "original": "zheng",
+     "g2pw": "leng"
+    }
+   ]
+  },
+  {
+   "case_id": "1736",
+   "domain": "csc-lemon-gam",
+   "sentence": "言千晓在此恭祝各位新年福寿绵长",
+   "context": "",
+   "original": [
+    "yan",
+    "qian",
+    "xiao",
+    "zai",
+    "ci",
+    "gong",
+    "zhu",
+    "ge",
+    "wei",
+    "xin",
+    "nian",
+    "fu",
+    "shou",
+    "mian",
+    "zhang"
+   ],
+   "g2pw": [
+    "yan",
+    "qian",
+    "xiao",
+    "zai",
+    "ci",
+    "gong",
+    "zhu",
+    "ge",
+    "wei",
+    "xin",
+    "nian",
+    "fu",
+    "shou",
+    "mian",
+    "chang"
+   ],
+   "diffs": [
+    {
+     "index": 14,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "1761",
+   "domain": "csc-lemon-mec",
+   "sentence": "甲硝唑氯己定洗剂应用附带的灌洗器将药物送入阴道",
+   "context": "",
+   "original": [
+    "jia",
+    "xiao",
+    "zuo",
+    "lv",
+    "ji",
+    "ding",
+    "xi",
+    "ji",
+    "ying",
+    "yong",
+    "fu",
+    "dai",
+    "de",
+    "guan",
+    "xi",
+    "qi",
+    "jiang",
+    "yao",
+    "wu",
+    "song",
+    "ru",
+    "yin",
+    "dao"
+   ],
+   "g2pw": [
+    "jia",
+    "xiao",
+    "shi",
+    "lv",
+    "ji",
+    "ding",
+    "xi",
+    "ji",
+    "ying",
+    "yong",
+    "fu",
+    "dai",
+    "de",
+    "guan",
+    "xi",
+    "qi",
+    "jiang",
+    "yao",
+    "wu",
+    "song",
+    "ru",
+    "yin",
+    "dao"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "唑",
+     "original": "zuo",
+     "g2pw": "shi"
+    }
+   ]
+  },
+  {
+   "case_id": "1774",
+   "domain": "csc-lemon-mec",
+   "sentence": "常见的情况有高钾血症",
+   "context": "",
+   "original": [
+    "chang",
+    "jian",
+    "de",
+    "qing",
+    "kuang",
+    "you",
+    "gao",
+    "jia",
+    "xue",
+    "zheng"
+   ],
+   "g2pw": [
+    "chang",
+    "jian",
+    "de",
+    "qing",
+    "kuang",
+    "you",
+    "gao",
+    "jia",
+    "xie",
+    "zheng"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "1785",
+   "domain": "csc-lemon-mec",
+   "sentence": "能够很好地缓解疼痛",
+   "context": "中医治疗则是通过艾草薰局部,还有针灸、理疗按摩,",
+   "original": [
+    "neng",
+    "gou",
+    "hen",
+    "hao",
+    "di",
+    "huan",
+    "jie",
+    "teng",
+    "tong"
+   ],
+   "g2pw": [
+    "neng",
+    "gou",
+    "hen",
+    "hao",
+    "de",
+    "huan",
+    "jie",
+    "teng",
+    "tong"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "1788",
+   "domain": "csc-lemon-mec",
+   "sentence": "以及贫血见上述证候者",
+   "context": "两亏所致的血虚,症见头昏眼花,心悸气短,体乏无力,面色萎黄,",
+   "original": [
+    "yi",
+    "ji",
+    "pin",
+    "xue",
+    "jian",
+    "shang",
+    "shu",
+    "zheng",
+    "hou",
+    "zhe"
+   ],
+   "g2pw": [
+    "yi",
+    "ji",
+    "pin",
+    "xie",
+    "jian",
+    "shang",
+    "shu",
+    "zheng",
+    "hou",
+    "zhe"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "1796",
+   "domain": "csc-lemon-mec",
+   "sentence": "局部浸渍糜烂的先给予硼酸溶液或依沙吖啶溶液湿敷",
+   "context": "",
+   "original": [
+    "ju",
+    "bu",
+    "jin",
+    "zi",
+    "mi",
+    "lan",
+    "de",
+    "xian",
+    "ji",
+    "yu",
+    "peng",
+    "suan",
+    "rong",
+    "ye",
+    "huo",
+    "yi",
+    "sha",
+    "a",
+    "ding",
+    "rong",
+    "ye",
+    "shi",
+    "fu"
+   ],
+   "g2pw": [
+    "ju",
+    "bu",
+    "jin",
+    "zi",
+    "mi",
+    "lan",
+    "de",
+    "xian",
+    "ji",
+    "yu",
+    "peng",
+    "suan",
+    "rong",
+    "ye",
+    "huo",
+    "yi",
+    "sha",
+    "ya",
+    "ding",
+    "rong",
+    "ye",
+    "shi",
+    "fu"
+   ],
+   "diffs": [
+    {
+     "index": 17,
+     "char": "吖",
+     "original": "a",
+     "g2pw": "ya"
+    }
+   ]
+  },
+  {
+   "case_id": "1807",
+   "domain": "csc-lemon-mec",
+   "sentence": "可能会出现血压过低使人体产生不适",
+   "context": "正在服用降压、降脂的药物人群,在使用药物前需要提前咨询医生,",
+   "original": [
+    "ke",
+    "neng",
+    "hui",
+    "chu",
+    "xian",
+    "xue",
+    "ya",
+    "guo",
+    "di",
+    "shi",
+    "ren",
+    "ti",
+    "chan",
+    "sheng",
+    "bu",
+    "shi"
+   ],
+   "g2pw": [
+    "ke",
+    "neng",
+    "hui",
+    "chu",
+    "xian",
+    "xie",
+    "ya",
+    "guo",
+    "di",
+    "shi",
+    "ren",
+    "ti",
+    "chan",
+    "sheng",
+    "bu",
+    "shi"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "1850",
+   "domain": "csc-lemon-new",
+   "sentence": "一线主持人年薪曝光",
+   "context": "",
+   "original": [
+    "yi",
+    "xian",
+    "zhu",
+    "chi",
+    "ren",
+    "nian",
+    "xin",
+    "bao",
+    "guang"
+   ],
+   "g2pw": [
+    "yi",
+    "xian",
+    "zhu",
+    "chi",
+    "ren",
+    "nian",
+    "xin",
+    "pu",
+    "guang"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "曝",
+     "original": "bao",
+     "g2pw": "pu"
+    }
+   ]
+  },
+  {
+   "case_id": "1904",
+   "domain": "csc-lemon-nov",
+   "sentence": "自己喉咙似被鱼骨卡住",
+   "context": "看到这一幕,黑衣狗哥只感觉,",
+   "original": [
+    "zi",
+    "ji",
+    "hou",
+    "long",
+    "shi",
+    "bei",
+    "yu",
+    "gu",
+    "ka",
+    "zhu"
+   ],
+   "g2pw": [
+    "zi",
+    "ji",
+    "hou",
+    "long",
+    "si",
+    "bei",
+    "yu",
+    "gu",
+    "ka",
+    "zhu"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "似",
+     "original": "shi",
+     "g2pw": "si"
+    }
+   ]
+  },
+  {
+   "case_id": "1942",
+   "domain": "chat-lccc",
+   "sentence": "星期几都得",
+   "context": "一起吧 几时",
+   "original": [
+    "xing",
+    "qi",
+    "ji",
+    "dou",
+    "de"
+   ],
+   "g2pw": [
+    "xing",
+    "qi",
+    "ji",
+    "dou",
+    "dei"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "得",
+     "original": "de",
+     "g2pw": "dei"
+    }
+   ]
+  },
+  {
+   "case_id": "1947",
+   "domain": "chat-lccc",
+   "sentence": "这么飘逸的女纸是谁",
+   "context": "",
+   "original": [
+    "zhe",
+    "me",
+    "piao",
+    "yi",
+    "de",
+    "nv",
+    "zhi",
+    "shi",
+    "shui"
+   ],
+   "g2pw": [
+    "zhe",
+    "me",
+    "piao",
+    "yi",
+    "de",
+    "nv",
+    "zhi",
+    "shi",
+    "shei"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "1974",
+   "domain": "chat-lccc",
+   "sentence": "国庆回达州耍没",
+   "context": "",
+   "original": [
+    "guo",
+    "qing",
+    "hui",
+    "da",
+    "zhou",
+    "shua",
+    "mei"
+   ],
+   "g2pw": [
+    "guo",
+    "qing",
+    "hui",
+    "da",
+    "zhou",
+    "shua",
+    "mo"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "没",
+     "original": "mei",
+     "g2pw": "mo"
+    }
+   ]
+  },
+  {
+   "case_id": "1978",
+   "domain": "chat-lccc",
+   "sentence": "妹纸不是军训就可以留长了吗后",
+   "context": "因为只有音乐学院的女生不用剪短发",
+   "original": [
+    "mei",
+    "zhi",
+    "bu",
+    "shi",
+    "jun",
+    "xun",
+    "jiu",
+    "ke",
+    "yi",
+    "liu",
+    "zhang",
+    "le",
+    "ma",
+    "hou"
+   ],
+   "g2pw": [
+    "mei",
+    "zhi",
+    "bu",
+    "shi",
+    "jun",
+    "xun",
+    "jiu",
+    "ke",
+    "yi",
+    "liu",
+    "chang",
+    "le",
+    "ma",
+    "hou"
+   ],
+   "diffs": [
+    {
+     "index": 10,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "1986",
+   "domain": "chat-lccc",
+   "sentence": "是谁没胆量玩",
+   "context": "能不能把头像先换了！ 愿赌服输啊 三天了够了",
+   "original": [
+    "shi",
+    "shui",
+    "mei",
+    "dan",
+    "liang",
+    "wan"
+   ],
+   "g2pw": [
+    "shi",
+    "shei",
+    "mei",
+    "dan",
+    "liang",
+    "wan"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "1998",
+   "domain": "chat-kdconv",
+   "sentence": "你知道导演是谁吗",
+   "context": "。 你说的没错，那你知道它的票房收入是多少吗？ 这个不清楚，",
+   "original": [
+    "ni",
+    "zhi",
+    "dao",
+    "dao",
+    "yan",
+    "shi",
+    "shui",
+    "ma"
+   ],
+   "g2pw": [
+    "ni",
+    "zhi",
+    "dao",
+    "dao",
+    "yan",
+    "shi",
+    "shei",
+    "ma"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "2007",
+   "domain": "chat-kdconv",
+   "sentence": "我们对他都很熟悉",
+   "context": "。 看来你很喜欢他呀，你知道导演是谁吗？ 宫崎骏呀。 是的，",
+   "original": [
+    "wo",
+    "men",
+    "dui",
+    "ta",
+    "dou",
+    "hen",
+    "shu",
+    "xi"
+   ],
+   "g2pw": [
+    "wo",
+    "men",
+    "dui",
+    "ta",
+    "dou",
+    "hen",
+    "shou",
+    "xi"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "熟",
+     "original": "shu",
+     "g2pw": "shou"
+    }
+   ]
+  },
+  {
+   "case_id": "2016",
+   "domain": "chat-kdconv",
+   "sentence": "是张柏芝吧",
+   "context": "电影曾获过奖呢。 是的，它曾提名香港电影金像奖最佳新演员。",
+   "original": [
+    "shi",
+    "zhang",
+    "bai",
+    "zhi",
+    "ba"
+   ],
+   "g2pw": [
+    "shi",
+    "zhang",
+    "bo",
+    "zhi",
+    "ba"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "柏",
+     "original": "bai",
+     "g2pw": "bo"
+    }
+   ]
+  },
+  {
+   "case_id": "2025",
+   "domain": "chat-kdconv",
+   "sentence": "还记得女主是谁演的吗",
+   "context": "房高达$442,824,138美元，而且演员演技也是爆裂！",
+   "original": [
+    "hai",
+    "ji",
+    "de",
+    "nv",
+    "zhu",
+    "shi",
+    "shui",
+    "yan",
+    "de",
+    "ma"
+   ],
+   "g2pw": [
+    "hai",
+    "ji",
+    "de",
+    "nv",
+    "zhu",
+    "shi",
+    "shei",
+    "yan",
+    "de",
+    "ma"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "2034",
+   "domain": "chat-kdconv",
+   "sentence": "还知道都有谁吗",
+   "context": "最佳动画长片，是不是？ 必须的啊，各位主演配音也是相当给力，",
+   "original": [
+    "hai",
+    "zhi",
+    "dao",
+    "dou",
+    "you",
+    "shui",
+    "ma"
+   ],
+   "g2pw": [
+    "hai",
+    "zhi",
+    "dao",
+    "dou",
+    "you",
+    "shei",
+    "ma"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "2048",
+   "domain": "chat-kdconv",
+   "sentence": "那你知道主演都有谁吗",
+   "context": "3届戛纳国际电影节最佳导演奖，纽约影评家协会最佳外语片奖。",
+   "original": [
+    "na",
+    "ni",
+    "zhi",
+    "dao",
+    "zhu",
+    "yan",
+    "dou",
+    "you",
+    "shui",
+    "ma"
+   ],
+   "g2pw": [
+    "na",
+    "ni",
+    "zhi",
+    "dao",
+    "zhu",
+    "yan",
+    "dou",
+    "you",
+    "shei",
+    "ma"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "2054",
+   "domain": "chat-kdconv",
+   "sentence": "这首歌不光你熟悉",
+   "context": "的是哪首呀？ 最熟悉的肯定是她的代表作《健康歌》了。 哈哈，",
+   "original": [
+    "zhe",
+    "shou",
+    "ge",
+    "bu",
+    "guang",
+    "ni",
+    "shu",
+    "xi"
+   ],
+   "g2pw": [
+    "zhe",
+    "shou",
+    "ge",
+    "bu",
+    "guang",
+    "ni",
+    "shou",
+    "xi"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "熟",
+     "original": "shu",
+     "g2pw": "shou"
+    }
+   ]
+  },
+  {
+   "case_id": "2122",
+   "domain": "tech-csdn",
+   "sentence": "你得说它咋不对了",
+   "context": "到buf中，在将数据拷贝出来，为什么数据不对呢 哪儿不对呢？",
+   "original": [
+    "ni",
+    "de",
+    "shuo",
+    "ta",
+    "za",
+    "bu",
+    "dui",
+    "le"
+   ],
+   "g2pw": [
+    "ni",
+    "dei",
+    "shuo",
+    "ta",
+    "ze",
+    "bu",
+    "dui",
+    "le"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "得",
+     "original": "de",
+     "g2pw": "dei"
+    },
+    {
+     "index": 4,
+     "char": "咋",
+     "original": "za",
+     "g2pw": "ze"
+    }
+   ]
+  },
+  {
+   "case_id": "2146",
+   "domain": "tech-csdn",
+   "sentence": "第一次结束之后输入缓冲区里残留着一个换行符",
+   "context": "str2); 打印出来都很正常？ 代码一样但是环境不同啊。",
+   "original": [
+    "di",
+    "yi",
+    "ci",
+    "jie",
+    "shu",
+    "zhi",
+    "hou",
+    "shu",
+    "ru",
+    "huan",
+    "chong",
+    "qu",
+    "li",
+    "can",
+    "liu",
+    "zhe",
+    "yi",
+    "ge",
+    "huan",
+    "hang",
+    "fu"
+   ],
+   "g2pw": [
+    "di",
+    "yi",
+    "ci",
+    "jie",
+    "shu",
+    "zhi",
+    "hou",
+    "shu",
+    "ru",
+    "huan",
+    "chong",
+    "qu",
+    "li",
+    "can",
+    "liu",
+    "zhe",
+    "yi",
+    "ge",
+    "huan",
+    "xing",
+    "fu"
+   ],
+   "diffs": [
+    {
+     "index": 19,
+     "char": "行",
+     "original": "hang",
+     "g2pw": "xing"
+    }
+   ]
+  },
+  {
+   "case_id": "2156",
+   "domain": "tech-csdn",
+   "sentence": "读入第一行",
+   "context": "尾之前就知道前方是文件末尾。 你的循环执行第一次，没到结尾，",
+   "original": [
+    "du",
+    "ru",
+    "di",
+    "yi",
+    "xing"
+   ],
+   "g2pw": [
+    "du",
+    "ru",
+    "di",
+    "yi",
+    "hang"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "行",
+     "original": "xing",
+     "g2pw": "hang"
+    }
+   ]
+  },
+  {
+   "case_id": "2175",
+   "domain": "tech-csdn",
+   "sentence": "得看下面运行时对函数实际调用得情况",
+   "context": "ink一说。 非要说对某个函数的调用是静态链接还是动态链接，",
+   "original": [
+    "de",
+    "kan",
+    "xia",
+    "mian",
+    "yun",
+    "xing",
+    "shi",
+    "dui",
+    "han",
+    "shu",
+    "shi",
+    "ji",
+    "diao",
+    "yong",
+    "de",
+    "qing",
+    "kuang"
+   ],
+   "g2pw": [
+    "dei",
+    "kan",
+    "xia",
+    "mian",
+    "yun",
+    "xing",
+    "shi",
+    "dui",
+    "han",
+    "shu",
+    "shi",
+    "ji",
+    "diao",
+    "yong",
+    "de",
+    "qing",
+    "kuang"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "得",
+     "original": "de",
+     "g2pw": "dei"
+    }
+   ]
+  },
+  {
+   "case_id": "2184",
+   "domain": "tech-segmentfault",
+   "sentence": "分步骤来看",
+   "context": "步操作，每步都可能出问题。 `而且还找不到数据丢失的原因`",
+   "original": [
+    "fen",
+    "bu",
+    "zhou",
+    "lai",
+    "kan"
+   ],
+   "g2pw": [
+    "fen",
+    "bu",
+    "zou",
+    "lai",
+    "kan"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "骤",
+     "original": "zhou",
+     "g2pw": "zou"
+    }
+   ]
+  },
+  {
+   "case_id": "2194",
+   "domain": "tech-segmentfault",
+   "sentence": "稍微复杂一点儿的组件还是得写原生配合",
+   "context": "适合有一定 React 前端基础的人。不过性能瓶颈是天坑，",
+   "original": [
+    "shao",
+    "wei",
+    "fu",
+    "za",
+    "yi",
+    "dian",
+    "er",
+    "de",
+    "zu",
+    "jian",
+    "hai",
+    "shi",
+    "de",
+    "xie",
+    "yuan",
+    "sheng",
+    "pei",
+    "he"
+   ],
+   "g2pw": [
+    "shao",
+    "wei",
+    "fu",
+    "za",
+    "yi",
+    "dian",
+    "er",
+    "de",
+    "zu",
+    "jian",
+    "hai",
+    "shi",
+    "dei",
+    "xie",
+    "yuan",
+    "sheng",
+    "pei",
+    "he"
+   ],
+   "diffs": [
+    {
+     "index": 12,
+     "char": "得",
+     "original": "de",
+     "g2pw": "dei"
+    }
+   ]
+  },
+  {
+   "case_id": "2222",
+   "domain": "tech-segmentfault",
+   "sentence": "子数组先去重再合并的结果",
+   "context": "'444' => ['i', 'j'] ];  ```",
+   "original": [
+    "zi",
+    "shu",
+    "zu",
+    "xian",
+    "qu",
+    "zhong",
+    "zai",
+    "he",
+    "bing",
+    "de",
+    "jie",
+    "guo"
+   ],
+   "g2pw": [
+    "zi",
+    "shu",
+    "zu",
+    "xian",
+    "qu",
+    "chong",
+    "zai",
+    "he",
+    "bing",
+    "de",
+    "jie",
+    "guo"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "重",
+     "original": "zhong",
+     "g2pw": "chong"
+    }
+   ]
+  },
+  {
+   "case_id": "2228",
+   "domain": "tech-segmentfault",
+   "sentence": "官方的步骤",
+   "context": "型以及变量值,自动判断他为真为假  比如传一个0进去 -",
+   "original": [
+    "guan",
+    "fang",
+    "de",
+    "bu",
+    "zhou"
+   ],
+   "g2pw": [
+    "guan",
+    "fang",
+    "de",
+    "bu",
+    "zou"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "骤",
+     "original": "zhou",
+     "g2pw": "zou"
+    }
+   ]
+  },
+  {
+   "case_id": "2231",
+   "domain": "tech-segmentfault",
+   "sentence": "打包的时候都会被打进去的",
+   "context": "在dev还是dependencies中，安装的时候都会安装，",
+   "original": [
+    "da",
+    "bao",
+    "de",
+    "shi",
+    "hou",
+    "du",
+    "hui",
+    "bei",
+    "da",
+    "jin",
+    "qu",
+    "de"
+   ],
+   "g2pw": [
+    "da",
+    "bao",
+    "de",
+    "shi",
+    "hou",
+    "dou",
+    "hui",
+    "bei",
+    "da",
+    "jin",
+    "qu",
+    "de"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "都",
+     "original": "du",
+     "g2pw": "dou"
+    }
+   ]
+  },
+  {
+   "case_id": "2232",
+   "domain": "tech-segmentfault",
+   "sentence": "太长不看版",
+   "context": "P做传输层协议将它发到网络上。 ## 三次握手过程中的区别",
+   "original": [
+    "tai",
+    "zhang",
+    "bu",
+    "kan",
+    "ban"
+   ],
+   "g2pw": [
+    "tai",
+    "chang",
+    "bu",
+    "kan",
+    "ban"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "2249",
+   "domain": "academic-csl",
+   "sentence": "已经深刻地影响了人们对城市空间的理解和转化",
+   "context": "了人与城市结构的互动,这种与城市空间以及其他人群联系的缺乏,",
+   "original": [
+    "yi",
+    "jing",
+    "shen",
+    "ke",
+    "di",
+    "ying",
+    "xiang",
+    "le",
+    "ren",
+    "men",
+    "dui",
+    "cheng",
+    "shi",
+    "kong",
+    "jian",
+    "de",
+    "li",
+    "jie",
+    "he",
+    "zhuan",
+    "hua"
+   ],
+   "g2pw": [
+    "yi",
+    "jing",
+    "shen",
+    "ke",
+    "de",
+    "ying",
+    "xiang",
+    "le",
+    "ren",
+    "men",
+    "dui",
+    "cheng",
+    "shi",
+    "kong",
+    "jian",
+    "de",
+    "li",
+    "jie",
+    "he",
+    "zhuan",
+    "hua"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "2272",
+   "domain": "academic-csl",
+   "sentence": "原意是将发药调配与开处方分开",
+   "context": "nsing from Prescription( SDP)，",
+   "original": [
+    "yuan",
+    "yi",
+    "shi",
+    "jiang",
+    "fa",
+    "yao",
+    "diao",
+    "pei",
+    "yu",
+    "kai",
+    "chu",
+    "fang",
+    "fen",
+    "kai"
+   ],
+   "g2pw": [
+    "yuan",
+    "yi",
+    "shi",
+    "jiang",
+    "fa",
+    "yao",
+    "tiao",
+    "pei",
+    "yu",
+    "kai",
+    "chu",
+    "fang",
+    "fen",
+    "kai"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "调",
+     "original": "diao",
+     "g2pw": "tiao"
+    }
+   ]
+  },
+  {
+   "case_id": "2354",
+   "domain": "review-shopping",
+   "sentence": "就像刚采摘没几天的口感似的",
+   "context": "苹果不错，脆度挺好，",
+   "original": [
+    "jiu",
+    "xiang",
+    "gang",
+    "cai",
+    "zhai",
+    "mei",
+    "ji",
+    "tian",
+    "de",
+    "kou",
+    "gan",
+    "shi",
+    "de"
+   ],
+   "g2pw": [
+    "jiu",
+    "xiang",
+    "gang",
+    "cai",
+    "zhai",
+    "mei",
+    "ji",
+    "tian",
+    "de",
+    "kou",
+    "gan",
+    "si",
+    "de"
+   ],
+   "diffs": [
+    {
+     "index": 11,
+     "char": "似",
+     "original": "shi",
+     "g2pw": "si"
+    }
+   ]
+  },
+  {
+   "case_id": "2370",
+   "domain": "review-shopping",
+   "sentence": "包括头皮的健康",
+   "context": "发水能一直这样还是很不错的，就是洗了这么多头发呢，柔顺多了，",
+   "original": [
+    "bao",
+    "kuo",
+    "tou",
+    "pi",
+    "de",
+    "jian",
+    "kang"
+   ],
+   "g2pw": [
+    "bao",
+    "gua",
+    "tou",
+    "pi",
+    "de",
+    "jian",
+    "kang"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "括",
+     "original": "kuo",
+     "g2pw": "gua"
+    }
+   ]
+  },
+  {
+   "case_id": "2380",
+   "domain": "review-waimai",
+   "sentence": "就是等的时间有点长了",
+   "context": "还不错，",
+   "original": [
+    "jiu",
+    "shi",
+    "deng",
+    "de",
+    "shi",
+    "jian",
+    "you",
+    "dian",
+    "zhang",
+    "le"
+   ],
+   "g2pw": [
+    "jiu",
+    "shi",
+    "deng",
+    "de",
+    "shi",
+    "jian",
+    "you",
+    "dian",
+    "chang",
+    "le"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "2441",
+   "domain": "weibo",
+   "sentence": "看到难得发长微博的人给我发了个长微博",
+   "context": "哈哈哈木啊?",
+   "original": [
+    "kan",
+    "dao",
+    "nan",
+    "de",
+    "fa",
+    "zhang",
+    "wei",
+    "bo",
+    "de",
+    "ren",
+    "gei",
+    "wo",
+    "fa",
+    "le",
+    "ge",
+    "zhang",
+    "wei",
+    "bo"
+   ],
+   "g2pw": [
+    "kan",
+    "dao",
+    "nan",
+    "de",
+    "fa",
+    "zhang",
+    "wei",
+    "bo",
+    "de",
+    "ren",
+    "gei",
+    "wo",
+    "fa",
+    "le",
+    "ge",
+    "chang",
+    "wei",
+    "bo"
+   ],
+   "diffs": [
+    {
+     "index": 15,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "2518",
+   "domain": "news-thucnews",
+   "sentence": "多重原因所致",
+   "context": "在日中国留学生就业陷两难境地,",
+   "original": [
+    "duo",
+    "zhong",
+    "yuan",
+    "yin",
+    "suo",
+    "zhi"
+   ],
+   "g2pw": [
+    "duo",
+    "chong",
+    "yuan",
+    "yin",
+    "suo",
+    "zhi"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "重",
+     "original": "zhong",
+     "g2pw": "chong"
+    }
+   ]
+  },
+  {
+   "case_id": "2533",
+   "domain": "news-thucnews",
+   "sentence": "篮球麦加今夜又见米勒梦魇",
+   "context": "阿伦8记三分投爆麦迪逊,",
+   "original": [
+    "lan",
+    "qiu",
+    "mai",
+    "jia",
+    "jin",
+    "ye",
+    "you",
+    "jian",
+    "mi",
+    "lei",
+    "meng",
+    "yan"
+   ],
+   "g2pw": [
+    "lan",
+    "qiu",
+    "mai",
+    "jia",
+    "jin",
+    "ye",
+    "you",
+    "jian",
+    "mi",
+    "le",
+    "meng",
+    "yan"
+   ],
+   "diffs": [
+    {
+     "index": 9,
+     "char": "勒",
+     "original": "lei",
+     "g2pw": "le"
+    }
+   ]
+  },
+  {
+   "case_id": "2546",
+   "domain": "news-thucnews",
+   "sentence": "从稚嫩到成熟路漫漫",
+   "context": "留英学子跨国践行公益理想：",
+   "original": [
+    "cong",
+    "zhi",
+    "nen",
+    "dao",
+    "cheng",
+    "shu",
+    "lu",
+    "man",
+    "man"
+   ],
+   "g2pw": [
+    "cong",
+    "zhi",
+    "nen",
+    "dao",
+    "cheng",
+    "shou",
+    "lu",
+    "man",
+    "man"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "熟",
+     "original": "shu",
+     "g2pw": "shou"
+    }
+   ]
+  },
+  {
+   "case_id": "2577",
+   "domain": "medical-cmedqa",
+   "sentence": "但是就是感觉难受请问大夫我该去医院检查什么",
+   "context": "医院做过气管检查/胸透/心脏造影/心电图/验血，医生说正常，",
+   "original": [
+    "dan",
+    "shi",
+    "jiu",
+    "shi",
+    "gan",
+    "jue",
+    "nan",
+    "shou",
+    "qing",
+    "wen",
+    "da",
+    "fu",
+    "wo",
+    "gai",
+    "qu",
+    "yi",
+    "yuan",
+    "jian",
+    "cha",
+    "shen",
+    "me"
+   ],
+   "g2pw": [
+    "dan",
+    "shi",
+    "jiu",
+    "shi",
+    "gan",
+    "jue",
+    "nan",
+    "shou",
+    "qing",
+    "wen",
+    "dai",
+    "fu",
+    "wo",
+    "gai",
+    "qu",
+    "yi",
+    "yuan",
+    "jian",
+    "cha",
+    "shen",
+    "me"
+   ],
+   "diffs": [
+    {
+     "index": 10,
+     "char": "大",
+     "original": "da",
+     "g2pw": "dai"
+    }
+   ]
+  },
+  {
+   "case_id": "2578",
+   "domain": "medical-cmedqa",
+   "sentence": "肋骨骨折九根锁骨骨折肩胛骨骨折胰腺挫伤现在并感染紫癜肾炎请问能定几级伤残现在病情稳定定期复查请问能定几级伤残",
+   "context": "",
+   "original": [
+    "lei",
+    "gu",
+    "gu",
+    "zhe",
+    "jiu",
+    "gen",
+    "suo",
+    "gu",
+    "gu",
+    "zhe",
+    "jian",
+    "jia",
+    "gu",
+    "gu",
+    "zhe",
+    "yi",
+    "xian",
+    "cuo",
+    "shang",
+    "xian",
+    "zai",
+    "bing",
+    "gan",
+    "ran",
+    "zi",
+    "dian",
+    "shen",
+    "yan",
+    "qing",
+    "wen",
+    "neng",
+    "ding",
+    "ji",
+    "ji",
+    "shang",
+    "can",
+    "xian",
+    "zai",
+    "bing",
+    "qing",
+    "wen",
+    "ding",
+    "ding",
+    "qi",
+    "fu",
+    "cha",
+    "qing",
+    "wen",
+    "neng",
+    "ding",
+    "ji",
+    "ji",
+    "shang",
+    "can"
+   ],
+   "g2pw": [
+    "le",
+    "gu",
+    "gu",
+    "zhe",
+    "jiu",
+    "gen",
+    "suo",
+    "gu",
+    "gu",
+    "zhe",
+    "jian",
+    "jia",
+    "gu",
+    "gu",
+    "zhe",
+    "yi",
+    "xian",
+    "cuo",
+    "shang",
+    "xian",
+    "zai",
+    "bing",
+    "gan",
+    "ran",
+    "zi",
+    "dian",
+    "shen",
+    "yan",
+    "qing",
+    "wen",
+    "neng",
+    "ding",
+    "ji",
+    "ji",
+    "shang",
+    "can",
+    "xian",
+    "zai",
+    "bing",
+    "qing",
+    "wen",
+    "ding",
+    "ding",
+    "qi",
+    "fu",
+    "cha",
+    "qing",
+    "wen",
+    "neng",
+    "ding",
+    "ji",
+    "ji",
+    "shang",
+    "can"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "肋",
+     "original": "lei",
+     "g2pw": "le"
+    }
+   ]
+  },
+  {
+   "case_id": "2586",
+   "domain": "medical-cmedqa",
+   "sentence": "四肢麻木一般是颈椎病引起",
+   "context": "四肢麻木有时肿胀四肢麻木有时肿胀",
+   "original": [
+    "si",
+    "zhi",
+    "ma",
+    "mu",
+    "yi",
+    "ban",
+    "shi",
+    "jing",
+    "chui",
+    "bing",
+    "yin",
+    "qi"
+   ],
+   "g2pw": [
+    "si",
+    "zhi",
+    "ma",
+    "mu",
+    "yi",
+    "ban",
+    "shi",
+    "jing",
+    "zhui",
+    "bing",
+    "yin",
+    "qi"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "椎",
+     "original": "chui",
+     "g2pw": "zhui"
+    }
+   ]
+  },
+  {
+   "case_id": "2592",
+   "domain": "medical-cmedqa",
+   "sentence": "有什么方法么",
+   "context": "因为变比而引起的口臭该怎么办？吃很多药也不见效啊？如何治疗？",
+   "original": [
+    "you",
+    "shen",
+    "me",
+    "fang",
+    "fa",
+    "me"
+   ],
+   "g2pw": [
+    "you",
+    "shen",
+    "me",
+    "fang",
+    "fa",
+    "ma"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "么",
+     "original": "me",
+     "g2pw": "ma"
+    }
+   ]
+  },
+  {
+   "case_id": "2599",
+   "domain": "medical-cmedqa",
+   "sentence": "包括腰部理疗",
+   "context": "间盘突出还是彭出？应该怎么治疗？ 腰间盘突出可采取保守治疗，",
+   "original": [
+    "bao",
+    "kuo",
+    "yao",
+    "bu",
+    "li",
+    "liao"
+   ],
+   "g2pw": [
+    "bao",
+    "gua",
+    "yao",
+    "bu",
+    "li",
+    "liao"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "括",
+     "original": "kuo",
+     "g2pw": "gua"
+    }
+   ]
+  },
+  {
+   "case_id": "2616",
+   "domain": "medical-cmedqa",
+   "sentence": "是高血压吗想知道是不是高血压",
+   "context": "高压150低压110，",
+   "original": [
+    "shi",
+    "gao",
+    "xue",
+    "ya",
+    "ma",
+    "xiang",
+    "zhi",
+    "dao",
+    "shi",
+    "bu",
+    "shi",
+    "gao",
+    "xue",
+    "ya"
+   ],
+   "g2pw": [
+    "shi",
+    "gao",
+    "xie",
+    "ya",
+    "ma",
+    "xiang",
+    "zhi",
+    "dao",
+    "shi",
+    "bu",
+    "shi",
+    "gao",
+    "xie",
+    "ya"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    },
+    {
+     "index": 12,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "2640",
+   "domain": "legal-cail",
+   "sentence": "携带瓶装的硫酸",
+   "context": "12日晚上约10时，被告人冯1某盛按被告人冯3某事前的计划，",
+   "original": [
+    "xie",
+    "dai",
+    "ping",
+    "zhuang",
+    "de",
+    "liu",
+    "suan"
+   ],
+   "g2pw": [
+    "xi",
+    "dai",
+    "ping",
+    "zhuang",
+    "de",
+    "liu",
+    "suan"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "携",
+     "original": "xie",
+     "g2pw": "xi"
+    }
+   ]
+  },
+  {
+   "case_id": "2701",
+   "domain": "novel-webnovel",
+   "sentence": "一卷就卷到了曲家姊妹的身侧",
+   "context": "剑法”、“疯魔剑法”、“旋风剑法”的合并。 他像龙卷风一般，",
+   "original": [
+    "yi",
+    "juan",
+    "jiu",
+    "juan",
+    "dao",
+    "le",
+    "qu",
+    "jia",
+    "zi",
+    "mei",
+    "de",
+    "shen",
+    "ce"
+   ],
+   "g2pw": [
+    "yi",
+    "juan",
+    "jiu",
+    "juan",
+    "dao",
+    "le",
+    "qu",
+    "jia",
+    "jie",
+    "mei",
+    "de",
+    "shen",
+    "ce"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "姊",
+     "original": "zi",
+     "g2pw": "jie"
+    }
+   ]
+  },
+  {
+   "case_id": "2703",
+   "domain": "novel-webnovel",
+   "sentence": "不断神奇地出现又不断神秘地消失的三个人",
+   "context": "幽伤的二胡韵律！ “是你们！” 这在萧秋水闯荡江湖过程中的，",
+   "original": [
+    "bu",
+    "duan",
+    "shen",
+    "qi",
+    "di",
+    "chu",
+    "xian",
+    "you",
+    "bu",
+    "duan",
+    "shen",
+    "mi",
+    "di",
+    "xiao",
+    "shi",
+    "de",
+    "san",
+    "ge",
+    "ren"
+   ],
+   "g2pw": [
+    "bu",
+    "duan",
+    "shen",
+    "qi",
+    "de",
+    "chu",
+    "xian",
+    "you",
+    "bu",
+    "duan",
+    "shen",
+    "mi",
+    "de",
+    "xiao",
+    "shi",
+    "de",
+    "san",
+    "ge",
+    "ren"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    },
+    {
+     "index": 12,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "2713",
+   "domain": "novel-webnovel",
+   "sentence": "就得施展神技",
+   "context": "那您还要下去？” 梁癫做然道：“我岂是这般下去！我既要败他，",
+   "original": [
+    "jiu",
+    "de",
+    "shi",
+    "zhan",
+    "shen",
+    "ji"
+   ],
+   "g2pw": [
+    "jiu",
+    "dei",
+    "shi",
+    "zhan",
+    "shen",
+    "ji"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "得",
+     "original": "de",
+     "g2pw": "dei"
+    }
+   ]
+  },
+  {
+   "case_id": "2729",
+   "domain": "novel-webnovel",
+   "sentence": "一只巨大的磁力吸盘缓缓地从潜艇底部伸了出来",
+   "context": "按下了操纵电钮。 “海鲸号”徐徐地驶向麦克，在麦克的指挥下，",
+   "original": [
+    "yi",
+    "zhi",
+    "ju",
+    "da",
+    "de",
+    "ci",
+    "li",
+    "xi",
+    "pan",
+    "huan",
+    "huan",
+    "di",
+    "cong",
+    "qian",
+    "ting",
+    "di",
+    "bu",
+    "shen",
+    "le",
+    "chu",
+    "lai"
+   ],
+   "g2pw": [
+    "yi",
+    "zhi",
+    "ju",
+    "da",
+    "de",
+    "ci",
+    "li",
+    "xi",
+    "pan",
+    "huan",
+    "huan",
+    "de",
+    "cong",
+    "qian",
+    "ting",
+    "di",
+    "bu",
+    "shen",
+    "le",
+    "chu",
+    "lai"
+   ],
+   "diffs": [
+    {
+     "index": 11,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "2742",
+   "domain": "novel-webnovel",
+   "sentence": "仔细地端详着他",
+   "context": "来，甚至还有点羞涩，他是这么以为的。终于，她来到了他的面前，",
+   "original": [
+    "zi",
+    "xi",
+    "di",
+    "duan",
+    "xiang",
+    "zhe",
+    "ta"
+   ],
+   "g2pw": [
+    "zi",
+    "xi",
+    "de",
+    "duan",
+    "xiang",
+    "zhe",
+    "ta"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "2788",
+   "domain": "web-cwt2",
+   "sentence": "资产评估是一项对特定资产的运营状况和价值进行全面系统地评定和估算工作",
+   "context": "达到的具体目标和结果,这是每项具体评估工作的出发点和归宿点.",
+   "original": [
+    "zi",
+    "chan",
+    "ping",
+    "gu",
+    "shi",
+    "yi",
+    "xiang",
+    "dui",
+    "te",
+    "ding",
+    "zi",
+    "chan",
+    "de",
+    "yun",
+    "ying",
+    "zhuang",
+    "kuang",
+    "he",
+    "jia",
+    "zhi",
+    "jin",
+    "xing",
+    "quan",
+    "mian",
+    "xi",
+    "tong",
+    "di",
+    "ping",
+    "ding",
+    "he",
+    "gu",
+    "suan",
+    "gong",
+    "zuo"
+   ],
+   "g2pw": [
+    "zi",
+    "chan",
+    "ping",
+    "gu",
+    "shi",
+    "yi",
+    "xiang",
+    "dui",
+    "te",
+    "ding",
+    "zi",
+    "chan",
+    "de",
+    "yun",
+    "ying",
+    "zhuang",
+    "kuang",
+    "he",
+    "jia",
+    "zhi",
+    "jin",
+    "xing",
+    "quan",
+    "mian",
+    "xi",
+    "tong",
+    "de",
+    "ping",
+    "ding",
+    "he",
+    "gu",
+    "suan",
+    "gong",
+    "zuo"
+   ],
+   "diffs": [
+    {
+     "index": 26,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "2810",
+   "domain": "web-fineweb",
+   "sentence": "还包括可以构建设备的工程师",
+   "context": "研究中心，目标是建立一个联盟，既包括从事基础研究的物理学家，",
+   "original": [
+    "hai",
+    "bao",
+    "kuo",
+    "ke",
+    "yi",
+    "gou",
+    "jian",
+    "she",
+    "bei",
+    "de",
+    "gong",
+    "cheng",
+    "shi"
+   ],
+   "g2pw": [
+    "hai",
+    "bao",
+    "gua",
+    "ke",
+    "yi",
+    "gou",
+    "jian",
+    "she",
+    "bei",
+    "de",
+    "gong",
+    "cheng",
+    "shi"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "括",
+     "original": "kuo",
+     "g2pw": "gua"
+    }
+   ]
+  },
+  {
+   "case_id": "2837",
+   "domain": "web-fineweb",
+   "sentence": "遵循谁主张谁举证的原则",
+   "context": "查婚外情取证？在所有情形中，除了举证责任倒置有特别的规定外，",
+   "original": [
+    "zun",
+    "xun",
+    "shui",
+    "zhu",
+    "zhang",
+    "shui",
+    "ju",
+    "zheng",
+    "de",
+    "yuan",
+    "ze"
+   ],
+   "g2pw": [
+    "zun",
+    "xun",
+    "shei",
+    "zhu",
+    "zhang",
+    "shei",
+    "ju",
+    "zheng",
+    "de",
+    "yuan",
+    "ze"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    },
+    {
+     "index": 5,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "2845",
+   "domain": "web-fineweb",
+   "sentence": "直竖不宜长",
+   "context": ".(郊那邻邪) 左部配字边,紧靠在耳旁. 68,左部有耳字,",
+   "original": [
+    "zhi",
+    "shu",
+    "bu",
+    "yi",
+    "zhang"
+   ],
+   "g2pw": [
+    "zhi",
+    "shu",
+    "bu",
+    "yi",
+    "chang"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "2850",
+   "domain": "web-fineweb",
+   "sentence": "贮米十五万石",
+   "context": "罢减予民,修建明道,南轩书院及上元县学.撙节费用,建平籴仓,",
+   "original": [
+    "zhu",
+    "mi",
+    "shi",
+    "wu",
+    "wan",
+    "shi"
+   ],
+   "g2pw": [
+    "zhu",
+    "mi",
+    "shi",
+    "wu",
+    "wan",
+    "dan"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "石",
+     "original": "shi",
+     "g2pw": "dan"
+    }
+   ]
+  },
+  {
+   "case_id": "2862",
+   "domain": "web-fineweb",
+   "sentence": "学习同行先进经验",
+   "context": "上下游企业面对面交流,寻找合作商机; 4、促进行业技术交流,",
+   "original": [
+    "xue",
+    "xi",
+    "tong",
+    "hang",
+    "xian",
+    "jin",
+    "jing",
+    "yan"
+   ],
+   "g2pw": [
+    "xue",
+    "xi",
+    "tong",
+    "xing",
+    "xian",
+    "jin",
+    "jing",
+    "yan"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "行",
+     "original": "hang",
+     "g2pw": "xing"
+    }
+   ]
+  },
+  {
+   "case_id": "2898",
+   "domain": "ime-cscd",
+   "sentence": "曾于多家顶尖公司工作并担任要职",
+   "context": "化产业、消费服务等领域的投资，李颖拥有麻省理工学院三个学位，",
+   "original": [
+    "ceng",
+    "yu",
+    "duo",
+    "jia",
+    "ding",
+    "jian",
+    "gong",
+    "si",
+    "gong",
+    "zuo",
+    "bing",
+    "dan",
+    "ren",
+    "yao",
+    "zhi"
+   ],
+   "g2pw": [
+    "zeng",
+    "yu",
+    "duo",
+    "jia",
+    "ding",
+    "jian",
+    "gong",
+    "si",
+    "gong",
+    "zuo",
+    "bing",
+    "dan",
+    "ren",
+    "yao",
+    "zhi"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "曾",
+     "original": "ceng",
+     "g2pw": "zeng"
+    }
+   ]
+  },
+  {
+   "case_id": "2916",
+   "domain": "ime-cscd",
+   "sentence": "如果我们真的能够更好地理解金融市场",
+   "context": "",
+   "original": [
+    "ru",
+    "guo",
+    "wo",
+    "men",
+    "zhen",
+    "de",
+    "neng",
+    "gou",
+    "geng",
+    "hao",
+    "di",
+    "li",
+    "jie",
+    "jin",
+    "rong",
+    "shi",
+    "chang"
+   ],
+   "g2pw": [
+    "ru",
+    "guo",
+    "wo",
+    "men",
+    "zhen",
+    "de",
+    "neng",
+    "gou",
+    "geng",
+    "hao",
+    "de",
+    "li",
+    "jie",
+    "jin",
+    "rong",
+    "shi",
+    "chang"
+   ],
+   "diffs": [
+    {
+     "index": 10,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "2923",
+   "domain": "ime-cscd",
+   "sentence": "兴奋地吻女友",
+   "context": "据外媒报道，国外一名男子在看比赛时被拍到，",
+   "original": [
+    "xing",
+    "fen",
+    "di",
+    "wen",
+    "nv",
+    "you"
+   ],
+   "g2pw": [
+    "xing",
+    "fen",
+    "de",
+    "wen",
+    "nv",
+    "you"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "2949",
+   "domain": "csc-lemon-car",
+   "sentence": "在长时间高温运作下",
+   "context": "没有添加任何抗磨剂、金属保护剂及一些稳定机油品质的化学制剂,",
+   "original": [
+    "zai",
+    "zhang",
+    "shi",
+    "jian",
+    "gao",
+    "wen",
+    "yun",
+    "zuo",
+    "xia"
+   ],
+   "g2pw": [
+    "zai",
+    "chang",
+    "shi",
+    "jian",
+    "gao",
+    "wen",
+    "yun",
+    "zuo",
+    "xia"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "3000",
+   "domain": "csc-lemon-cot",
+   "sentence": "乙方应在发生资金变动的当日复核账单内容是否正确无误",
+   "context": "",
+   "original": [
+    "yi",
+    "fang",
+    "ying",
+    "zai",
+    "fa",
+    "sheng",
+    "zi",
+    "jin",
+    "bian",
+    "dong",
+    "di",
+    "dang",
+    "ri",
+    "fu",
+    "he",
+    "zhang",
+    "dan",
+    "nei",
+    "rong",
+    "shi",
+    "fou",
+    "zheng",
+    "que",
+    "wu",
+    "wu"
+   ],
+   "g2pw": [
+    "yi",
+    "fang",
+    "ying",
+    "zai",
+    "fa",
+    "sheng",
+    "zi",
+    "jin",
+    "bian",
+    "dong",
+    "de",
+    "dang",
+    "ri",
+    "fu",
+    "he",
+    "zhang",
+    "dan",
+    "nei",
+    "rong",
+    "shi",
+    "fou",
+    "zheng",
+    "que",
+    "wu",
+    "wu"
+   ],
+   "diffs": [
+    {
+     "index": 10,
+     "char": "的",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "3012",
+   "domain": "csc-lemon-cot",
+   "sentence": "另营业税包括于投标总价内",
+   "context": "",
+   "original": [
+    "ling",
+    "ying",
+    "ye",
+    "shui",
+    "bao",
+    "kuo",
+    "yu",
+    "tou",
+    "biao",
+    "zong",
+    "jia",
+    "nei"
+   ],
+   "g2pw": [
+    "ling",
+    "ying",
+    "ye",
+    "shui",
+    "bao",
+    "gua",
+    "yu",
+    "tou",
+    "biao",
+    "zong",
+    "jia",
+    "nei"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "括",
+     "original": "kuo",
+     "g2pw": "gua"
+    }
+   ]
+  },
+  {
+   "case_id": "3063",
+   "domain": "csc-lemon-enc",
+   "sentence": "这里松柏长青",
+   "context": "",
+   "original": [
+    "zhe",
+    "li",
+    "song",
+    "bai",
+    "chang",
+    "qing"
+   ],
+   "g2pw": [
+    "zhe",
+    "li",
+    "song",
+    "bo",
+    "chang",
+    "qing"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "柏",
+     "original": "bai",
+     "g2pw": "bo"
+    }
+   ]
+  },
+  {
+   "case_id": "3065",
+   "domain": "csc-lemon-enc",
+   "sentence": "如寒冰似的低沉嗓音终于从空气中缓缓地响起",
+   "context": "默了半晌,",
+   "original": [
+    "ru",
+    "han",
+    "bing",
+    "shi",
+    "de",
+    "di",
+    "chen",
+    "sang",
+    "yin",
+    "zhong",
+    "yu",
+    "cong",
+    "kong",
+    "qi",
+    "zhong",
+    "huan",
+    "huan",
+    "di",
+    "xiang",
+    "qi"
+   ],
+   "g2pw": [
+    "ru",
+    "han",
+    "bing",
+    "si",
+    "de",
+    "di",
+    "chen",
+    "sang",
+    "yin",
+    "zhong",
+    "yu",
+    "cong",
+    "kong",
+    "qi",
+    "zhong",
+    "huan",
+    "huan",
+    "de",
+    "xiang",
+    "qi"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "似",
+     "original": "shi",
+     "g2pw": "si"
+    },
+    {
+     "index": 17,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "3066",
+   "domain": "csc-lemon-enc",
+   "sentence": "库柏转到耶鲁上学",
+   "context": "13岁时,",
+   "original": [
+    "ku",
+    "bai",
+    "zhuan",
+    "dao",
+    "ye",
+    "lu",
+    "shang",
+    "xue"
+   ],
+   "g2pw": [
+    "ku",
+    "bo",
+    "zhuan",
+    "dao",
+    "ye",
+    "lu",
+    "shang",
+    "xue"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "柏",
+     "original": "bai",
+     "g2pw": "bo"
+    }
+   ]
+  },
+  {
+   "case_id": "3099",
+   "domain": "csc-lemon-enc",
+   "sentence": "钉木船要选择天然的老龄杉木",
+   "context": "",
+   "original": [
+    "ding",
+    "mu",
+    "chuan",
+    "yao",
+    "xuan",
+    "ze",
+    "tian",
+    "ran",
+    "de",
+    "lao",
+    "ling",
+    "sha",
+    "mu"
+   ],
+   "g2pw": [
+    "ding",
+    "mu",
+    "chuan",
+    "yao",
+    "xuan",
+    "ze",
+    "tian",
+    "ran",
+    "de",
+    "lao",
+    "ling",
+    "shan",
+    "mu"
+   ],
+   "diffs": [
+    {
+     "index": 11,
+     "char": "杉",
+     "original": "sha",
+     "g2pw": "shan"
+    }
+   ]
+  },
+  {
+   "case_id": "3103",
+   "domain": "csc-lemon-enc",
+   "sentence": "周王朝日渐式微",
+   "context": "作品简介春秋末期,",
+   "original": [
+    "zhou",
+    "wang",
+    "chao",
+    "ri",
+    "jian",
+    "shi",
+    "wei"
+   ],
+   "g2pw": [
+    "zhou",
+    "wang",
+    "zhao",
+    "ri",
+    "jian",
+    "shi",
+    "wei"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "朝",
+     "original": "chao",
+     "g2pw": "zhao"
+    }
+   ]
+  },
+  {
+   "case_id": "3109",
+   "domain": "csc-lemon-enc",
+   "sentence": "概括性地表达了同样的人生感受",
+   "context": "更那堪冷落清秋节,",
+   "original": [
+    "gai",
+    "kuo",
+    "xing",
+    "di",
+    "biao",
+    "da",
+    "le",
+    "tong",
+    "yang",
+    "de",
+    "ren",
+    "sheng",
+    "gan",
+    "shou"
+   ],
+   "g2pw": [
+    "gai",
+    "gua",
+    "xing",
+    "de",
+    "biao",
+    "da",
+    "le",
+    "tong",
+    "yang",
+    "de",
+    "ren",
+    "sheng",
+    "gan",
+    "shou"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "括",
+     "original": "kuo",
+     "g2pw": "gua"
+    },
+    {
+     "index": 3,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "3121",
+   "domain": "csc-lemon-gam",
+   "sentence": "金光随着笔势迭荡",
+   "context": "",
+   "original": [
+    "jin",
+    "guang",
+    "sui",
+    "zhuo",
+    "bi",
+    "shi",
+    "die",
+    "dang"
+   ],
+   "g2pw": [
+    "jin",
+    "guang",
+    "sui",
+    "zhe",
+    "bi",
+    "shi",
+    "die",
+    "dang"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "着",
+     "original": "zhuo",
+     "g2pw": "zhe"
+    }
+   ]
+  },
+  {
+   "case_id": "3126",
+   "domain": "csc-lemon-gam",
+   "sentence": "幸好没在小二和商贾那做冤大头",
+   "context": "",
+   "original": [
+    "xing",
+    "hao",
+    "mei",
+    "zai",
+    "xiao",
+    "er",
+    "he",
+    "shang",
+    "gu",
+    "na",
+    "zuo",
+    "yuan",
+    "da",
+    "tou"
+   ],
+   "g2pw": [
+    "xing",
+    "hao",
+    "mei",
+    "zai",
+    "xiao",
+    "er",
+    "he",
+    "shang",
+    "jia",
+    "na",
+    "zuo",
+    "yuan",
+    "da",
+    "tou"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "贾",
+     "original": "gu",
+     "g2pw": "jia"
+    }
+   ]
+  },
+  {
+   "case_id": "3132",
+   "domain": "csc-lemon-gam",
+   "sentence": "向月怜汇报战况",
+   "context": "在蓉儿的骂声中,我们避开耳目溜回锦歌楼,",
+   "original": [
+    "xiang",
+    "yue",
+    "lian",
+    "hui",
+    "bao",
+    "zhan",
+    "kuang"
+   ],
+   "g2pw": [
+    "xiang",
+    "yue",
+    "ling",
+    "hui",
+    "bao",
+    "zhan",
+    "kuang"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "怜",
+     "original": "lian",
+     "g2pw": "ling"
+    }
+   ]
+  },
+  {
+   "case_id": "3148",
+   "domain": "csc-lemon-gam",
+   "sentence": "星河身上浓郁的血腥色扑面皆是",
+   "context": "[v]犹如生出了幻觉,大雨倾盆的那一刻,",
+   "original": [
+    "xing",
+    "he",
+    "shen",
+    "shang",
+    "nong",
+    "yu",
+    "de",
+    "xue",
+    "xing",
+    "se",
+    "pu",
+    "mian",
+    "jie",
+    "shi"
+   ],
+   "g2pw": [
+    "xing",
+    "he",
+    "shen",
+    "shang",
+    "nong",
+    "yu",
+    "de",
+    "xie",
+    "xing",
+    "se",
+    "pu",
+    "mian",
+    "jie",
+    "shi"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "3158",
+   "domain": "csc-lemon-gam",
+   "sentence": "接过她手中的物什",
+   "context": "[v]惊墨哑然失笑,",
+   "original": [
+    "jie",
+    "guo",
+    "ta",
+    "shou",
+    "zhong",
+    "de",
+    "wu",
+    "shen"
+   ],
+   "g2pw": [
+    "jie",
+    "guo",
+    "ta",
+    "shou",
+    "zhong",
+    "de",
+    "wu",
+    "shi"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "什",
+     "original": "shen",
+     "g2pw": "shi"
+    }
+   ]
+  },
+  {
+   "case_id": "3228",
+   "domain": "csc-lemon-mec",
+   "sentence": "以减少血压的波动从而减少出血",
+   "context": "察声明体征,如果血压有波动,必须使用静脉泵入的药物进行控制,",
+   "original": [
+    "yi",
+    "jian",
+    "shao",
+    "xue",
+    "ya",
+    "de",
+    "bo",
+    "dong",
+    "cong",
+    "er",
+    "jian",
+    "shao",
+    "chu",
+    "xie"
+   ],
+   "g2pw": [
+    "yi",
+    "jian",
+    "shao",
+    "xie",
+    "ya",
+    "de",
+    "bo",
+    "dong",
+    "cong",
+    "er",
+    "jian",
+    "shao",
+    "chu",
+    "xie"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "3230",
+   "domain": "csc-lemon-mec",
+   "sentence": "三七化瘀止血",
+   "context": "",
+   "original": [
+    "san",
+    "qi",
+    "hua",
+    "yu",
+    "zhi",
+    "xue"
+   ],
+   "g2pw": [
+    "san",
+    "qi",
+    "hua",
+    "yu",
+    "zhi",
+    "xie"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "3233",
+   "domain": "csc-lemon-mec",
+   "sentence": "便会有血小板数值的异常偏高",
+   "context": "当患有原发性血小板增多症、急性溶血或急性化脓性感染等疾病时,",
+   "original": [
+    "bian",
+    "hui",
+    "you",
+    "xue",
+    "xiao",
+    "ban",
+    "shu",
+    "zhi",
+    "de",
+    "yi",
+    "chang",
+    "pian",
+    "gao"
+   ],
+   "g2pw": [
+    "bian",
+    "hui",
+    "you",
+    "xie",
+    "xiao",
+    "ban",
+    "shu",
+    "zhi",
+    "de",
+    "yi",
+    "chang",
+    "pian",
+    "gao"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "3235",
+   "domain": "csc-lemon-mec",
+   "sentence": "血流不畅是指全身血液循环不好",
+   "context": "",
+   "original": [
+    "xue",
+    "liu",
+    "bu",
+    "chang",
+    "shi",
+    "zhi",
+    "quan",
+    "shen",
+    "xue",
+    "ye",
+    "xun",
+    "huan",
+    "bu",
+    "hao"
+   ],
+   "g2pw": [
+    "xie",
+    "liu",
+    "bu",
+    "chang",
+    "shi",
+    "zhi",
+    "quan",
+    "shen",
+    "xie",
+    "ye",
+    "xun",
+    "huan",
+    "bu",
+    "hao"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    },
+    {
+     "index": 8,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "3239",
+   "domain": "csc-lemon-mec",
+   "sentence": "因此颈椎压迫神经手麻是可以接种新冠疫苗的",
+   "context": "",
+   "original": [
+    "yin",
+    "ci",
+    "jing",
+    "chui",
+    "ya",
+    "po",
+    "shen",
+    "jing",
+    "shou",
+    "ma",
+    "shi",
+    "ke",
+    "yi",
+    "jie",
+    "zhong",
+    "xin",
+    "guan",
+    "yi",
+    "miao",
+    "de"
+   ],
+   "g2pw": [
+    "yin",
+    "ci",
+    "jing",
+    "zhui",
+    "ya",
+    "po",
+    "shen",
+    "jing",
+    "shou",
+    "ma",
+    "shi",
+    "ke",
+    "yi",
+    "jie",
+    "zhong",
+    "xin",
+    "guan",
+    "yi",
+    "miao",
+    "de"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "椎",
+     "original": "chui",
+     "g2pw": "zhui"
+    }
+   ]
+  },
+  {
+   "case_id": "3253",
+   "domain": "csc-lemon-new",
+   "sentence": "金哥重回费内",
+   "context": "重磅消息,",
+   "original": [
+    "jin",
+    "ge",
+    "zhong",
+    "hui",
+    "fei",
+    "nei"
+   ],
+   "g2pw": [
+    "jin",
+    "ge",
+    "chong",
+    "hui",
+    "fei",
+    "nei"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "重",
+     "original": "zhong",
+     "g2pw": "chong"
+    }
+   ]
+  },
+  {
+   "case_id": "3256",
+   "domain": "csc-lemon-new",
+   "sentence": "主角两千九百万",
+   "context": "小品《大腕》讽刺娱乐圈乱象,电视剧投资三千万,",
+   "original": [
+    "zhu",
+    "jue",
+    "liang",
+    "qian",
+    "jiu",
+    "bai",
+    "wan"
+   ],
+   "g2pw": [
+    "zhu",
+    "jiao",
+    "liang",
+    "qian",
+    "jiu",
+    "bai",
+    "wan"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "角",
+     "original": "jue",
+     "g2pw": "jiao"
+    }
+   ]
+  },
+  {
+   "case_id": "3257",
+   "domain": "csc-lemon-new",
+   "sentence": "鼻毛长太长",
+   "context": "",
+   "original": [
+    "bi",
+    "mao",
+    "zhang",
+    "tai",
+    "zhang"
+   ],
+   "g2pw": [
+    "bi",
+    "mao",
+    "zhang",
+    "tai",
+    "chang"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "3287",
+   "domain": "csc-lemon-new",
+   "sentence": "这眉毛怎么长的",
+   "context": "林志颖曝光儿子美照,眉毛长得惊人,网友:",
+   "original": [
+    "zhe",
+    "mei",
+    "mao",
+    "zen",
+    "me",
+    "zhang",
+    "de"
+   ],
+   "g2pw": [
+    "zhe",
+    "mei",
+    "mao",
+    "zen",
+    "me",
+    "chang",
+    "de"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "3317",
+   "domain": "csc-lemon-nov",
+   "sentence": "浑身衣物已经被剑光削成了一条条",
+   "context": "元彦此时有些狼狈,",
+   "original": [
+    "hun",
+    "shen",
+    "yi",
+    "wu",
+    "yi",
+    "jing",
+    "bei",
+    "jian",
+    "guang",
+    "xue",
+    "cheng",
+    "le",
+    "yi",
+    "tiao",
+    "tiao"
+   ],
+   "g2pw": [
+    "hun",
+    "shen",
+    "yi",
+    "wu",
+    "yi",
+    "jing",
+    "bei",
+    "jian",
+    "guang",
+    "xiao",
+    "cheng",
+    "le",
+    "yi",
+    "tiao",
+    "tiao"
+   ],
+   "diffs": [
+    {
+     "index": 9,
+     "char": "削",
+     "original": "xue",
+     "g2pw": "xiao"
+    }
+   ]
+  },
+  {
+   "case_id": "3328",
+   "domain": "csc-lemon-nov",
+   "sentence": "一声冷哼却是骤然响起",
+   "context": "正当这少女彷徨无助之时,",
+   "original": [
+    "yi",
+    "sheng",
+    "leng",
+    "heng",
+    "que",
+    "shi",
+    "zhou",
+    "ran",
+    "xiang",
+    "qi"
+   ],
+   "g2pw": [
+    "yi",
+    "sheng",
+    "leng",
+    "heng",
+    "que",
+    "shi",
+    "zou",
+    "ran",
+    "xiang",
+    "qi"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "骤",
+     "original": "zhou",
+     "g2pw": "zou"
+    }
+   ]
+  },
+  {
+   "case_id": "3338",
+   "domain": "csc-lemon-nov",
+   "sentence": "以尸王殿炼制尸傀的能力",
+   "context": "",
+   "original": [
+    "yi",
+    "shi",
+    "wang",
+    "dian",
+    "lian",
+    "zhi",
+    "shi",
+    "gui",
+    "de",
+    "neng",
+    "li"
+   ],
+   "g2pw": [
+    "yi",
+    "shi",
+    "wang",
+    "dian",
+    "lian",
+    "zhi",
+    "shi",
+    "kui",
+    "de",
+    "neng",
+    "li"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "傀",
+     "original": "gui",
+     "g2pw": "kui"
+    }
+   ]
+  },
+  {
+   "case_id": "3352",
+   "domain": "csc-lemon-nov",
+   "sentence": "一拳将这名万夫长击杀",
+   "context": "",
+   "original": [
+    "yi",
+    "quan",
+    "jiang",
+    "zhe",
+    "ming",
+    "wan",
+    "fu",
+    "zhang",
+    "ji",
+    "sha"
+   ],
+   "g2pw": [
+    "yi",
+    "quan",
+    "jiang",
+    "zhe",
+    "ming",
+    "wan",
+    "fu",
+    "chang",
+    "ji",
+    "sha"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "3355",
+   "domain": "csc-lemon-nov",
+   "sentence": "等她知道幕后那人是谁",
+   "context": "涌上,睡过去之前迷迷糊糊的还在发狠,害她的花花受这么重的伤,",
+   "original": [
+    "deng",
+    "ta",
+    "zhi",
+    "dao",
+    "mu",
+    "hou",
+    "na",
+    "ren",
+    "shi",
+    "shui"
+   ],
+   "g2pw": [
+    "deng",
+    "ta",
+    "zhi",
+    "dao",
+    "mu",
+    "hou",
+    "na",
+    "ren",
+    "shi",
+    "shei"
+   ],
+   "diffs": [
+    {
+     "index": 9,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "3379",
+   "domain": "chat-lccc",
+   "sentence": "好想好想遇见你三年没见就想看看你现在的模样啊",
+   "context": "",
+   "original": [
+    "hao",
+    "xiang",
+    "hao",
+    "xiang",
+    "yu",
+    "jian",
+    "ni",
+    "san",
+    "nian",
+    "mei",
+    "jian",
+    "jiu",
+    "xiang",
+    "kan",
+    "kan",
+    "ni",
+    "xian",
+    "zai",
+    "de",
+    "mu",
+    "yang",
+    "a"
+   ],
+   "g2pw": [
+    "hao",
+    "xiang",
+    "hao",
+    "xiang",
+    "yu",
+    "jian",
+    "ni",
+    "san",
+    "nian",
+    "mei",
+    "jian",
+    "jiu",
+    "xiang",
+    "kan",
+    "kan",
+    "ni",
+    "xian",
+    "zai",
+    "de",
+    "mo",
+    "yang",
+    "a"
+   ],
+   "diffs": [
+    {
+     "index": 19,
+     "char": "模",
+     "original": "mu",
+     "g2pw": "mo"
+    }
+   ]
+  },
+  {
+   "case_id": "3399",
+   "domain": "chat-lccc",
+   "sentence": "在你聊天设置里弄",
+   "context": "扬子鳄批量合法宠物化，好痛苦。。 为啥你们聊天我的回复总响",
+   "original": [
+    "zai",
+    "ni",
+    "liao",
+    "tian",
+    "she",
+    "zhi",
+    "li",
+    "long"
+   ],
+   "g2pw": [
+    "zai",
+    "ni",
+    "liao",
+    "tian",
+    "she",
+    "zhi",
+    "li",
+    "nong"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "弄",
+     "original": "long",
+     "g2pw": "nong"
+    }
+   ]
+  },
+  {
+   "case_id": "3418",
+   "domain": "chat-lccc",
+   "sentence": "谢谢你手机要没电了可不得劲了",
+   "context": "晚上好 都好停电一天刚来电。图好字好",
+   "original": [
+    "xie",
+    "xie",
+    "ni",
+    "shou",
+    "ji",
+    "yao",
+    "mei",
+    "dian",
+    "le",
+    "ke",
+    "bu",
+    "de",
+    "jin",
+    "le"
+   ],
+   "g2pw": [
+    "xie",
+    "xie",
+    "ni",
+    "shou",
+    "ji",
+    "yao",
+    "mei",
+    "dian",
+    "le",
+    "ke",
+    "bu",
+    "de",
+    "jing",
+    "le"
+   ],
+   "diffs": [
+    {
+     "index": 12,
+     "char": "劲",
+     "original": "jin",
+     "g2pw": "jing"
+    }
+   ]
+  },
+  {
+   "case_id": "3436",
+   "domain": "chat-kdconv",
+   "sentence": "这个导演我很熟悉呢",
+   "context": "这部影片是环球影业出品的，导演是谁？ 【理查德·柯蒂斯】",
+   "original": [
+    "zhe",
+    "ge",
+    "dao",
+    "yan",
+    "wo",
+    "hen",
+    "shu",
+    "xi",
+    "ne"
+   ],
+   "g2pw": [
+    "zhe",
+    "ge",
+    "dao",
+    "yan",
+    "wo",
+    "hen",
+    "shou",
+    "xi",
+    "ne"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "熟",
+     "original": "shu",
+     "g2pw": "shou"
+    }
+   ]
+  },
+  {
+   "case_id": "3485",
+   "domain": "chat-kdconv",
+   "sentence": "而他也创立了吉卜力工作室",
+   "context": "影节“荣誉金狮奖。 也获得过第75届奥斯卡最佳动画长篇奖。",
+   "original": [
+    "er",
+    "ta",
+    "ye",
+    "chuang",
+    "li",
+    "le",
+    "ji",
+    "bo",
+    "li",
+    "gong",
+    "zuo",
+    "shi"
+   ],
+   "g2pw": [
+    "er",
+    "ta",
+    "ye",
+    "chuang",
+    "li",
+    "le",
+    "ji",
+    "bu",
+    "li",
+    "gong",
+    "zuo",
+    "shi"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "卜",
+     "original": "bo",
+     "g2pw": "bu"
+    }
+   ]
+  },
+  {
+   "case_id": "3513",
+   "domain": "subtitle",
+   "sentence": "我们还得做电镀",
+   "context": "码头 听听新闻 快点 Frankie,醒醒 快点, 醒醒.",
+   "original": [
+    "wo",
+    "men",
+    "hai",
+    "de",
+    "zuo",
+    "dian",
+    "du"
+   ],
+   "g2pw": [
+    "wo",
+    "men",
+    "hai",
+    "dei",
+    "zuo",
+    "dian",
+    "du"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "得",
+     "original": "de",
+     "g2pw": "dei"
+    }
+   ]
+  },
+  {
+   "case_id": "3572",
+   "domain": "tech-csdn",
+   "sentence": "重量怎么可能是长整数呢",
+   "context": "// long long sum; // 原式：没有必需啊，",
+   "original": [
+    "zhong",
+    "liang",
+    "zen",
+    "me",
+    "ke",
+    "neng",
+    "shi",
+    "zhang",
+    "zheng",
+    "shu",
+    "ne"
+   ],
+   "g2pw": [
+    "zhong",
+    "liang",
+    "zen",
+    "me",
+    "ke",
+    "neng",
+    "shi",
+    "chang",
+    "zheng",
+    "shu",
+    "ne"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "3575",
+   "domain": "tech-csdn",
+   "sentence": "那就得放在字符该放的环境",
+   "context": "谢,能告诉一下是为什么吗 应为\\0这个东西既然叫做转义字符，",
+   "original": [
+    "na",
+    "jiu",
+    "de",
+    "fang",
+    "zai",
+    "zi",
+    "fu",
+    "gai",
+    "fang",
+    "de",
+    "huan",
+    "jing"
+   ],
+   "g2pw": [
+    "na",
+    "jiu",
+    "dei",
+    "fang",
+    "zai",
+    "zi",
+    "fu",
+    "gai",
+    "fang",
+    "de",
+    "huan",
+    "jing"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "得",
+     "original": "de",
+     "g2pw": "dei"
+    }
+   ]
+  },
+  {
+   "case_id": "3603",
+   "domain": "tech-csdn",
+   "sentence": "能解释下我那个解法为什么不行吗",
+   "context": "\"\\n\");       return 0 ;  }  额，",
+   "original": [
+    "neng",
+    "jie",
+    "shi",
+    "xia",
+    "wo",
+    "na",
+    "ge",
+    "xie",
+    "fa",
+    "wei",
+    "shen",
+    "me",
+    "bu",
+    "xing",
+    "ma"
+   ],
+   "g2pw": [
+    "neng",
+    "jie",
+    "shi",
+    "xia",
+    "wo",
+    "na",
+    "ge",
+    "jie",
+    "fa",
+    "wei",
+    "shen",
+    "me",
+    "bu",
+    "xing",
+    "ma"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "解",
+     "original": "xie",
+     "g2pw": "jie"
+    }
+   ]
+  },
+  {
+   "case_id": "3619",
+   "domain": "tech-segmentfault",
+   "sentence": "而回流必然会重绘",
+   "context": "状态的，自然要必须强制触发一次回流才可以拿到实时状态）。",
+   "original": [
+    "er",
+    "hui",
+    "liu",
+    "bi",
+    "ran",
+    "hui",
+    "zhong",
+    "hui"
+   ],
+   "g2pw": [
+    "er",
+    "hui",
+    "liu",
+    "bi",
+    "ran",
+    "hui",
+    "chong",
+    "hui"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "重",
+     "original": "zhong",
+     "g2pw": "chong"
+    }
+   ]
+  },
+  {
+   "case_id": "3657",
+   "domain": "tech-segmentfault",
+   "sentence": "求大神赐教",
+   "context": ")() === 7 我写了一个函数，但是只能满足前三个条件，",
+   "original": [
+    "qiu",
+    "da",
+    "shen",
+    "ci",
+    "jiao"
+   ],
+   "g2pw": [
+    "qiu",
+    "da",
+    "shen",
+    "si",
+    "jiao"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "赐",
+     "original": "ci",
+     "g2pw": "si"
+    }
+   ]
+  },
+  {
+   "case_id": "3673",
+   "domain": "tech-segmentfault",
+   "sentence": "它并不是为了替代谁",
+   "context": "有很大关系)，也是Google踩了几十年的坑产出的结果之一，",
+   "original": [
+    "ta",
+    "bing",
+    "bu",
+    "shi",
+    "wei",
+    "le",
+    "ti",
+    "dai",
+    "shui"
+   ],
+   "g2pw": [
+    "ta",
+    "bing",
+    "bu",
+    "shi",
+    "wei",
+    "le",
+    "ti",
+    "dai",
+    "shei"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "3873",
+   "domain": "weibo",
+   "sentence": "就是被少年派抓住后迅速褪色的那个",
+   "context": "，那两个戴帽子的是人……//@博物杂志: ?鳅，又叫鬼头刀，",
+   "original": [
+    "jiu",
+    "shi",
+    "bei",
+    "shao",
+    "nian",
+    "pai",
+    "zhua",
+    "zhu",
+    "hou",
+    "xun",
+    "su",
+    "tui",
+    "shai",
+    "de",
+    "na",
+    "ge"
+   ],
+   "g2pw": [
+    "jiu",
+    "shi",
+    "bei",
+    "shao",
+    "nian",
+    "pai",
+    "zhua",
+    "zhu",
+    "hou",
+    "xun",
+    "su",
+    "tun",
+    "se",
+    "de",
+    "na",
+    "ge"
+   ],
+   "diffs": [
+    {
+     "index": 11,
+     "char": "褪",
+     "original": "tui",
+     "g2pw": "tun"
+    },
+    {
+     "index": 12,
+     "char": "色",
+     "original": "shai",
+     "g2pw": "se"
+    }
+   ]
+  },
+  {
+   "case_id": "3914",
+   "domain": "weibo",
+   "sentence": "直奔中关村图书大厦买了一些",
+   "context": "史蒂夫?乔布斯传#今天全球同步上市，等不及网店买和电子版了！",
+   "original": [
+    "zhi",
+    "ben",
+    "zhong",
+    "guan",
+    "cun",
+    "tu",
+    "shu",
+    "da",
+    "sha",
+    "mai",
+    "le",
+    "yi",
+    "xie"
+   ],
+   "g2pw": [
+    "zhi",
+    "ben",
+    "zhong",
+    "guan",
+    "cun",
+    "tu",
+    "shu",
+    "da",
+    "xia",
+    "mai",
+    "le",
+    "yi",
+    "xie"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "厦",
+     "original": "sha",
+     "g2pw": "xia"
+    }
+   ]
+  },
+  {
+   "case_id": "3917",
+   "domain": "weibo",
+   "sentence": "看看谁能都找出来",
+   "context": "腾给大家出的题目哦，两张酒店房间的图片里有6处不一样的地方，",
+   "original": [
+    "kan",
+    "kan",
+    "shui",
+    "neng",
+    "dou",
+    "zhao",
+    "chu",
+    "lai"
+   ],
+   "g2pw": [
+    "kan",
+    "kan",
+    "shei",
+    "neng",
+    "dou",
+    "zhao",
+    "chu",
+    "lai"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "3919",
+   "domain": "weibo",
+   "sentence": "塞尔维亚还是塞利维亚",
+   "context": "孤??往:[哈哈]风中凌乱了，是塞维利亚。 //@孤??往:",
+   "original": [
+    "sai",
+    "er",
+    "wei",
+    "ya",
+    "hai",
+    "shi",
+    "sai",
+    "li",
+    "wei",
+    "ya"
+   ],
+   "g2pw": [
+    "se",
+    "er",
+    "wei",
+    "ya",
+    "hai",
+    "shi",
+    "se",
+    "li",
+    "wei",
+    "ya"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "塞",
+     "original": "sai",
+     "g2pw": "se"
+    },
+    {
+     "index": 6,
+     "char": "塞",
+     "original": "sai",
+     "g2pw": "se"
+    }
+   ]
+  },
+  {
+   "case_id": "3932",
+   "domain": "news-thucnews",
+   "sentence": "美暂缓执行不重要递解案",
+   "context": "",
+   "original": [
+    "mei",
+    "zan",
+    "huan",
+    "zhi",
+    "xing",
+    "bu",
+    "zhong",
+    "yao",
+    "di",
+    "jie",
+    "an"
+   ],
+   "g2pw": [
+    "mei",
+    "zhan",
+    "huan",
+    "zhi",
+    "xing",
+    "bu",
+    "zhong",
+    "yao",
+    "di",
+    "jie",
+    "an"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "暂",
+     "original": "zan",
+     "g2pw": "zhan"
+    }
+   ]
+  },
+  {
+   "case_id": "3944",
+   "domain": "news-thucnews",
+   "sentence": "泰勒迷你连衣裙搭配全攻略",
+   "context": "组图：",
+   "original": [
+    "tai",
+    "lei",
+    "mi",
+    "ni",
+    "lian",
+    "yi",
+    "qun",
+    "da",
+    "pei",
+    "quan",
+    "gong",
+    "lve"
+   ],
+   "g2pw": [
+    "tai",
+    "le",
+    "mi",
+    "ni",
+    "lian",
+    "yi",
+    "qun",
+    "da",
+    "pei",
+    "quan",
+    "gong",
+    "lve"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "勒",
+     "original": "lei",
+     "g2pw": "le"
+    }
+   ]
+  },
+  {
+   "case_id": "3948",
+   "domain": "news-thucnews",
+   "sentence": "景顺长城精选蓝筹基金继续暂停申购业务",
+   "context": "",
+   "original": [
+    "jing",
+    "shun",
+    "chang",
+    "cheng",
+    "jing",
+    "xuan",
+    "lan",
+    "chou",
+    "ji",
+    "jin",
+    "ji",
+    "xu",
+    "zan",
+    "ting",
+    "shen",
+    "gou",
+    "ye",
+    "wu"
+   ],
+   "g2pw": [
+    "jing",
+    "shun",
+    "chang",
+    "cheng",
+    "jing",
+    "xuan",
+    "lan",
+    "chou",
+    "ji",
+    "jin",
+    "ji",
+    "xu",
+    "zhan",
+    "ting",
+    "shen",
+    "gou",
+    "ye",
+    "wu"
+   ],
+   "diffs": [
+    {
+     "index": 12,
+     "char": "暂",
+     "original": "zan",
+     "g2pw": "zhan"
+    }
+   ]
+  },
+  {
+   "case_id": "3950",
+   "domain": "news-thucnews",
+   "sentence": "杭州廉租房现蹊跷事",
+   "context": "",
+   "original": [
+    "hang",
+    "zhou",
+    "lian",
+    "zu",
+    "fang",
+    "xian",
+    "qi",
+    "qiao",
+    "shi"
+   ],
+   "g2pw": [
+    "hang",
+    "zhou",
+    "lian",
+    "zu",
+    "fang",
+    "xian",
+    "xi",
+    "qiao",
+    "shi"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "蹊",
+     "original": "qi",
+     "g2pw": "xi"
+    }
+   ]
+  },
+  {
+   "case_id": "3956",
+   "domain": "news-thucnews",
+   "sentence": "众女将金戈血洗疆场",
+   "context": "《杨门女将》曝终极预告片,",
+   "original": [
+    "zhong",
+    "nv",
+    "jiang",
+    "jin",
+    "ge",
+    "xue",
+    "xi",
+    "jiang",
+    "chang"
+   ],
+   "g2pw": [
+    "zhong",
+    "nv",
+    "jiang",
+    "jin",
+    "ge",
+    "xie",
+    "xi",
+    "jiang",
+    "chang"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "3995",
+   "domain": "medical-cmedqa",
+   "sentence": "戒奶期间可以喂补血类的宝宝吃吗",
+   "context": "六个月的宝宝验血怀疑有地贫，我想戒奶，有影响吗？",
+   "original": [
+    "jie",
+    "nai",
+    "qi",
+    "jian",
+    "ke",
+    "yi",
+    "wei",
+    "bu",
+    "xue",
+    "lei",
+    "de",
+    "bao",
+    "bao",
+    "chi",
+    "ma"
+   ],
+   "g2pw": [
+    "jie",
+    "nai",
+    "qi",
+    "jian",
+    "ke",
+    "yi",
+    "wei",
+    "bu",
+    "xie",
+    "lei",
+    "de",
+    "bao",
+    "bao",
+    "chi",
+    "ma"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "4012",
+   "domain": "medical-cmedqa",
+   "sentence": "宝宝都会很喜欢的",
+   "context": "个杯子用久了，宝宝会没有新鲜感，有时会换其它的器皿给水她喝，",
+   "original": [
+    "bao",
+    "bao",
+    "du",
+    "hui",
+    "hen",
+    "xi",
+    "huan",
+    "de"
+   ],
+   "g2pw": [
+    "bao",
+    "bao",
+    "dou",
+    "hui",
+    "hen",
+    "xi",
+    "huan",
+    "de"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "都",
+     "original": "du",
+     "g2pw": "dou"
+    }
+   ]
+  },
+  {
+   "case_id": "4040",
+   "domain": "medical-cmedqa",
+   "sentence": "所以你完全没有必要使用克霉唑乳膏",
+   "context": "和益康唑乳膏都是抗真菌药，曲安奈德益康唑乳膏里面含有益康唑，",
+   "original": [
+    "suo",
+    "yi",
+    "ni",
+    "wan",
+    "quan",
+    "mei",
+    "you",
+    "bi",
+    "yao",
+    "shi",
+    "yong",
+    "ke",
+    "mei",
+    "zuo",
+    "ru",
+    "gao"
+   ],
+   "g2pw": [
+    "suo",
+    "yi",
+    "ni",
+    "wan",
+    "quan",
+    "mei",
+    "you",
+    "bi",
+    "yao",
+    "shi",
+    "yong",
+    "ke",
+    "mei",
+    "shi",
+    "ru",
+    "gao"
+   ],
+   "diffs": [
+    {
+     "index": 13,
+     "char": "唑",
+     "original": "zuo",
+     "g2pw": "shi"
+    }
+   ]
+  },
+  {
+   "case_id": "4055",
+   "domain": "legal-cail",
+   "sentence": "被告人钟某至杭州市拱墅区米市巷东粮泊巷靠德胜东路附近",
+   "context": "放于此的浙A×××××长城轿车内的导航仪1台。9月5日凌晨，",
+   "original": [
+    "bei",
+    "gao",
+    "ren",
+    "zhong",
+    "mou",
+    "zhi",
+    "hang",
+    "zhou",
+    "shi",
+    "gong",
+    "shu",
+    "qu",
+    "mi",
+    "shi",
+    "xiang",
+    "dong",
+    "liang",
+    "po",
+    "xiang",
+    "kao",
+    "de",
+    "sheng",
+    "dong",
+    "lu",
+    "fu",
+    "jin"
+   ],
+   "g2pw": [
+    "bei",
+    "gao",
+    "ren",
+    "zhong",
+    "mou",
+    "zhi",
+    "hang",
+    "zhou",
+    "shi",
+    "gong",
+    "shu",
+    "qu",
+    "mi",
+    "shi",
+    "xiang",
+    "dong",
+    "liang",
+    "bo",
+    "xiang",
+    "kao",
+    "de",
+    "sheng",
+    "dong",
+    "lu",
+    "fu",
+    "jin"
+   ],
+   "diffs": [
+    {
+     "index": 17,
+     "char": "泊",
+     "original": "po",
+     "g2pw": "bo"
+    }
+   ]
+  },
+  {
+   "case_id": "4117",
+   "domain": "novel-webnovel",
+   "sentence": "所有人就忙着装车打包",
+   "context": "————— 再好的宴席也就散的时候，第二天日头还没出地平线，",
+   "original": [
+    "suo",
+    "you",
+    "ren",
+    "jiu",
+    "mang",
+    "zhuo",
+    "zhuang",
+    "che",
+    "da",
+    "bao"
+   ],
+   "g2pw": [
+    "suo",
+    "you",
+    "ren",
+    "jiu",
+    "mang",
+    "zhe",
+    "zhuang",
+    "che",
+    "da",
+    "bao"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "着",
+     "original": "zhuo",
+     "g2pw": "zhe"
+    }
+   ]
+  },
+  {
+   "case_id": "4118",
+   "domain": "novel-webnovel",
+   "sentence": "我撇嘴看着二哥一副活宝模样",
+   "context": "宝贝咱家小妹的人！咱们这些做哥哥地都拍马不及呢！” “……”",
+   "original": [
+    "wo",
+    "pie",
+    "zui",
+    "kan",
+    "zhe",
+    "er",
+    "ge",
+    "yi",
+    "fu",
+    "huo",
+    "bao",
+    "mu",
+    "yang"
+   ],
+   "g2pw": [
+    "wo",
+    "pie",
+    "zui",
+    "kan",
+    "zhe",
+    "er",
+    "ge",
+    "yi",
+    "fu",
+    "huo",
+    "bao",
+    "mo",
+    "yang"
+   ],
+   "diffs": [
+    {
+     "index": 11,
+     "char": "模",
+     "original": "mu",
+     "g2pw": "mo"
+    }
+   ]
+  },
+  {
+   "case_id": "4120",
+   "domain": "novel-webnovel",
+   "sentence": "才慢悠悠地说我的身子并没有问题",
+   "context": "把起脉来。 那老大夫在来回摸了一百零一次自己那稀松地胡须后，",
+   "original": [
+    "cai",
+    "man",
+    "you",
+    "you",
+    "di",
+    "shuo",
+    "wo",
+    "de",
+    "shen",
+    "zi",
+    "bing",
+    "mei",
+    "you",
+    "wen",
+    "ti"
+   ],
+   "g2pw": [
+    "cai",
+    "man",
+    "you",
+    "you",
+    "de",
+    "shuo",
+    "wo",
+    "de",
+    "shen",
+    "zi",
+    "bing",
+    "mei",
+    "you",
+    "wen",
+    "ti"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "4125",
+   "domain": "novel-webnovel",
+   "sentence": "同时还在海边的一艘快艇中响起",
+   "context": "一个爽朗的男声不光在歌利亚山脉间的一顶小帐篷内响起，",
+   "original": [
+    "tong",
+    "shi",
+    "hai",
+    "zai",
+    "hai",
+    "bian",
+    "de",
+    "yi",
+    "sou",
+    "kuai",
+    "ting",
+    "zhong",
+    "xiang",
+    "qi"
+   ],
+   "g2pw": [
+    "tong",
+    "shi",
+    "hai",
+    "zai",
+    "hai",
+    "bian",
+    "de",
+    "yi",
+    "sao",
+    "kuai",
+    "ting",
+    "zhong",
+    "xiang",
+    "qi"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "艘",
+     "original": "sou",
+     "g2pw": "sao"
+    }
+   ]
+  },
+  {
+   "case_id": "4151",
+   "domain": "novel-webnovel",
+   "sentence": "许多密集型用户都会将信息流转向这里",
+   "context": "新用户，吵吵嚷嚷要求进入。几个星期内另一层面中必定天下打乱，",
+   "original": [
+    "xu",
+    "duo",
+    "mi",
+    "ji",
+    "xing",
+    "yong",
+    "hu",
+    "du",
+    "hui",
+    "jiang",
+    "xin",
+    "xi",
+    "liu",
+    "zhuan",
+    "xiang",
+    "zhe",
+    "li"
+   ],
+   "g2pw": [
+    "xu",
+    "duo",
+    "mi",
+    "ji",
+    "xing",
+    "yong",
+    "hu",
+    "dou",
+    "hui",
+    "jiang",
+    "xin",
+    "xi",
+    "liu",
+    "zhuan",
+    "xiang",
+    "zhe",
+    "li"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "都",
+     "original": "du",
+     "g2pw": "dou"
+    }
+   ]
+  },
+  {
+   "case_id": "4156",
+   "domain": "novel-webnovel",
+   "sentence": "谁家的炊烟将熄",
+   "context": "愿为你而生；但如果她有事，我愿为她而死。”盛小指没有说什么。",
+   "original": [
+    "shui",
+    "jia",
+    "de",
+    "chui",
+    "yan",
+    "jiang",
+    "xi"
+   ],
+   "g2pw": [
+    "shei",
+    "jia",
+    "de",
+    "chui",
+    "yan",
+    "jiang",
+    "xi"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "4161",
+   "domain": "novel-webnovel",
+   "sentence": "听者悄悄地你看看我",
+   "context": "何分类？“我也在问我自己是属于哪一类。” 蕈菇沉默了一会儿，",
+   "original": [
+    "ting",
+    "zhe",
+    "qiao",
+    "qiao",
+    "di",
+    "ni",
+    "kan",
+    "kan",
+    "wo"
+   ],
+   "g2pw": [
+    "ting",
+    "zhe",
+    "qiao",
+    "qiao",
+    "de",
+    "ni",
+    "kan",
+    "kan",
+    "wo"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "4164",
+   "domain": "novel-webnovel",
+   "sentence": "缓缓地调转了头",
+   "context": "十五度，减速前进。”大副发出命令。 潜艇在海湾里轻轻地滑行，",
+   "original": [
+    "huan",
+    "huan",
+    "di",
+    "diao",
+    "zhuan",
+    "le",
+    "tou"
+   ],
+   "g2pw": [
+    "huan",
+    "huan",
+    "de",
+    "tiao",
+    "zhuan",
+    "le",
+    "tou"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    },
+    {
+     "index": 3,
+     "char": "调",
+     "original": "diao",
+     "g2pw": "tiao"
+    }
+   ]
+  },
+  {
+   "case_id": "4173",
+   "domain": "novel-webnovel",
+   "sentence": "而史基渥好像也避著格得",
+   "context": "做梦，史基渥竟然进入他的梦中。那之後，格得尽可能躲避史基渥，",
+   "original": [
+    "er",
+    "shi",
+    "ji",
+    "wo",
+    "hao",
+    "xiang",
+    "ye",
+    "bi",
+    "zhu",
+    "ge",
+    "de"
+   ],
+   "g2pw": [
+    "er",
+    "shi",
+    "ji",
+    "wo",
+    "hao",
+    "xiang",
+    "ye",
+    "bi",
+    "zhe",
+    "ge",
+    "de"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "著",
+     "original": "zhu",
+     "g2pw": "zhe"
+    }
+   ]
+  },
+  {
+   "case_id": "4176",
+   "domain": "novel-webnovel",
+   "sentence": "托勒向他走近一步",
+   "context": "… …浪费……是多么可耻，嗯？” “浪费什么？你在说什么？”",
+   "original": [
+    "tuo",
+    "lei",
+    "xiang",
+    "ta",
+    "zou",
+    "jin",
+    "yi",
+    "bu"
+   ],
+   "g2pw": [
+    "tuo",
+    "le",
+    "xiang",
+    "ta",
+    "zou",
+    "jin",
+    "yi",
+    "bu"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "勒",
+     "original": "lei",
+     "g2pw": "le"
+    }
+   ]
+  },
+  {
+   "case_id": "4179",
+   "domain": "web-cwt2",
+   "sentence": "后点跟上的柏佳骏",
+   "context": "�S定右路接直传下底传中,中路的阿内尔卡飞铲只碰到一点皮球,",
+   "original": [
+    "hou",
+    "dian",
+    "gen",
+    "shang",
+    "de",
+    "bai",
+    "jia",
+    "jun"
+   ],
+   "g2pw": [
+    "hou",
+    "dian",
+    "gen",
+    "shang",
+    "de",
+    "bo",
+    "jia",
+    "jun"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "柏",
+     "original": "bai",
+     "g2pw": "bo"
+    }
+   ]
+  },
+  {
+   "case_id": "4189",
+   "domain": "web-cwt2",
+   "sentence": "身为一个混血儿是怎样一番体验",
+   "context": "",
+   "original": [
+    "shen",
+    "wei",
+    "yi",
+    "ge",
+    "hun",
+    "xue",
+    "er",
+    "shi",
+    "zen",
+    "yang",
+    "yi",
+    "fan",
+    "ti",
+    "yan"
+   ],
+   "g2pw": [
+    "shen",
+    "wei",
+    "yi",
+    "ge",
+    "hun",
+    "xie",
+    "er",
+    "shi",
+    "zen",
+    "yang",
+    "yi",
+    "fan",
+    "ti",
+    "yan"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "4199",
+   "domain": "web-cwt2",
+   "sentence": "中国洪涝灾害很严重",
+   "context": "办主任、水利部副部长鄂竟平在此间介绍的.他说,今年入汛以来,",
+   "original": [
+    "zhong",
+    "guo",
+    "hong",
+    "lao",
+    "zai",
+    "hai",
+    "hen",
+    "yan",
+    "zhong"
+   ],
+   "g2pw": [
+    "zhong",
+    "guo",
+    "hong",
+    "liao",
+    "zai",
+    "hai",
+    "hen",
+    "yan",
+    "zhong"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "涝",
+     "original": "lao",
+     "g2pw": "liao"
+    }
+   ]
+  },
+  {
+   "case_id": "4208",
+   "domain": "web-cwt2",
+   "sentence": "栅格尺寸可调",
+   "context": "具有破碎比大,进料粒度大等特点,可容纳尺寸在一米以上的物料,",
+   "original": [
+    "zha",
+    "ge",
+    "chi",
+    "cun",
+    "ke",
+    "diao"
+   ],
+   "g2pw": [
+    "zha",
+    "ge",
+    "chi",
+    "cun",
+    "ke",
+    "tiao"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "调",
+     "original": "diao",
+     "g2pw": "tiao"
+    }
+   ]
+  },
+  {
+   "case_id": "4226",
+   "domain": "web-cwt2",
+   "sentence": "深圳市光明区公共文化艺术和体育中心承办",
+   "context": "传部、深圳读书月组委会、深圳市光明区文化广电旅游体育局主办,",
+   "original": [
+    "shen",
+    "zhen",
+    "shi",
+    "guang",
+    "ming",
+    "qu",
+    "gong",
+    "gong",
+    "wen",
+    "hua",
+    "yi",
+    "shu",
+    "he",
+    "ti",
+    "yu",
+    "zhong",
+    "xin",
+    "cheng",
+    "ban"
+   ],
+   "g2pw": [
+    "shen",
+    "zun",
+    "shi",
+    "guang",
+    "ming",
+    "qu",
+    "gong",
+    "gong",
+    "wen",
+    "hua",
+    "yi",
+    "shu",
+    "he",
+    "ti",
+    "yu",
+    "zhong",
+    "xin",
+    "cheng",
+    "ban"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "圳",
+     "original": "zhen",
+     "g2pw": "zun"
+    }
+   ]
+  },
+  {
+   "case_id": "4234",
+   "domain": "web-cwt2",
+   "sentence": "使人体迅速从肝脏将大量葡萄糖以及从肺脏将大量氧气供给至全身血液中",
+   "context": "然后启动一系列对抗压力的荷尔蒙作用机制,如肾上腺素分泌激增,",
+   "original": [
+    "shi",
+    "ren",
+    "ti",
+    "xun",
+    "su",
+    "cong",
+    "gan",
+    "zang",
+    "jiang",
+    "da",
+    "liang",
+    "pu",
+    "tao",
+    "tang",
+    "yi",
+    "ji",
+    "cong",
+    "fei",
+    "zang",
+    "jiang",
+    "da",
+    "liang",
+    "yang",
+    "qi",
+    "gong",
+    "ji",
+    "zhi",
+    "quan",
+    "shen",
+    "xue",
+    "ye",
+    "zhong"
+   ],
+   "g2pw": [
+    "shi",
+    "ren",
+    "ti",
+    "xun",
+    "su",
+    "cong",
+    "gan",
+    "zang",
+    "jiang",
+    "da",
+    "liang",
+    "pu",
+    "tao",
+    "tang",
+    "yi",
+    "ji",
+    "cong",
+    "fei",
+    "zang",
+    "jiang",
+    "da",
+    "liang",
+    "yang",
+    "qi",
+    "gong",
+    "ji",
+    "zhi",
+    "quan",
+    "shen",
+    "xie",
+    "ye",
+    "zhong"
+   ],
+   "diffs": [
+    {
+     "index": 29,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "4244",
+   "domain": "web-fineweb",
+   "sentence": "设置了炮台和了望塔",
+   "context": "南8千米。这里地势险要，风景秀丽，早在15世纪已建起了宫殿，",
+   "original": [
+    "she",
+    "zhi",
+    "le",
+    "pao",
+    "tai",
+    "hu",
+    "le",
+    "wang",
+    "ta"
+   ],
+   "g2pw": [
+    "she",
+    "zhi",
+    "le",
+    "pao",
+    "tai",
+    "he",
+    "le",
+    "wang",
+    "ta"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "和",
+     "original": "hu",
+     "g2pw": "he"
+    }
+   ]
+  },
+  {
+   "case_id": "4254",
+   "domain": "web-fineweb",
+   "sentence": "叶去除蛋白质的水浸液",
+   "context": "于肝炎,肝胆病,消化系统威尼斯人娱乐,肾脏病及过敏症;此外,",
+   "original": [
+    "ye",
+    "qu",
+    "chu",
+    "dan",
+    "bai",
+    "zhi",
+    "di",
+    "shui",
+    "jin",
+    "ye"
+   ],
+   "g2pw": [
+    "ye",
+    "qu",
+    "chu",
+    "dan",
+    "bai",
+    "zhi",
+    "de",
+    "shui",
+    "jin",
+    "ye"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "的",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "4272",
+   "domain": "web-fineweb",
+   "sentence": "相当于苏祗婆乐调里的变征声的应声的大吕音的清宫音",
+   "context": "高四』为变宫音,『下一』为宫音.而双角调多了一个『高一』音,",
+   "original": [
+    "xiang",
+    "dang",
+    "yu",
+    "su",
+    "zhi",
+    "po",
+    "le",
+    "diao",
+    "li",
+    "de",
+    "bian",
+    "zheng",
+    "sheng",
+    "de",
+    "ying",
+    "sheng",
+    "de",
+    "da",
+    "lv",
+    "yin",
+    "de",
+    "qing",
+    "gong",
+    "yin"
+   ],
+   "g2pw": [
+    "xiang",
+    "dang",
+    "yu",
+    "su",
+    "zhi",
+    "po",
+    "yue",
+    "diao",
+    "li",
+    "de",
+    "bian",
+    "zhi",
+    "sheng",
+    "de",
+    "ying",
+    "sheng",
+    "de",
+    "da",
+    "lv",
+    "yin",
+    "de",
+    "qing",
+    "gong",
+    "yin"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "乐",
+     "original": "le",
+     "g2pw": "yue"
+    },
+    {
+     "index": 11,
+     "char": "征",
+     "original": "zheng",
+     "g2pw": "zhi"
+    }
+   ]
+  },
+  {
+   "case_id": "4283",
+   "domain": "web-fineweb",
+   "sentence": "既点明了季节",
+   "context": "18,试体味\"沙场秋点兵\"一句中\"秋\"字的表达效果. 18,",
+   "original": [
+    "ji",
+    "dian",
+    "ming",
+    "liao",
+    "ji",
+    "jie"
+   ],
+   "g2pw": [
+    "ji",
+    "dian",
+    "ming",
+    "le",
+    "ji",
+    "jie"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "了",
+     "original": "liao",
+     "g2pw": "le"
+    }
+   ]
+  },
+  {
+   "case_id": "4286",
+   "domain": "web-fineweb",
+   "sentence": "真实地展现了一个鲜活可爱的雷锋",
+   "context": "写下的文字,包括日记,诗歌,小说,讲话,书信,散文等,全面,",
+   "original": [
+    "zhen",
+    "shi",
+    "di",
+    "zhan",
+    "xian",
+    "le",
+    "yi",
+    "ge",
+    "xian",
+    "huo",
+    "ke",
+    "ai",
+    "de",
+    "lei",
+    "feng"
+   ],
+   "g2pw": [
+    "zhen",
+    "shi",
+    "de",
+    "zhan",
+    "xian",
+    "le",
+    "yi",
+    "ge",
+    "xian",
+    "huo",
+    "ke",
+    "ai",
+    "de",
+    "lei",
+    "feng"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "4299",
+   "domain": "web-fineweb",
+   "sentence": "最终达到腐熟稳定",
+   "context": "入微生物细胞中，参与新陈代谢，从而实现固体废物向腐殖质转化，",
+   "original": [
+    "zui",
+    "zhong",
+    "da",
+    "dao",
+    "fu",
+    "shu",
+    "wen",
+    "ding"
+   ],
+   "g2pw": [
+    "zui",
+    "zhong",
+    "da",
+    "dao",
+    "fu",
+    "shou",
+    "wen",
+    "ding"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "熟",
+     "original": "shu",
+     "g2pw": "shou"
+    }
+   ]
+  },
+  {
+   "case_id": "4314",
+   "domain": "ime-cscd",
+   "sentence": "然而在历经了无数次情非得已后",
+   "context": "",
+   "original": [
+    "ran",
+    "er",
+    "zai",
+    "li",
+    "jing",
+    "liao",
+    "wu",
+    "shu",
+    "ci",
+    "qing",
+    "fei",
+    "de",
+    "yi",
+    "hou"
+   ],
+   "g2pw": [
+    "ran",
+    "er",
+    "zai",
+    "li",
+    "jing",
+    "le",
+    "wu",
+    "shu",
+    "ci",
+    "qing",
+    "fei",
+    "de",
+    "yi",
+    "hou"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "了",
+     "original": "liao",
+     "g2pw": "le"
+    }
+   ]
+  },
+  {
+   "case_id": "4317",
+   "domain": "ime-cscd",
+   "sentence": "将法定存款准备金比率降至正常水平的条件逐渐成熟",
+   "context": "社科院金融所货币理论与货币政策研究室主任彭兴韵认为，",
+   "original": [
+    "jiang",
+    "fa",
+    "ding",
+    "cun",
+    "kuan",
+    "zhun",
+    "bei",
+    "jin",
+    "bi",
+    "lv",
+    "jiang",
+    "zhi",
+    "zheng",
+    "chang",
+    "shui",
+    "ping",
+    "de",
+    "tiao",
+    "jian",
+    "zhu",
+    "jian",
+    "cheng",
+    "shu"
+   ],
+   "g2pw": [
+    "jiang",
+    "fa",
+    "ding",
+    "cun",
+    "kuan",
+    "zhun",
+    "bei",
+    "jin",
+    "bi",
+    "lv",
+    "jiang",
+    "zhi",
+    "zheng",
+    "chang",
+    "shui",
+    "ping",
+    "de",
+    "tiao",
+    "jian",
+    "zhu",
+    "jian",
+    "cheng",
+    "shou"
+   ],
+   "diffs": [
+    {
+     "index": 22,
+     "char": "熟",
+     "original": "shu",
+     "g2pw": "shou"
+    }
+   ]
+  },
+  {
+   "case_id": "4327",
+   "domain": "ime-cscd",
+   "sentence": "不过确实是一篇另辟蹊径的好文",
+   "context": "大易用性原则”，也可以说得上是“教你如何捅UI”似乎很奇葩，",
+   "original": [
+    "bu",
+    "guo",
+    "que",
+    "shi",
+    "shi",
+    "yi",
+    "pian",
+    "ling",
+    "pi",
+    "xi",
+    "jing",
+    "de",
+    "hao",
+    "wen"
+   ],
+   "g2pw": [
+    "bu",
+    "guo",
+    "que",
+    "shi",
+    "shi",
+    "yi",
+    "pian",
+    "ling",
+    "bi",
+    "xi",
+    "jing",
+    "de",
+    "hao",
+    "wen"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "辟",
+     "original": "pi",
+     "g2pw": "bi"
+    }
+   ]
+  },
+  {
+   "case_id": "4341",
+   "domain": "ime-cscd",
+   "sentence": "仇和与赵丽丽的关系",
+   "context": "记仇和出事，有关仇和与赵丽丽的几个关键词迅速成了网络热词：“",
+   "original": [
+    "chou",
+    "he",
+    "yu",
+    "zhao",
+    "li",
+    "li",
+    "de",
+    "guan",
+    "xi"
+   ],
+   "g2pw": [
+    "qiu",
+    "he",
+    "yu",
+    "zhao",
+    "li",
+    "li",
+    "de",
+    "guan",
+    "xi"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "仇",
+     "original": "chou",
+     "g2pw": "qiu"
+    }
+   ]
+  },
+  {
+   "case_id": "4349",
+   "domain": "ime-cscd",
+   "sentence": "发展中国家如中国的薪资长幅较大",
+   "context": "薪幅度大，超过40%的受访者最近一次加薪幅度为5%-10%；",
+   "original": [
+    "fa",
+    "zhan",
+    "zhong",
+    "guo",
+    "jia",
+    "ru",
+    "zhong",
+    "guo",
+    "de",
+    "xin",
+    "zi",
+    "zhang",
+    "fu",
+    "jiao",
+    "da"
+   ],
+   "g2pw": [
+    "fa",
+    "zhan",
+    "zhong",
+    "guo",
+    "jia",
+    "ru",
+    "zhong",
+    "guo",
+    "de",
+    "xin",
+    "zi",
+    "chang",
+    "fu",
+    "jiao",
+    "da"
+   ],
+   "diffs": [
+    {
+     "index": 11,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "4351",
+   "domain": "ime-cscd",
+   "sentence": "二奶曝光浙江绍兴官员不雅视频",
+   "context": "浙江大唐国际绍兴江滨热电有限责任公司正式回应网上的“",
+   "original": [
+    "er",
+    "nai",
+    "bao",
+    "guang",
+    "zhe",
+    "jiang",
+    "shao",
+    "xing",
+    "guan",
+    "yuan",
+    "bu",
+    "ya",
+    "shi",
+    "pin"
+   ],
+   "g2pw": [
+    "er",
+    "nai",
+    "pu",
+    "guang",
+    "zhe",
+    "jiang",
+    "shao",
+    "xing",
+    "guan",
+    "yuan",
+    "bu",
+    "ya",
+    "shi",
+    "pin"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "曝",
+     "original": "bao",
+     "g2pw": "pu"
+    }
+   ]
+  },
+  {
+   "case_id": "4358",
+   "domain": "ime-cscd",
+   "sentence": "招行济南分行证实",
+   "context": "公布2013年校园招聘济南分行面试名单标注考生“背景”一事，",
+   "original": [
+    "zhao",
+    "hang",
+    "ji",
+    "nan",
+    "fen",
+    "hang",
+    "zheng",
+    "shi"
+   ],
+   "g2pw": [
+    "zhao",
+    "xing",
+    "ji",
+    "nan",
+    "fen",
+    "xing",
+    "zheng",
+    "shi"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "行",
+     "original": "hang",
+     "g2pw": "xing"
+    },
+    {
+     "index": 5,
+     "char": "行",
+     "original": "hang",
+     "g2pw": "xing"
+    }
+   ]
+  },
+  {
+   "case_id": "4410",
+   "domain": "csc-lemon-car",
+   "sentence": "老兄还是把欠款还了",
+   "context": "哈哈哈,",
+   "original": [
+    "lao",
+    "xiong",
+    "hai",
+    "shi",
+    "ba",
+    "qian",
+    "kuan",
+    "hai",
+    "le"
+   ],
+   "g2pw": [
+    "lao",
+    "xiong",
+    "hai",
+    "shi",
+    "ba",
+    "qian",
+    "kuan",
+    "huan",
+    "le"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "还",
+     "original": "hai",
+     "g2pw": "huan"
+    }
+   ]
+  },
+  {
+   "case_id": "4424",
+   "domain": "csc-lemon-car",
+   "sentence": "跨界车型就是其中最引人注目的一个",
+   "context": "因此,市场里面也诞生出不少有个性的车型,",
+   "original": [
+    "kua",
+    "jie",
+    "che",
+    "xing",
+    "jiu",
+    "shi",
+    "qi",
+    "zhong",
+    "zui",
+    "yin",
+    "ren",
+    "zhu",
+    "mu",
+    "di",
+    "yi",
+    "ge"
+   ],
+   "g2pw": [
+    "kua",
+    "jie",
+    "che",
+    "xing",
+    "jiu",
+    "shi",
+    "qi",
+    "zhong",
+    "zui",
+    "yin",
+    "ren",
+    "zhu",
+    "mu",
+    "de",
+    "yi",
+    "ge"
+   ],
+   "diffs": [
+    {
+     "index": 13,
+     "char": "的",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "4463",
+   "domain": "csc-lemon-cot",
+   "sentence": "甲方由乙方聘任为研究所的主任",
+   "context": "2.",
+   "original": [
+    "jia",
+    "fang",
+    "you",
+    "yi",
+    "fang",
+    "pin",
+    "ren",
+    "wei",
+    "yan",
+    "jiu",
+    "suo",
+    "de",
+    "zhu",
+    "ren"
+   ],
+   "g2pw": [
+    "jia",
+    "fang",
+    "you",
+    "yi",
+    "fang",
+    "ping",
+    "ren",
+    "wei",
+    "yan",
+    "jiu",
+    "suo",
+    "de",
+    "zhu",
+    "ren"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "聘",
+     "original": "pin",
+     "g2pw": "ping"
+    }
+   ]
+  },
+  {
+   "case_id": "4550",
+   "domain": "csc-lemon-enc",
+   "sentence": "左右壳对称",
+   "context": "前端的小月面较后端的盾面清楚,",
+   "original": [
+    "zuo",
+    "you",
+    "ke",
+    "dui",
+    "chen"
+   ],
+   "g2pw": [
+    "zuo",
+    "you",
+    "ke",
+    "dui",
+    "cheng"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "称",
+     "original": "chen",
+     "g2pw": "cheng"
+    }
+   ]
+  },
+  {
+   "case_id": "4553",
+   "domain": "csc-lemon-enc",
+   "sentence": "安心地做事",
+   "context": "由于先天不足,毕业后落溷子一所农村中学,自己却心满意足,",
+   "original": [
+    "an",
+    "xin",
+    "di",
+    "zuo",
+    "shi"
+   ],
+   "g2pw": [
+    "an",
+    "xin",
+    "de",
+    "zuo",
+    "shi"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "4557",
+   "domain": "csc-lemon-gam",
+   "sentence": "阿骨激动地叫了我们一声",
+   "context": "",
+   "original": [
+    "a",
+    "gu",
+    "ji",
+    "dong",
+    "di",
+    "jiao",
+    "le",
+    "wo",
+    "men",
+    "yi",
+    "sheng"
+   ],
+   "g2pw": [
+    "a",
+    "gu",
+    "ji",
+    "dong",
+    "de",
+    "jiao",
+    "le",
+    "wo",
+    "men",
+    "yi",
+    "sheng"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "4564",
+   "domain": "csc-lemon-gam",
+   "sentence": "我们一路走至古校场入口",
+   "context": "",
+   "original": [
+    "wo",
+    "men",
+    "yi",
+    "lu",
+    "zou",
+    "zhi",
+    "gu",
+    "jiao",
+    "chang",
+    "ru",
+    "kou"
+   ],
+   "g2pw": [
+    "wo",
+    "men",
+    "yi",
+    "lu",
+    "zou",
+    "zhi",
+    "gu",
+    "xiao",
+    "chang",
+    "ru",
+    "kou"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "校",
+     "original": "jiao",
+     "g2pw": "xiao"
+    }
+   ]
+  },
+  {
+   "case_id": "4570",
+   "domain": "csc-lemon-gam",
+   "sentence": "耶律炎听后长吁了一口气",
+   "context": "",
+   "original": [
+    "ye",
+    "lv",
+    "yan",
+    "ting",
+    "hou",
+    "zhang",
+    "xu",
+    "le",
+    "yi",
+    "kou",
+    "qi"
+   ],
+   "g2pw": [
+    "ye",
+    "lv",
+    "yan",
+    "ting",
+    "hou",
+    "chang",
+    "yu",
+    "le",
+    "yi",
+    "kou",
+    "qi"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    },
+    {
+     "index": 6,
+     "char": "吁",
+     "original": "xu",
+     "g2pw": "yu"
+    }
+   ]
+  },
+  {
+   "case_id": "4590",
+   "domain": "csc-lemon-gam",
+   "sentence": "谁知道刚找到郡主",
+   "context": "[v]方才也是一时情急,都怪我起晚了。",
+   "original": [
+    "shui",
+    "zhi",
+    "dao",
+    "gang",
+    "zhao",
+    "dao",
+    "jun",
+    "zhu"
+   ],
+   "g2pw": [
+    "shei",
+    "zhi",
+    "dao",
+    "gang",
+    "zhao",
+    "dao",
+    "jun",
+    "zhu"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "4601",
+   "domain": "csc-lemon-gam",
+   "sentence": "上意却有意无意时时提携宣师兄",
+   "context": "大公主居嫡居长,又有战功,",
+   "original": [
+    "shang",
+    "yi",
+    "que",
+    "you",
+    "yi",
+    "wu",
+    "yi",
+    "shi",
+    "shi",
+    "ti",
+    "xie",
+    "xuan",
+    "shi",
+    "xiong"
+   ],
+   "g2pw": [
+    "shang",
+    "yi",
+    "que",
+    "you",
+    "yi",
+    "wu",
+    "yi",
+    "shi",
+    "shi",
+    "ti",
+    "xi",
+    "xuan",
+    "shi",
+    "xiong"
+   ],
+   "diffs": [
+    {
+     "index": 10,
+     "char": "携",
+     "original": "xie",
+     "g2pw": "xi"
+    }
+   ]
+  },
+  {
+   "case_id": "4611",
+   "domain": "csc-lemon-gam",
+   "sentence": "言千晓还热情地对着她的背影大力挥手",
+   "context": "姐点了点头,转身带着身后方才我并未注意到的几个家仆出了书局。",
+   "original": [
+    "yan",
+    "qian",
+    "xiao",
+    "hai",
+    "re",
+    "qing",
+    "di",
+    "dui",
+    "zhe",
+    "ta",
+    "de",
+    "bei",
+    "ying",
+    "da",
+    "li",
+    "hui",
+    "shou"
+   ],
+   "g2pw": [
+    "yan",
+    "qian",
+    "xiao",
+    "hai",
+    "re",
+    "qing",
+    "de",
+    "dui",
+    "zhe",
+    "ta",
+    "de",
+    "bei",
+    "ying",
+    "da",
+    "li",
+    "hui",
+    "shou"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "4627",
+   "domain": "csc-lemon-mec",
+   "sentence": "目前暂无明显证据证明新冠疫苗成分与虾皮成分之间存在禁忌",
+   "context": "",
+   "original": [
+    "mu",
+    "qian",
+    "zan",
+    "wu",
+    "ming",
+    "xian",
+    "zheng",
+    "ju",
+    "zheng",
+    "ming",
+    "xin",
+    "guan",
+    "yi",
+    "miao",
+    "cheng",
+    "fen",
+    "yu",
+    "xia",
+    "pi",
+    "cheng",
+    "fen",
+    "zhi",
+    "jian",
+    "cun",
+    "zai",
+    "jin",
+    "ji"
+   ],
+   "g2pw": [
+    "mu",
+    "qian",
+    "zhan",
+    "wu",
+    "ming",
+    "xian",
+    "zheng",
+    "ju",
+    "zheng",
+    "ming",
+    "xin",
+    "guan",
+    "yi",
+    "miao",
+    "cheng",
+    "fen",
+    "yu",
+    "xia",
+    "pi",
+    "cheng",
+    "fen",
+    "zhi",
+    "jian",
+    "cun",
+    "zai",
+    "jin",
+    "ji"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "暂",
+     "original": "zan",
+     "g2pw": "zhan"
+    }
+   ]
+  },
+  {
+   "case_id": "4640",
+   "domain": "csc-lemon-mec",
+   "sentence": "病情进展可涉及全身多处皮肤粘膜",
+   "context": "",
+   "original": [
+    "bing",
+    "qing",
+    "jin",
+    "zhan",
+    "ke",
+    "she",
+    "ji",
+    "quan",
+    "shen",
+    "duo",
+    "chu",
+    "pi",
+    "fu",
+    "zhan",
+    "mo"
+   ],
+   "g2pw": [
+    "bing",
+    "qing",
+    "jin",
+    "zhan",
+    "ke",
+    "she",
+    "ji",
+    "quan",
+    "shen",
+    "duo",
+    "chu",
+    "pi",
+    "fu",
+    "nian",
+    "mo"
+   ],
+   "diffs": [
+    {
+     "index": 13,
+     "char": "粘",
+     "original": "zhan",
+     "g2pw": "nian"
+    }
+   ]
+  },
+  {
+   "case_id": "4642",
+   "domain": "csc-lemon-mec",
+   "sentence": "包皮还可以在后天发育中继续长长",
+   "context": "如果是小孩子做手术时切短了,",
+   "original": [
+    "bao",
+    "pi",
+    "hai",
+    "ke",
+    "yi",
+    "zai",
+    "hou",
+    "tian",
+    "fa",
+    "yu",
+    "zhong",
+    "ji",
+    "xu",
+    "chang",
+    "chang"
+   ],
+   "g2pw": [
+    "bao",
+    "pi",
+    "hai",
+    "ke",
+    "yi",
+    "zai",
+    "hou",
+    "tian",
+    "fa",
+    "yu",
+    "zhong",
+    "ji",
+    "xu",
+    "zhang",
+    "zhang"
+   ],
+   "diffs": [
+    {
+     "index": 13,
+     "char": "长",
+     "original": "chang",
+     "g2pw": "zhang"
+    },
+    {
+     "index": 14,
+     "char": "长",
+     "original": "chang",
+     "g2pw": "zhang"
+    }
+   ]
+  },
+  {
+   "case_id": "4643",
+   "domain": "csc-lemon-mec",
+   "sentence": "用药前可先进行痰液或脓液的细菌培养和药敏试验",
+   "context": "",
+   "original": [
+    "yong",
+    "yao",
+    "qian",
+    "ke",
+    "xian",
+    "jin",
+    "xing",
+    "tan",
+    "ye",
+    "huo",
+    "nong",
+    "ye",
+    "de",
+    "xi",
+    "jun",
+    "pei",
+    "yang",
+    "huo",
+    "yao",
+    "min",
+    "shi",
+    "yan"
+   ],
+   "g2pw": [
+    "yong",
+    "yao",
+    "qian",
+    "ke",
+    "xian",
+    "jin",
+    "xing",
+    "tan",
+    "ye",
+    "huo",
+    "nong",
+    "ye",
+    "de",
+    "xi",
+    "jun",
+    "pei",
+    "yang",
+    "he",
+    "yao",
+    "min",
+    "shi",
+    "yan"
+   ],
+   "diffs": [
+    {
+     "index": 17,
+     "char": "和",
+     "original": "huo",
+     "g2pw": "he"
+    }
+   ]
+  },
+  {
+   "case_id": "4646",
+   "domain": "csc-lemon-mec",
+   "sentence": "减少患高血压或者糖尿病的机会",
+   "context": "把腰围控制在85厘米或者80厘米以下,",
+   "original": [
+    "jian",
+    "shao",
+    "huan",
+    "gao",
+    "xue",
+    "ya",
+    "huo",
+    "zhe",
+    "tang",
+    "niao",
+    "bing",
+    "de",
+    "ji",
+    "hui"
+   ],
+   "g2pw": [
+    "jian",
+    "shao",
+    "huan",
+    "gao",
+    "xie",
+    "ya",
+    "huo",
+    "zhe",
+    "tang",
+    "niao",
+    "bing",
+    "de",
+    "ji",
+    "hui"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "4661",
+   "domain": "csc-lemon-mec",
+   "sentence": "日常应时长清洗包皮阴茎头处",
+   "context": "若是由于局部污垢或外界刺激引发的瘙痒,",
+   "original": [
+    "ri",
+    "chang",
+    "ying",
+    "shi",
+    "zhang",
+    "qing",
+    "xi",
+    "bao",
+    "pi",
+    "yin",
+    "jing",
+    "tou",
+    "chu"
+   ],
+   "g2pw": [
+    "ri",
+    "chang",
+    "ying",
+    "shi",
+    "chang",
+    "qing",
+    "xi",
+    "bao",
+    "pi",
+    "yin",
+    "jing",
+    "tou",
+    "chu"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "4666",
+   "domain": "csc-lemon-mec",
+   "sentence": "部分患者如果动作不到位或者运动时间长可导致肛门周围的肌肉群僵硬",
+   "context": "需要注意的是,",
+   "original": [
+    "bu",
+    "fen",
+    "huan",
+    "zhe",
+    "ru",
+    "guo",
+    "dong",
+    "zuo",
+    "bu",
+    "dao",
+    "wei",
+    "huo",
+    "zhe",
+    "yun",
+    "dong",
+    "shi",
+    "jian",
+    "zhang",
+    "ke",
+    "dao",
+    "zhi",
+    "gang",
+    "men",
+    "zhou",
+    "wei",
+    "de",
+    "ji",
+    "rou",
+    "qun",
+    "jiang",
+    "ying"
+   ],
+   "g2pw": [
+    "bu",
+    "fen",
+    "huan",
+    "zhe",
+    "ru",
+    "guo",
+    "dong",
+    "zuo",
+    "bu",
+    "dao",
+    "wei",
+    "huo",
+    "zhe",
+    "yun",
+    "dong",
+    "shi",
+    "jian",
+    "chang",
+    "ke",
+    "dao",
+    "zhi",
+    "gang",
+    "men",
+    "zhou",
+    "wei",
+    "de",
+    "ji",
+    "rou",
+    "qun",
+    "jiang",
+    "ying"
+   ],
+   "diffs": [
+    {
+     "index": 17,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "4679",
+   "domain": "csc-lemon-new",
+   "sentence": "血衣侯被杀死",
+   "context": "天行九歌终极大决战黑白玄翦被击退,",
+   "original": [
+    "xue",
+    "yi",
+    "hou",
+    "bei",
+    "sha",
+    "si"
+   ],
+   "g2pw": [
+    "xie",
+    "yi",
+    "hou",
+    "bei",
+    "sha",
+    "si"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "4680",
+   "domain": "csc-lemon-new",
+   "sentence": "狙击手射击巴勒斯坦人视频曝光",
+   "context": "",
+   "original": [
+    "ju",
+    "ji",
+    "shou",
+    "she",
+    "ji",
+    "ba",
+    "le",
+    "si",
+    "tan",
+    "ren",
+    "shi",
+    "pin",
+    "bao",
+    "guang"
+   ],
+   "g2pw": [
+    "ju",
+    "ji",
+    "shou",
+    "she",
+    "ji",
+    "ba",
+    "le",
+    "si",
+    "tan",
+    "ren",
+    "shi",
+    "pin",
+    "pu",
+    "guang"
+   ],
+   "diffs": [
+    {
+     "index": 12,
+     "char": "曝",
+     "original": "bao",
+     "g2pw": "pu"
+    }
+   ]
+  },
+  {
+   "case_id": "4690",
+   "domain": "csc-lemon-new",
+   "sentence": "在农村还得养一只猫咪",
+   "context": "",
+   "original": [
+    "zai",
+    "nong",
+    "cun",
+    "hai",
+    "de",
+    "yang",
+    "yi",
+    "zhi",
+    "mao",
+    "mi"
+   ],
+   "g2pw": [
+    "zai",
+    "nong",
+    "cun",
+    "hai",
+    "dei",
+    "yang",
+    "yi",
+    "zhi",
+    "mao",
+    "mi"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "得",
+     "original": "de",
+     "g2pw": "dei"
+    }
+   ]
+  },
+  {
+   "case_id": "4716",
+   "domain": "csc-lemon-new",
+   "sentence": "赵无极咋这么可爱",
+   "context": "唐三、赵无极捕捉一条凤尾鸡冠蛇,",
+   "original": [
+    "zhao",
+    "wu",
+    "ji",
+    "za",
+    "zhe",
+    "me",
+    "ke",
+    "ai"
+   ],
+   "g2pw": [
+    "zhao",
+    "wu",
+    "ji",
+    "zha",
+    "zhe",
+    "me",
+    "ke",
+    "ai"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "咋",
+     "original": "za",
+     "g2pw": "zha"
+    }
+   ]
+  },
+  {
+   "case_id": "4723",
+   "domain": "csc-lemon-new",
+   "sentence": "暴露后恼羞成怒杀人夺财",
+   "context": "男子装大款忽悠人妻同居,",
+   "original": [
+    "bao",
+    "lu",
+    "hou",
+    "nao",
+    "xiu",
+    "cheng",
+    "nu",
+    "sha",
+    "ren",
+    "duo",
+    "cai"
+   ],
+   "g2pw": [
+    "pu",
+    "lu",
+    "hou",
+    "nao",
+    "xiu",
+    "cheng",
+    "nu",
+    "sha",
+    "ren",
+    "duo",
+    "cai"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "暴",
+     "original": "bao",
+     "g2pw": "pu"
+    }
+   ]
+  },
+  {
+   "case_id": "4734",
+   "domain": "csc-lemon-new",
+   "sentence": "山东或重蹈神射出走覆辙",
+   "context": "“逃跑门”主角被哄抢证张兆旭将离沪?",
+   "original": [
+    "shan",
+    "dong",
+    "huo",
+    "zhong",
+    "dao",
+    "shen",
+    "she",
+    "chu",
+    "zou",
+    "fu",
+    "zhe"
+   ],
+   "g2pw": [
+    "shan",
+    "dong",
+    "huo",
+    "chong",
+    "dao",
+    "shen",
+    "she",
+    "chu",
+    "zou",
+    "fu",
+    "che"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "重",
+     "original": "zhong",
+     "g2pw": "chong"
+    },
+    {
+     "index": 10,
+     "char": "辙",
+     "original": "zhe",
+     "g2pw": "che"
+    }
+   ]
+  },
+  {
+   "case_id": "4735",
+   "domain": "csc-lemon-new",
+   "sentence": "唐晶没空让勒东过来看顾",
+   "context": "马伊琍离婚闹情绪,",
+   "original": [
+    "tang",
+    "jing",
+    "mei",
+    "kong",
+    "rang",
+    "lei",
+    "dong",
+    "guo",
+    "lai",
+    "kan",
+    "gu"
+   ],
+   "g2pw": [
+    "tang",
+    "jing",
+    "mei",
+    "kong",
+    "rang",
+    "le",
+    "dong",
+    "guo",
+    "lai",
+    "kan",
+    "gu"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "勒",
+     "original": "lei",
+     "g2pw": "le"
+    }
+   ]
+  },
+  {
+   "case_id": "4750",
+   "domain": "csc-lemon-nov",
+   "sentence": "如果你能在一月内还我们",
+   "context": "邢彼青笑道:“",
+   "original": [
+    "ru",
+    "guo",
+    "ni",
+    "neng",
+    "zai",
+    "yi",
+    "yue",
+    "nei",
+    "hai",
+    "wo",
+    "men"
+   ],
+   "g2pw": [
+    "ru",
+    "guo",
+    "ni",
+    "neng",
+    "zai",
+    "yi",
+    "yue",
+    "nei",
+    "huan",
+    "wo",
+    "men"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "还",
+     "original": "hai",
+     "g2pw": "huan"
+    }
+   ]
+  },
+  {
+   "case_id": "4761",
+   "domain": "csc-lemon-nov",
+   "sentence": "听到嗜血阎罗的死讯",
+   "context": "嗜血殿九大分殿明争暗斗,",
+   "original": [
+    "ting",
+    "dao",
+    "shi",
+    "xue",
+    "yan",
+    "luo",
+    "de",
+    "si",
+    "xun"
+   ],
+   "g2pw": [
+    "ting",
+    "dao",
+    "shi",
+    "xie",
+    "yan",
+    "luo",
+    "de",
+    "si",
+    "xun"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "4804",
+   "domain": "chat-lccc",
+   "sentence": "我也想知道怎么大团刷血",
+   "context": "",
+   "original": [
+    "wo",
+    "ye",
+    "xiang",
+    "zhi",
+    "dao",
+    "zen",
+    "me",
+    "da",
+    "tuan",
+    "shua",
+    "xue"
+   ],
+   "g2pw": [
+    "wo",
+    "ye",
+    "xiang",
+    "zhi",
+    "dao",
+    "zen",
+    "me",
+    "da",
+    "tuan",
+    "shua",
+    "xie"
+   ],
+   "diffs": [
+    {
+     "index": 10,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "4850",
+   "domain": "chat-lccc",
+   "sentence": "这难道不是原始原因是长的好看吗",
+   "context": "我很想问一下为什么好多姑娘喜欢蔡徐坤这种类型的男生认真的",
+   "original": [
+    "zhe",
+    "nan",
+    "dao",
+    "bu",
+    "shi",
+    "yuan",
+    "shi",
+    "yuan",
+    "yin",
+    "shi",
+    "zhang",
+    "de",
+    "hao",
+    "kan",
+    "ma"
+   ],
+   "g2pw": [
+    "zhe",
+    "nan",
+    "dao",
+    "bu",
+    "shi",
+    "yuan",
+    "shi",
+    "yuan",
+    "yin",
+    "shi",
+    "chang",
+    "de",
+    "hao",
+    "kan",
+    "ma"
+   ],
+   "diffs": [
+    {
+     "index": 10,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "4874",
+   "domain": "chat-kdconv",
+   "sentence": "对他人了不了解",
+   "context": "《周六夜现场》节目。你说他作品有名，是真心的么？ 怎么不是，",
+   "original": [
+    "dui",
+    "ta",
+    "ren",
+    "le",
+    "bu",
+    "liao",
+    "jie"
+   ],
+   "g2pw": [
+    "dui",
+    "ta",
+    "ren",
+    "liao",
+    "bu",
+    "liao",
+    "jie"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "了",
+     "original": "le",
+     "g2pw": "liao"
+    }
+   ]
+  },
+  {
+   "case_id": "4881",
+   "domain": "chat-kdconv",
+   "sentence": "是谁导演的呢",
+   "context": "时间1977年可是老电影呢，不过我还可以，还是很感兴趣的呢",
+   "original": [
+    "shi",
+    "shui",
+    "dao",
+    "yan",
+    "de",
+    "ne"
+   ],
+   "g2pw": [
+    "shi",
+    "shei",
+    "dao",
+    "yan",
+    "de",
+    "ne"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "4897",
+   "domain": "chat-kdconv",
+   "sentence": "拥有多重身份呢",
+   "context": "依旧很有气质。 她是做什么的呀？ 她是一名导演，演员和编剧，",
+   "original": [
+    "yong",
+    "you",
+    "duo",
+    "zhong",
+    "shen",
+    "fen",
+    "ne"
+   ],
+   "g2pw": [
+    "yong",
+    "you",
+    "duo",
+    "chong",
+    "shen",
+    "fen",
+    "ne"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "重",
+     "original": "zhong",
+     "g2pw": "chong"
+    }
+   ]
+  },
+  {
+   "case_id": "4904",
+   "domain": "chat-kdconv",
+   "sentence": "那你还记得主演都有谁吗",
+   "context": "士电视台，小学馆，东宝国际，GAGA株式会社等联合出品的。",
+   "original": [
+    "na",
+    "ni",
+    "hai",
+    "ji",
+    "de",
+    "zhu",
+    "yan",
+    "dou",
+    "you",
+    "shui",
+    "ma"
+   ],
+   "g2pw": [
+    "na",
+    "ni",
+    "hai",
+    "ji",
+    "de",
+    "zhu",
+    "yan",
+    "dou",
+    "you",
+    "shei",
+    "ma"
+   ],
+   "diffs": [
+    {
+     "index": 9,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "4908",
+   "domain": "chat-kdconv",
+   "sentence": "知道主演是谁吗",
+   "context": "？ 影片获得过第14届香港电影金像奖最佳影片。 真是厉害呢，",
+   "original": [
+    "zhi",
+    "dao",
+    "zhu",
+    "yan",
+    "shi",
+    "shui",
+    "ma"
+   ],
+   "g2pw": [
+    "zhi",
+    "dao",
+    "zhu",
+    "yan",
+    "shi",
+    "shei",
+    "ma"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "4951",
+   "domain": "subtitle",
+   "sentence": "你那边的驾驶是谁呢",
+   "context": "它已卖出去了，不是吗？ 我们是有条件的 白费我长途旅行到此",
+   "original": [
+    "ni",
+    "na",
+    "bian",
+    "de",
+    "jia",
+    "shi",
+    "shi",
+    "shui",
+    "ne"
+   ],
+   "g2pw": [
+    "ni",
+    "na",
+    "bian",
+    "de",
+    "jia",
+    "shi",
+    "shi",
+    "shei",
+    "ne"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "4996",
+   "domain": "tech-csdn",
+   "sentence": "会更快地学会编程",
+   "context": "…… 对学习编程者的忠告：多用小脑和手，少用大脑、眼睛和嘴，",
+   "original": [
+    "hui",
+    "geng",
+    "kuai",
+    "di",
+    "xue",
+    "hui",
+    "bian",
+    "cheng"
+   ],
+   "g2pw": [
+    "hui",
+    "geng",
+    "kuai",
+    "de",
+    "xue",
+    "hui",
+    "bian",
+    "cheng"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "5005",
+   "domain": "tech-csdn",
+   "sentence": "之前盛过米饭的就有两粒米在上面",
+   "context": "于是内存里的事，不涉及卫生，所以这俩碗没必要洗，接着用就行。",
+   "original": [
+    "zhi",
+    "qian",
+    "sheng",
+    "guo",
+    "mi",
+    "fan",
+    "de",
+    "jiu",
+    "you",
+    "liang",
+    "li",
+    "mi",
+    "zai",
+    "shang",
+    "mian"
+   ],
+   "g2pw": [
+    "zhi",
+    "qian",
+    "cheng",
+    "guo",
+    "mi",
+    "fan",
+    "de",
+    "jiu",
+    "you",
+    "liang",
+    "li",
+    "mi",
+    "zai",
+    "shang",
+    "mian"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "盛",
+     "original": "sheng",
+     "g2pw": "cheng"
+    }
+   ]
+  },
+  {
+   "case_id": "5040",
+   "domain": "tech-csdn",
+   "sentence": "这三个函数均是三个形参的设计",
+   "context": "int cur_e, int Nex_e=0);第一个问题，",
+   "original": [
+    "zhe",
+    "san",
+    "ge",
+    "han",
+    "shu",
+    "jun",
+    "shi",
+    "san",
+    "ge",
+    "xing",
+    "can",
+    "de",
+    "she",
+    "ji"
+   ],
+   "g2pw": [
+    "zhe",
+    "san",
+    "ge",
+    "han",
+    "shu",
+    "jun",
+    "shi",
+    "san",
+    "ge",
+    "xing",
+    "shen",
+    "de",
+    "she",
+    "ji"
+   ],
+   "diffs": [
+    {
+     "index": 10,
+     "char": "参",
+     "original": "can",
+     "g2pw": "shen"
+    }
+   ]
+  },
+  {
+   "case_id": "5058",
+   "domain": "tech-segmentfault",
+   "sentence": "在实际项目中遇到元素还没渲染出来就执行了事件",
+   "context": "际项目中使用两者哪个会好点？没有优缺点之类的，需要注意什么",
+   "original": [
+    "zai",
+    "shi",
+    "ji",
+    "xiang",
+    "mu",
+    "zhong",
+    "yu",
+    "dao",
+    "yuan",
+    "su",
+    "hai",
+    "mei",
+    "xuan",
+    "ran",
+    "chu",
+    "lai",
+    "jiu",
+    "zhi",
+    "xing",
+    "liao",
+    "shi",
+    "jian"
+   ],
+   "g2pw": [
+    "zai",
+    "shi",
+    "ji",
+    "xiang",
+    "mu",
+    "zhong",
+    "yu",
+    "dao",
+    "yuan",
+    "su",
+    "hai",
+    "mei",
+    "xuan",
+    "ran",
+    "chu",
+    "lai",
+    "jiu",
+    "zhi",
+    "xing",
+    "le",
+    "shi",
+    "jian"
+   ],
+   "diffs": [
+    {
+     "index": 19,
+     "char": "了",
+     "original": "liao",
+     "g2pw": "le"
+    }
+   ]
+  },
+  {
+   "case_id": "5083",
+   "domain": "tech-segmentfault",
+   "sentence": "等遇到在说呗",
+   "context": "理.用多了之后能遇到的情况基本上都遇到了,至于没遇到的情况,",
+   "original": [
+    "deng",
+    "yu",
+    "dao",
+    "zai",
+    "shuo",
+    "bei"
+   ],
+   "g2pw": [
+    "deng",
+    "yu",
+    "dao",
+    "zai",
+    "shuo",
+    "bai"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "呗",
+     "original": "bei",
+     "g2pw": "bai"
+    }
+   ]
+  },
+  {
+   "case_id": "5107",
+   "domain": "tech-segmentfault",
+   "sentence": "不是一样能模拟发页面请求么",
+   "context": "加各种权限校验啊。如果能破解了校验，那就算通过页面返回数据，",
+   "original": [
+    "bu",
+    "shi",
+    "yi",
+    "yang",
+    "neng",
+    "mo",
+    "ni",
+    "fa",
+    "ye",
+    "mian",
+    "qing",
+    "qiu",
+    "me"
+   ],
+   "g2pw": [
+    "bu",
+    "shi",
+    "yi",
+    "yang",
+    "neng",
+    "mo",
+    "ni",
+    "fa",
+    "ye",
+    "mian",
+    "qing",
+    "qiu",
+    "ma"
+   ],
+   "diffs": [
+    {
+     "index": 12,
+     "char": "么",
+     "original": "me",
+     "g2pw": "ma"
+    }
+   ]
+  },
+  {
+   "case_id": "5108",
+   "domain": "tech-segmentfault",
+   "sentence": "不需要太多一百多行就行",
+   "context": "满足1的前提下，学自己想学的知识。强迫自己回家之后写代码，",
+   "original": [
+    "bu",
+    "xu",
+    "yao",
+    "tai",
+    "duo",
+    "yi",
+    "bai",
+    "duo",
+    "xing",
+    "jiu",
+    "xing"
+   ],
+   "g2pw": [
+    "bu",
+    "xu",
+    "yao",
+    "tai",
+    "duo",
+    "yi",
+    "bai",
+    "duo",
+    "hang",
+    "jiu",
+    "xing"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "行",
+     "original": "xing",
+     "g2pw": "hang"
+    }
+   ]
+  },
+  {
+   "case_id": "5110",
+   "domain": "tech-segmentfault",
+   "sentence": "把这些相同的业务操作抽离放到一起呗",
+   "context": "复的业务功能在几个控制器都要被重复使用），有了第二步的经验,",
+   "original": [
+    "ba",
+    "zhe",
+    "xie",
+    "xiang",
+    "tong",
+    "de",
+    "ye",
+    "wu",
+    "cao",
+    "zuo",
+    "chou",
+    "li",
+    "fang",
+    "dao",
+    "yi",
+    "qi",
+    "bei"
+   ],
+   "g2pw": [
+    "ba",
+    "zhe",
+    "xie",
+    "xiang",
+    "tong",
+    "de",
+    "ye",
+    "wu",
+    "cao",
+    "zuo",
+    "chou",
+    "li",
+    "fang",
+    "dao",
+    "yi",
+    "qi",
+    "bai"
+   ],
+   "diffs": [
+    {
+     "index": 16,
+     "char": "呗",
+     "original": "bei",
+     "g2pw": "bai"
+    }
+   ]
+  },
+  {
+   "case_id": "5115",
+   "domain": "academic-csl",
+   "sentence": "对各种能源合理地开发利用",
+   "context": "合,处理好自力更生与争取外援的关系;要坚持可持续发展的原则,",
+   "original": [
+    "dui",
+    "ge",
+    "zhong",
+    "neng",
+    "yuan",
+    "he",
+    "li",
+    "di",
+    "kai",
+    "fa",
+    "li",
+    "yong"
+   ],
+   "g2pw": [
+    "dui",
+    "ge",
+    "zhong",
+    "neng",
+    "yuan",
+    "he",
+    "li",
+    "de",
+    "kai",
+    "fa",
+    "li",
+    "yong"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "5151",
+   "domain": "academic-csl",
+   "sentence": "至今比较完整地保持着明代江南汉族文化的形式与内容",
+   "context": "废明代卫所屯田制后对分布在贵州省黔中地区明初屯军后裔的专称,",
+   "original": [
+    "zhi",
+    "jin",
+    "bi",
+    "jiao",
+    "wan",
+    "zheng",
+    "di",
+    "bao",
+    "chi",
+    "zhe",
+    "ming",
+    "dai",
+    "jiang",
+    "nan",
+    "han",
+    "zu",
+    "wen",
+    "hua",
+    "de",
+    "xing",
+    "shi",
+    "yu",
+    "nei",
+    "rong"
+   ],
+   "g2pw": [
+    "zhi",
+    "jin",
+    "bi",
+    "jiao",
+    "wan",
+    "zheng",
+    "de",
+    "bao",
+    "chi",
+    "zhe",
+    "ming",
+    "dai",
+    "jiang",
+    "nan",
+    "han",
+    "zu",
+    "wen",
+    "hua",
+    "de",
+    "xing",
+    "shi",
+    "yu",
+    "nei",
+    "rong"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "5193",
+   "domain": "review-shopping",
+   "sentence": "机器还没用暂时不做评价",
+   "context": "这送货速度是真快，昨天下的单，今天都到了。",
+   "original": [
+    "ji",
+    "qi",
+    "hai",
+    "mei",
+    "yong",
+    "zan",
+    "shi",
+    "bu",
+    "zuo",
+    "ping",
+    "jia"
+   ],
+   "g2pw": [
+    "ji",
+    "qi",
+    "hai",
+    "mei",
+    "yong",
+    "zhan",
+    "shi",
+    "bu",
+    "zuo",
+    "ping",
+    "jia"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "暂",
+     "original": "zan",
+     "g2pw": "zhan"
+    }
+   ]
+  },
+  {
+   "case_id": "5225",
+   "domain": "review-shopping",
+   "sentence": "谁买谁上当",
+   "context": "6个橙子 全部都是苦的 。",
+   "original": [
+    "shui",
+    "mai",
+    "shui",
+    "shang",
+    "dang"
+   ],
+   "g2pw": [
+    "shei",
+    "mai",
+    "shei",
+    "shang",
+    "dang"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    },
+    {
+     "index": 2,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "5243",
+   "domain": "review-waimai",
+   "sentence": "虽然时间比较长",
+   "context": "",
+   "original": [
+    "sui",
+    "ran",
+    "shi",
+    "jian",
+    "bi",
+    "jiao",
+    "zhang"
+   ],
+   "g2pw": [
+    "sui",
+    "ran",
+    "shi",
+    "jian",
+    "bi",
+    "jiao",
+    "chang"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "5246",
+   "domain": "review-waimai",
+   "sentence": "谁中午饭这么早吃啊",
+   "context": "改送餐时间，店家也说纪录好了，可是还是11点给我送来了，汗！",
+   "original": [
+    "shui",
+    "zhong",
+    "wu",
+    "fan",
+    "zhe",
+    "me",
+    "zao",
+    "chi",
+    "a"
+   ],
+   "g2pw": [
+    "shei",
+    "zhong",
+    "wu",
+    "fan",
+    "zhe",
+    "me",
+    "zao",
+    "chi",
+    "a"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "5265",
+   "domain": "review-waimai",
+   "sentence": "汤和面没分开盛放",
+   "context": "注明了不放香菜，结果送来满满的全是香菜。带汤的面条，",
+   "original": [
+    "tang",
+    "huo",
+    "mian",
+    "mei",
+    "fen",
+    "kai",
+    "sheng",
+    "fang"
+   ],
+   "g2pw": [
+    "tang",
+    "he",
+    "mian",
+    "mei",
+    "fen",
+    "kai",
+    "cheng",
+    "fang"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "和",
+     "original": "huo",
+     "g2pw": "he"
+    },
+    {
+     "index": 6,
+     "char": "盛",
+     "original": "sheng",
+     "g2pw": "cheng"
+    }
+   ]
+  },
+  {
+   "case_id": "5266",
+   "domain": "review-waimai",
+   "sentence": "一个半小时诶",
+   "context": "",
+   "original": [
+    "yi",
+    "ge",
+    "ban",
+    "xiao",
+    "shi",
+    "ei"
+   ],
+   "g2pw": [
+    "yi",
+    "ge",
+    "ban",
+    "xiao",
+    "shi",
+    "ai"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "诶",
+     "original": "ei",
+     "g2pw": "ai"
+    }
+   ]
+  },
+  {
+   "case_id": "5308",
+   "domain": "weibo",
+   "sentence": "必须大大地扬眉",
+   "context": "a:很对[转发] //@五月V:回复@语真a:挣出瓶颈之时，",
+   "original": [
+    "bi",
+    "xu",
+    "da",
+    "da",
+    "di",
+    "yang",
+    "mei"
+   ],
+   "g2pw": [
+    "bi",
+    "xu",
+    "da",
+    "da",
+    "de",
+    "yang",
+    "mei"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "5325",
+   "domain": "weibo",
+   "sentence": "你认错老公了",
+   "context": "/@许单单-互联网分析师: 峰哥你真犀利，哈哈//@纪学锋:",
+   "original": [
+    "ni",
+    "ren",
+    "cuo",
+    "lao",
+    "gong",
+    "liao"
+   ],
+   "g2pw": [
+    "ni",
+    "ren",
+    "cuo",
+    "lao",
+    "gong",
+    "le"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "了",
+     "original": "liao",
+     "g2pw": "le"
+    }
+   ]
+  },
+  {
+   "case_id": "5329",
+   "domain": "weibo",
+   "sentence": "非常认真地做好它",
+   "context": "好，就是不简单。什么叫做不容易？大家公认的、非常容易的事情，",
+   "original": [
+    "fei",
+    "chang",
+    "ren",
+    "zhen",
+    "di",
+    "zuo",
+    "hao",
+    "ta"
+   ],
+   "g2pw": [
+    "fei",
+    "chang",
+    "ren",
+    "zhen",
+    "de",
+    "zuo",
+    "hao",
+    "ta"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "5330",
+   "domain": "weibo",
+   "sentence": "我们需要拿携程来炒作吗",
+   "context": "的不少，但什么时候是酷讯的风格了？酷讯什么时候靠炒作活着了？",
+   "original": [
+    "wo",
+    "men",
+    "xu",
+    "yao",
+    "na",
+    "xie",
+    "cheng",
+    "lai",
+    "chao",
+    "zuo",
+    "ma"
+   ],
+   "g2pw": [
+    "wo",
+    "men",
+    "xu",
+    "yao",
+    "na",
+    "xi",
+    "cheng",
+    "lai",
+    "chao",
+    "zuo",
+    "ma"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "携",
+     "original": "xie",
+     "g2pw": "xi"
+    }
+   ]
+  },
+  {
+   "case_id": "5371",
+   "domain": "news-thucnews",
+   "sentence": "谁来为低劣行政能力埋单",
+   "context": "双面谢亚龙作秀终成做作,",
+   "original": [
+    "shui",
+    "lai",
+    "wei",
+    "di",
+    "lie",
+    "xing",
+    "zheng",
+    "neng",
+    "li",
+    "mai",
+    "dan"
+   ],
+   "g2pw": [
+    "shei",
+    "lai",
+    "wei",
+    "di",
+    "lie",
+    "xing",
+    "zheng",
+    "neng",
+    "li",
+    "mai",
+    "dan"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "5380",
+   "domain": "news-thucnews",
+   "sentence": "古天乐将带伤出席庆功",
+   "context": "《窃听2》6天票房过亿,",
+   "original": [
+    "gu",
+    "tian",
+    "le",
+    "jiang",
+    "dai",
+    "shang",
+    "chu",
+    "xi",
+    "qing",
+    "gong"
+   ],
+   "g2pw": [
+    "gu",
+    "tian",
+    "yue",
+    "jiang",
+    "dai",
+    "shang",
+    "chu",
+    "xi",
+    "qing",
+    "gong"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "乐",
+     "original": "le",
+     "g2pw": "yue"
+    }
+   ]
+  },
+  {
+   "case_id": "5398",
+   "domain": "news-thucnews",
+   "sentence": "赤雪薄纱内衣演绎绿林仙子",
+   "context": "组图：",
+   "original": [
+    "chi",
+    "xue",
+    "bao",
+    "sha",
+    "nei",
+    "yi",
+    "yan",
+    "yi",
+    "lu",
+    "lin",
+    "xian",
+    "zi"
+   ],
+   "g2pw": [
+    "chi",
+    "xue",
+    "bo",
+    "sha",
+    "nei",
+    "yi",
+    "yan",
+    "yi",
+    "lv",
+    "lin",
+    "xian",
+    "zi"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "薄",
+     "original": "bao",
+     "g2pw": "bo"
+    },
+    {
+     "index": 8,
+     "char": "绿",
+     "original": "lu",
+     "g2pw": "lv"
+    }
+   ]
+  },
+  {
+   "case_id": "5414",
+   "domain": "news-thucnews",
+   "sentence": "保罗血祭胜利",
+   "context": "小强不死!",
+   "original": [
+    "bao",
+    "luo",
+    "xue",
+    "ji",
+    "sheng",
+    "li"
+   ],
+   "g2pw": [
+    "bao",
+    "luo",
+    "xie",
+    "ji",
+    "sheng",
+    "li"
+   ],
+   "diffs": [
+    {
+     "index": 2,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "5422",
+   "domain": "news-thucnews",
+   "sentence": "兴业基金开通招行卡网上直销",
+   "context": "",
+   "original": [
+    "xing",
+    "ye",
+    "ji",
+    "jin",
+    "kai",
+    "tong",
+    "zhao",
+    "hang",
+    "ka",
+    "wang",
+    "shang",
+    "zhi",
+    "xiao"
+   ],
+   "g2pw": [
+    "xing",
+    "ye",
+    "ji",
+    "jin",
+    "kai",
+    "tong",
+    "zhao",
+    "xing",
+    "ka",
+    "wang",
+    "shang",
+    "zhi",
+    "xiao"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "行",
+     "original": "hang",
+     "g2pw": "xing"
+    }
+   ]
+  },
+  {
+   "case_id": "5435",
+   "domain": "medical-cmedqa",
+   "sentence": "可以服人参再造丸",
+   "context": "诊后真对病因进行治疗。建议，吃药是可以的，效果是比较的慢的，",
+   "original": [
+    "ke",
+    "yi",
+    "fu",
+    "ren",
+    "can",
+    "zai",
+    "zao",
+    "wan"
+   ],
+   "g2pw": [
+    "ke",
+    "yi",
+    "fu",
+    "ren",
+    "shen",
+    "zai",
+    "zao",
+    "wan"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "参",
+     "original": "can",
+     "g2pw": "shen"
+    }
+   ]
+  },
+  {
+   "case_id": "5444",
+   "domain": "medical-cmedqa",
+   "sentence": "有血块也并非异常",
+   "context": "色有血块经期八天月经量过多 月经期前两天量大一些是正常现象。",
+   "original": [
+    "you",
+    "xue",
+    "kuai",
+    "ye",
+    "bing",
+    "fei",
+    "yi",
+    "chang"
+   ],
+   "g2pw": [
+    "you",
+    "xie",
+    "kuai",
+    "ye",
+    "bing",
+    "fei",
+    "yi",
+    "chang"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "5446",
+   "domain": "medical-cmedqa",
+   "sentence": "迂曲和变长",
+   "context": "指因精索静脉血流淤积而造成精索蔓状丛（静脉血管丛）血管扩张，",
+   "original": [
+    "yu",
+    "qu",
+    "he",
+    "bian",
+    "zhang"
+   ],
+   "g2pw": [
+    "yu",
+    "qu",
+    "he",
+    "bian",
+    "chang"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "5461",
+   "domain": "medical-cmedqa",
+   "sentence": "月经期间由于盆腔充血及前列腺素升高",
+   "context": "经期间，全身冷汗并且痛经厉害。月经量很少而且还有黑色血块。",
+   "original": [
+    "yue",
+    "jing",
+    "qi",
+    "jian",
+    "you",
+    "yu",
+    "pen",
+    "qiang",
+    "chong",
+    "xue",
+    "ji",
+    "qian",
+    "lie",
+    "xian",
+    "su",
+    "sheng",
+    "gao"
+   ],
+   "g2pw": [
+    "yue",
+    "jing",
+    "qi",
+    "jian",
+    "you",
+    "yu",
+    "pen",
+    "qiang",
+    "chong",
+    "xie",
+    "ji",
+    "qian",
+    "lie",
+    "xian",
+    "su",
+    "sheng",
+    "gao"
+   ],
+   "diffs": [
+    {
+     "index": 9,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "5476",
+   "domain": "medical-cmedqa",
+   "sentence": "血常规等相关的检查明确疾病的诊断",
+   "context": "等疾病引起。这种情况的话，要积极复查个肝肾功能，肝胆的彩超，",
+   "original": [
+    "xue",
+    "chang",
+    "gui",
+    "deng",
+    "xiang",
+    "guan",
+    "de",
+    "jian",
+    "cha",
+    "ming",
+    "que",
+    "ji",
+    "bing",
+    "de",
+    "zhen",
+    "duan"
+   ],
+   "g2pw": [
+    "xie",
+    "chang",
+    "gui",
+    "deng",
+    "xiang",
+    "guan",
+    "de",
+    "jian",
+    "cha",
+    "ming",
+    "que",
+    "ji",
+    "bing",
+    "de",
+    "zhen",
+    "duan"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "5481",
+   "domain": "medical-cmedqa",
+   "sentence": "已经很长时间了",
+   "context": "我老公每次睡觉的时候都会手脚抽筋，特别是脚，",
+   "original": [
+    "yi",
+    "jing",
+    "hen",
+    "zhang",
+    "shi",
+    "jian",
+    "le"
+   ],
+   "g2pw": [
+    "yi",
+    "jing",
+    "hen",
+    "chang",
+    "shi",
+    "jian",
+    "le"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "长",
+     "original": "zhang",
+     "g2pw": "chang"
+    }
+   ]
+  },
+  {
+   "case_id": "5482",
+   "domain": "medical-cmedqa",
+   "sentence": "个数不多也可暂不治疗",
+   "context": "赖性激素肌瘤，但其发病真正原因目前并不很明确，如果肌瘤不大，",
+   "original": [
+    "ge",
+    "shu",
+    "bu",
+    "duo",
+    "ye",
+    "ke",
+    "zan",
+    "bu",
+    "zhi",
+    "liao"
+   ],
+   "g2pw": [
+    "ge",
+    "shu",
+    "bu",
+    "duo",
+    "ye",
+    "ke",
+    "zhan",
+    "bu",
+    "zhi",
+    "liao"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "暂",
+     "original": "zan",
+     "g2pw": "zhan"
+    }
+   ]
+  },
+  {
+   "case_id": "5540",
+   "domain": "legal-cail",
+   "sentence": "赃物被追缴并发还被害人",
+   "context": "该处的“砧豹”牌电动自行车1辆，价值人民币800元。案发后，",
+   "original": [
+    "zang",
+    "wu",
+    "bei",
+    "zhui",
+    "jiao",
+    "bing",
+    "fa",
+    "hai",
+    "bei",
+    "hai",
+    "ren"
+   ],
+   "g2pw": [
+    "zang",
+    "wu",
+    "bei",
+    "zhui",
+    "jiao",
+    "bing",
+    "fa",
+    "huan",
+    "bei",
+    "hai",
+    "ren"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "还",
+     "original": "hai",
+     "g2pw": "huan"
+    }
+   ]
+  },
+  {
+   "case_id": "5545",
+   "domain": "legal-cail",
+   "sentence": "用随身携带的钳子剪开车锁",
+   "context": "晚，被告人谢某在本市洪山区友谊大道江南花园1栋14楼楼梯间，",
+   "original": [
+    "yong",
+    "sui",
+    "shen",
+    "xie",
+    "dai",
+    "de",
+    "qian",
+    "zi",
+    "jian",
+    "kai",
+    "che",
+    "suo"
+   ],
+   "g2pw": [
+    "yong",
+    "sui",
+    "shen",
+    "xi",
+    "dai",
+    "de",
+    "qian",
+    "zi",
+    "jian",
+    "kai",
+    "che",
+    "suo"
+   ],
+   "diffs": [
+    {
+     "index": 3,
+     "char": "携",
+     "original": "xie",
+     "g2pw": "xi"
+    }
+   ]
+  },
+  {
+   "case_id": "5547",
+   "domain": "legal-cail",
+   "sentence": "主动到滦南县扒齿港镇派出所投案",
+   "context": "被告人常某于2014年11月6日14时许，在其亲属的陪同下，",
+   "original": [
+    "zhu",
+    "dong",
+    "dao",
+    "luan",
+    "nan",
+    "xian",
+    "ba",
+    "chi",
+    "gang",
+    "zhen",
+    "pai",
+    "chu",
+    "suo",
+    "tou",
+    "an"
+   ],
+   "g2pw": [
+    "zhu",
+    "dong",
+    "dao",
+    "luan",
+    "nan",
+    "xian",
+    "pa",
+    "chi",
+    "gang",
+    "zhen",
+    "pai",
+    "chu",
+    "suo",
+    "tou",
+    "an"
+   ],
+   "diffs": [
+    {
+     "index": 6,
+     "char": "扒",
+     "original": "ba",
+     "g2pw": "pa"
+    }
+   ]
+  },
+  {
+   "case_id": "5555",
+   "domain": "novel-webnovel",
+   "sentence": "谁也说不准这种异变是好的还是坏的",
+   "context": "争论怎么定居一样。韩承云的出现，便说明了非洲大陆的不稳定性。",
+   "original": [
+    "shui",
+    "ye",
+    "shuo",
+    "bu",
+    "zhun",
+    "zhe",
+    "zhong",
+    "yi",
+    "bian",
+    "shi",
+    "hao",
+    "de",
+    "hai",
+    "shi",
+    "huai",
+    "de"
+   ],
+   "g2pw": [
+    "shei",
+    "ye",
+    "shuo",
+    "bu",
+    "zhun",
+    "zhe",
+    "zhong",
+    "yi",
+    "bian",
+    "shi",
+    "hao",
+    "de",
+    "hai",
+    "shi",
+    "huai",
+    "de"
+   ],
+   "diffs": [
+    {
+     "index": 0,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  },
+  {
+   "case_id": "5578",
+   "domain": "novel-webnovel",
+   "sentence": "冷血更用心的听着",
+   "context": "现在，我跟你谈话，你现在的情形，也使我有一个很大的感悟。”",
+   "original": [
+    "leng",
+    "xue",
+    "geng",
+    "yong",
+    "xin",
+    "de",
+    "ting",
+    "zhe"
+   ],
+   "g2pw": [
+    "leng",
+    "xie",
+    "geng",
+    "yong",
+    "xin",
+    "de",
+    "ting",
+    "zhe"
+   ],
+   "diffs": [
+    {
+     "index": 1,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "5585",
+   "domain": "novel-webnovel",
+   "sentence": "一层青蔼云网下压着轮蛋黄也似的红日",
+   "context": "好哇。 叶楚甚拉着叶梦色的袖子，走到悬崖边缘，这时旭日东升，",
+   "original": [
+    "yi",
+    "ceng",
+    "qing",
+    "ai",
+    "yun",
+    "wang",
+    "xia",
+    "ya",
+    "zhe",
+    "lun",
+    "dan",
+    "huang",
+    "ye",
+    "shi",
+    "de",
+    "hong",
+    "ri"
+   ],
+   "g2pw": [
+    "yi",
+    "ceng",
+    "qing",
+    "ai",
+    "yun",
+    "wang",
+    "xia",
+    "ya",
+    "zhe",
+    "lun",
+    "dan",
+    "huang",
+    "ye",
+    "si",
+    "de",
+    "hong",
+    "ri"
+   ],
+   "diffs": [
+    {
+     "index": 13,
+     "char": "似",
+     "original": "shi",
+     "g2pw": "si"
+    }
+   ]
+  },
+  {
+   "case_id": "5605",
+   "domain": "novel-webnovel",
+   "sentence": "本杰明诡秘地笑了笑",
+   "context": "… “你们知道自己要寻找什么吗？”哈珀问道。 “还不清楚。”",
+   "original": [
+    "ben",
+    "jie",
+    "ming",
+    "gui",
+    "mi",
+    "di",
+    "xiao",
+    "le",
+    "xiao"
+   ],
+   "g2pw": [
+    "ben",
+    "jie",
+    "ming",
+    "gui",
+    "mi",
+    "de",
+    "xiao",
+    "le",
+    "xiao"
+   ],
+   "diffs": [
+    {
+     "index": 5,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "5607",
+   "domain": "novel-webnovel",
+   "sentence": "脚步无声地落在螺旋形地砖上",
+   "context": "要提到什么……忠诚？她是在命令他吗？他们默默无言地在湖边走，",
+   "original": [
+    "jiao",
+    "bu",
+    "wu",
+    "sheng",
+    "di",
+    "luo",
+    "zai",
+    "luo",
+    "xuan",
+    "xing",
+    "di",
+    "zhuan",
+    "shang"
+   ],
+   "g2pw": [
+    "jiao",
+    "bu",
+    "wu",
+    "sheng",
+    "de",
+    "luo",
+    "zai",
+    "luo",
+    "xuan",
+    "xing",
+    "di",
+    "zhuan",
+    "shang"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "地",
+     "original": "di",
+     "g2pw": "de"
+    }
+   ]
+  },
+  {
+   "case_id": "5652",
+   "domain": "web-cwt2",
+   "sentence": "增强了我们在万壑之上争主峰的底气",
+   "context": "的产业园第一期工程项目竣工并正式投产,产学研结合的发展模式,",
+   "original": [
+    "zeng",
+    "qiang",
+    "le",
+    "wo",
+    "men",
+    "zai",
+    "wan",
+    "he",
+    "zhi",
+    "shang",
+    "zheng",
+    "zhu",
+    "feng",
+    "de",
+    "di",
+    "qi"
+   ],
+   "g2pw": [
+    "zeng",
+    "qiang",
+    "le",
+    "wo",
+    "men",
+    "zai",
+    "wan",
+    "huo",
+    "zhi",
+    "shang",
+    "zheng",
+    "zhu",
+    "feng",
+    "de",
+    "di",
+    "qi"
+   ],
+   "diffs": [
+    {
+     "index": 7,
+     "char": "壑",
+     "original": "he",
+     "g2pw": "huo"
+    }
+   ]
+  },
+  {
+   "case_id": "5655",
+   "domain": "web-cwt2",
+   "sentence": "面对助理露出为难的脸色",
+   "context": "不能唱给我听啊?\"由于接热线的时间太早,张韶涵完全没有开嗓,",
+   "original": [
+    "mian",
+    "dui",
+    "zhu",
+    "li",
+    "lu",
+    "chu",
+    "wei",
+    "nan",
+    "de",
+    "lian",
+    "se"
+   ],
+   "g2pw": [
+    "mian",
+    "dui",
+    "zhu",
+    "li",
+    "lou",
+    "chu",
+    "wei",
+    "nan",
+    "de",
+    "lian",
+    "se"
+   ],
+   "diffs": [
+    {
+     "index": 4,
+     "char": "露",
+     "original": "lu",
+     "g2pw": "lou"
+    }
+   ]
+  },
+  {
+   "case_id": "5694",
+   "domain": "web-fineweb",
+   "sentence": "急性或慢性酒精摄入可能以某种不可预知的方式增强或者减弱格列美脲片的降血糖作用",
+   "context": "，也不仅仅是可能导致低血糖。例如，格列美脲片的说明书中提示：",
+   "original": [
+    "ji",
+    "xing",
+    "huo",
+    "man",
+    "xing",
+    "jiu",
+    "jing",
+    "she",
+    "ru",
+    "ke",
+    "neng",
+    "yi",
+    "mou",
+    "zhong",
+    "bu",
+    "ke",
+    "yu",
+    "zhi",
+    "de",
+    "fang",
+    "shi",
+    "zeng",
+    "qiang",
+    "huo",
+    "zhe",
+    "jian",
+    "ruo",
+    "ge",
+    "lie",
+    "mei",
+    "niao",
+    "pian",
+    "de",
+    "jiang",
+    "xue",
+    "tang",
+    "zuo",
+    "yong"
+   ],
+   "g2pw": [
+    "ji",
+    "xing",
+    "huo",
+    "man",
+    "xing",
+    "jiu",
+    "jing",
+    "she",
+    "ru",
+    "ke",
+    "neng",
+    "yi",
+    "mou",
+    "zhong",
+    "bu",
+    "ke",
+    "yu",
+    "zhi",
+    "de",
+    "fang",
+    "shi",
+    "zeng",
+    "qiang",
+    "huo",
+    "zhe",
+    "jian",
+    "ruo",
+    "ge",
+    "lie",
+    "mei",
+    "niao",
+    "pian",
+    "de",
+    "jiang",
+    "xie",
+    "tang",
+    "zuo",
+    "yong"
+   ],
+   "diffs": [
+    {
+     "index": 34,
+     "char": "血",
+     "original": "xue",
+     "g2pw": "xie"
+    }
+   ]
+  },
+  {
+   "case_id": "5719",
+   "domain": "web-fineweb",
+   "sentence": "纳兰性德知己一人谁是",
+   "context": "谁是\",堪称纳兰容若一生情怀之作.荷叶杯·知己一人谁是清代:",
+   "original": [
+    "na",
+    "lan",
+    "xing",
+    "de",
+    "zhi",
+    "ji",
+    "yi",
+    "ren",
+    "shui",
+    "shi"
+   ],
+   "g2pw": [
+    "na",
+    "lan",
+    "xing",
+    "de",
+    "zhi",
+    "ji",
+    "yi",
+    "ren",
+    "shei",
+    "shi"
+   ],
+   "diffs": [
+    {
+     "index": 8,
+     "char": "谁",
+     "original": "shui",
+     "g2pw": "shei"
+    }
+   ]
+  }
+ ]
+}

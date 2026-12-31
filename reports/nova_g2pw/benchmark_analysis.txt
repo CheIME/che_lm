@@ -1,0 +1,68 @@
+========================================================================================================================
+0. Benchmark 读音变化（最终清洗结果 vs 原 pypinyin）
+changed sentences: 137 positions: 140 of 5725
+top changes: [(('地', 'di', 'de'), 33), (('长', 'zhang', 'chang'), 19), (('得', 'de', 'dei'), 10), (('重', 'zhong', 'chong'), 7), (('了', 'liao', 'le'), 6), (('还', 'hai', 'huan'), 5), (('的', 'di', 'de'), 5), (('都', 'du', 'dou'), 4), (('勒', 'lei', 'le'), 4), (('椎', 'chui', 'zhui'), 3), (('长', 'chang', 'zhang'), 2), (('佛', 'fu', 'fo'), 2)]
+========================================================================================================================
+1. 新 benchmark（5,700 可评句）
+new_rime                   n=5700 SER= 38.88% CER=  8.53% strict=41.23/ 8.93 p50=37.82 p95= 48.50 p99= 54.36
+new_rime_ctx               n=5700 SER= 39.23% CER=  8.61% strict=41.51/ 9.01 p50=18.68 p95= 48.51 p99= 53.92
+new_ours3                  n=5700 SER= 46.51% CER= 11.66% strict=48.05/11.99 p50=14.14 p95= 17.13 p99= 20.71
+new_ours3_ctx              n=5700 SER= 40.74% CER=  9.61% strict=41.88/ 9.85 p50=14.28 p95= 17.84 p99= 22.14
+new_ours1                  n=5700 SER= 43.56% CER=  8.82% strict=45.23/ 9.15 p50= 5.79 p95=  7.84 p99= 10.34
+new_ours1_ctx              n=5700 SER= 37.65% CER=  7.22% strict=38.91/ 7.46 p50= 5.68 p95=  7.83 p99= 10.89
+new_rime_seg               n=5700 SER= 42.88% CER=  8.67% strict=44.54/ 9.00 p50= 5.60 p95=  7.87 p99= 11.63
+new_rime_seg_ctx           n=5700 SER= 36.91% CER=  7.09% strict=38.19/ 7.34 p50= 5.71 p95=  7.85 p99= 10.44
+new_gold                   n=5700 SER= 42.56% CER=  8.42% strict=44.25/ 8.74 p50= 5.33 p95=  6.79 p99=  8.39
+new_gold_ctx               n=5700 SER= 36.58% CER=  6.84% strict=37.86/ 7.08 p50= 5.39 p95=  6.78 p99=  8.11
+== 旧 benchmark 对照 ==
+old_rime                   n=5700 SER= 39.19% CER=  8.61% strict=41.32/ 8.98 p50=52.67 p95= 73.18 p99= 82.84
+old_rime_ctx               n=5700 SER= 39.51% CER=  8.70% strict=41.56/ 9.07 p50=17.13 p95= 53.81 p99= 66.74
+old_ours3                  n=5700 SER= 46.91% CER= 11.82% strict=48.42/12.14 p50=13.17 p95= 15.62 p99= 16.98
+old_ours3_ctx              n=5700 SER= 41.18% CER=  9.78% strict=42.30/10.01 p50=13.13 p95= 15.51 p99= 16.67
+old_ours1                  n=5700 SER= 44.04% CER=  8.96% strict=45.65/ 9.28 p50= 4.80 p95=  5.97 p99=  7.03
+old_ours1_ctx              n=5700 SER= 38.18% CER=  7.36% strict=39.40/ 7.59 p50= 4.87 p95=  6.01 p99=  7.12
+old_rime_seg               n=5700 SER= 43.35% CER=  8.81% strict=44.96/ 9.13 p50= 4.64 p95=  5.78 p99=  7.29
+old_rime_seg_ctx           n=5700 SER= 37.44% CER=  7.23% strict=38.68/ 7.47 p50= 4.71 p95=  5.77 p99=  6.70
+old_gold                   n=5700 SER= 43.04% CER=  8.56% strict=44.67/ 8.88 p50= 4.70 p95=  5.78 p99=  6.62
+old_gold_ctx               n=5700 SER= 37.11% CER=  6.98% strict=38.35/ 7.21 p50= 4.66 p95=  5.80 p99=  7.09
+========================================================================================================================
+2. 旧 → 新 benchmark（同一系统、同 5,700 句）：读音修正带来的分数变化
+old_old_rime             -> new_new_rime            : n=5700 ΔCER=-0.08pp CI95=[-0.13,-0.03] fixed=23 broken=5 changed=72
+old_old_rime_ctx         -> new_new_rime_ctx        : n=5700 ΔCER=-0.09pp CI95=[-0.14,-0.04] fixed=21 broken=5 changed=72
+old_old_ours3            -> new_new_ours3           : n=5700 ΔCER=-0.16pp CI95=[-0.23,-0.10] fixed=28 broken=5 changed=101
+old_old_ours3_ctx        -> new_new_ours3_ctx       : n=5700 ΔCER=-0.16pp CI95=[-0.22,-0.11] fixed=30 broken=5 changed=95
+old_old_ours1            -> new_new_ours1           : n=5700 ΔCER=-0.14pp CI95=[-0.18,-0.09] fixed=28 broken=1 changed=95
+old_old_ours1_ctx        -> new_new_ours1_ctx       : n=5700 ΔCER=-0.14pp CI95=[-0.19,-0.10] fixed=33 broken=3 changed=92
+old_old_rime_seg         -> new_new_rime_seg        : n=5699 ΔCER=-0.14pp CI95=[-0.19,-0.09] fixed=28 broken=1 changed=94
+old_old_rime_seg_ctx     -> new_new_rime_seg_ctx    : n=5699 ΔCER=-0.14pp CI95=[-0.19,-0.10] fixed=33 broken=3 changed=92
+old_old_gold             -> new_new_gold            : n=5700 ΔCER=-0.14pp CI95=[-0.18,-0.09] fixed=28 broken=1 changed=95
+old_old_gold_ctx         -> new_new_gold_ctx        : n=5700 ΔCER=-0.14pp CI95=[-0.19,-0.10] fixed=33 broken=3 changed=92
+========================================================================================================================
+3. 新 benchmark 内对比
+new_ours3                -> new_ours1               : n=5700 ΔCER=-2.84pp CI95=[-3.07,-2.63] fixed=218 broken=50 changed=1007
+new_ours3_ctx            -> new_ours1_ctx           : n=5700 ΔCER=-2.40pp CI95=[-2.62,-2.18] fixed=228 broken=52 changed=898
+new_ours1                -> new_rime_seg            : n=5699 ΔCER=-0.18pp CI95=[-0.28,-0.08] fixed=52 broken=13 changed=150
+new_ours1_ctx            -> new_rime_seg_ctx        : n=5699 ΔCER=-0.15pp CI95=[-0.25,-0.06] fixed=55 broken=13 changed=150
+new_ours1                -> new_gold                : n=5700 ΔCER=-0.40pp CI95=[-0.49,-0.32] fixed=57 broken=0 changed=104
+new_ours1_ctx            -> new_gold_ctx            : n=5700 ΔCER=-0.38pp CI95=[-0.46,-0.31] fixed=61 broken=0 changed=104
+new_rime_seg             -> new_gold                : n=5699 ΔCER=-0.23pp CI95=[-0.29,-0.17] fixed=18 broken=0 changed=72
+new_rime_seg_ctx         -> new_gold_ctx            : n=5699 ΔCER=-0.23pp CI95=[-0.29,-0.17] fixed=19 broken=0 changed=72
+new_ours3                -> new_rime                : n=5700 ΔCER=-3.13pp CI95=[-3.48,-2.78] fixed=883 broken=448 changed=2742
+new_ours3_ctx            -> new_rime_ctx            : n=5700 ΔCER=-1.01pp CI95=[-1.35,-0.65] fixed=730 broken=644 changed=2675
+new_ours1                -> new_rime                : n=5700 ΔCER=-0.29pp CI95=[-0.57,-0.01] fixed=758 broken=491 changed=2558
+new_ours1_ctx            -> new_rime_ctx            : n=5700 ΔCER=+1.39pp CI95=[+1.09,+1.68] fixed=615 broken=705 changed=2517
+new_rime_seg             -> new_rime                : n=5699 ΔCER=-0.12pp CI95=[-0.38,+0.15] fixed=719 broken=491 changed=2500
+new_rime_seg_ctx         -> new_rime_ctx            : n=5699 ΔCER=+1.54pp CI95=[+1.25,+1.81] fixed=574 broken=706 changed=2461
+new_gold                 -> new_rime                : n=5700 ΔCER=+0.11pp CI95=[-0.16,+0.38] fixed=719 broken=509 changed=2516
+new_gold_ctx             -> new_rime_ctx            : n=5700 ΔCER=+1.77pp CI95=[+1.48,+2.05] fixed=574 broken=725 changed=2476
+new_rime                 -> new_rime_ctx            : n=5700 ΔCER=+0.08pp CI95=[+0.01,+0.15] fixed=30 broken=50 changed=197
+new_ours3                -> new_ours3_ctx           : n=5700 ΔCER=-2.05pp CI95=[-2.29,-1.80] fixed=450 broken=121 changed=1425
+new_ours1                -> new_ours1_ctx           : n=5700 ΔCER=-1.61pp CI95=[-1.75,-1.46] fixed=427 broken=90 changed=1271
+new_rime_seg             -> new_rime_seg_ctx        : n=5699 ΔCER=-1.58pp CI95=[-1.74,-1.43] fixed=432 broken=92 changed=1252
+new_gold                 -> new_gold_ctx            : n=5700 ΔCER=-1.58pp CI95=[-1.73,-1.44] fixed=436 broken=95 changed=1258
+========================================================================================================================
+4. 分词与（旧/新）参考答案的句子级完全一致率（LE32 5,700）
+old_ref: Rime=5628/5700 (98.737%) ours_top1=5596/5700 (98.175%)
+new_ref: Rime=5627/5700 (98.719%) ours_top1=5596/5700 (98.175%)
+new_ref: Rime/ours errors contingency:
+  rime_ok&ours_bad=90 ours_ok&rime_bad=59 both_bad=14

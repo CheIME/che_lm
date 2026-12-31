@@ -1,0 +1,214 @@
+{
+  "generated_at": "2026-12-31T05:12:15+00:00",
+  "backend": {
+    "name": "che_lm-v1",
+    "device": "npu",
+    "precision": "f16 (backbone); fp32 embedder/lm_head/mask",
+    "executor": {
+      "executor": "openvino-NPU",
+      "device_name": "Intel(R) AI Boost",
+      "requested_precision": "bf16",
+      "precision_hint": "f16",
+      "note": "NPU plugin supports f16/i8 only"
+    },
+    "epoch": 79,
+    "val_metrics_at_train": {
+      "loss": 0.1707548873021685,
+      "homo_loss": 0.14671482809575756,
+      "full_loss": 0.16026697198001852,
+      "char_acc": 0.956159221286464,
+      "sent_acc": 0.8631722022793016,
+      "char_acc_zero_ctx": 0.9414289927578184,
+      "sent_acc_zero_ctx": 0.7996248094735607,
+      "char_acc_with_ctx": 0.9606286685867883,
+      "sent_acc_with_ctx": 0.8788774430970284,
+      "sent_acc_len_1_4": 0.9010556585568883,
+      "char_acc_len_1_4": 0.9506365543144237,
+      "samples_len_1_4": 52858.0,
+      "sent_acc_len_5_8": 0.8240389128301404,
+      "char_acc_len_5_8": 0.9577515216612961,
+      "samples_len_5_8": 23437.0,
+      "sent_acc_len_9_16": 0.7549349013019739,
+      "char_acc_len_9_16": 0.9613286410067662,
+      "samples_len_9_16": 9524.0,
+      "sent_acc_len_17_32": 0.6538461538461539,
+      "char_acc_len_17_32": 0.9652466367713004,
+      "samples_len_17_32": 260.0,
+      "per_source": [
+        {
+          "name": "coig_cqia",
+          "samples": 2282,
+          "char_acc": 0.944071373752878,
+          "sent_acc": 0.8378615249780894
+        },
+        {
+          "name": "hplt_zh",
+          "samples": 15403,
+          "char_acc": 0.9460472560333572,
+          "sent_acc": 0.8367201194572486
+        },
+        {
+          "name": "industry_fin",
+          "samples": 2037,
+          "char_acc": 0.9759498787388844,
+          "sent_acc": 0.9135984290623466
+        },
+        {
+          "name": "industry_news",
+          "samples": 9554,
+          "char_acc": 0.9651114098693055,
+          "sent_acc": 0.8848649780196777
+        },
+        {
+          "name": "industry_tech",
+          "samples": 5840,
+          "char_acc": 0.9780302770244756,
+          "sent_acc": 0.9224315068493151
+        },
+        {
+          "name": "mnbvc_blog",
+          "samples": 2507,
+          "char_acc": 0.9792551862034491,
+          "sent_acc": 0.9278021539688871
+        },
+        {
+          "name": "mnbvc_forum",
+          "samples": 4870,
+          "char_acc": 0.9383713483422829,
+          "sent_acc": 0.82217659137577
+        },
+        {
+          "name": "mnbvc_subtitle",
+          "samples": 11054,
+          "char_acc": 0.9548957646577397,
+          "sent_acc": 0.8679211145286774
+        },
+        {
+          "name": "mnbvc_zhihu",
+          "samples": 21263,
+          "char_acc": 0.9536797150143708,
+          "sent_acc": 0.8549122889526407
+        },
+        {
+          "name": "wildchat_user",
+          "samples": 2928,
+          "char_acc": 0.9651395159499667,
+          "sent_acc": 0.8869535519125683
+        },
+        {
+          "name": "zhihu_kol",
+          "samples": 8341,
+          "char_acc": 0.9527967045778388,
+          "sent_acc": 0.8512168804699677
+        }
+      ]
+    },
+    "params_m": 14.13,
+    "cfg": {
+      "hidden_size": 384,
+      "num_layers": 6,
+      "num_heads": 6,
+      "ffn_size": 1536,
+      "vocab_size": 8960,
+      "seq_len": 96
+    }
+  },
+  "cases": {
+    "source": "nova-eval",
+    "url": "https://raw.githubusercontent.com/nova-ime/nova-eval/main/data/nova-eval.tsv",
+    "tsv_sha256": "29a7859b5b6ac4c95cb4eca065a87d9398499b90696a297fba11c72e0f61566b",
+    "tsv_path": "D:\\coding\\che_lm\\evals\\rime\\cases\\nova-eval.tsv",
+    "filters": {
+      "total_rows": 5736,
+      "dropped_not_pure_hanzi": 0,
+      "dropped_too_short": 0,
+      "dropped_traditional": 11,
+      "dropped_syllable_mismatch": 0,
+      "dropped_bad_syllable": 0,
+      "kept": 5725
+    },
+    "domains": [
+      "academic-csl",
+      "chat-kdconv",
+      "chat-lccc",
+      "csc-lemon-car",
+      "csc-lemon-cot",
+      "csc-lemon-enc",
+      "csc-lemon-gam",
+      "csc-lemon-mec",
+      "csc-lemon-new",
+      "csc-lemon-nov",
+      "ime-cscd",
+      "legal-cail",
+      "medical-cmedqa",
+      "news-thucnews",
+      "novel-webnovel",
+      "review-shopping",
+      "review-waimai",
+      "subtitle",
+      "tech-csdn",
+      "tech-segmentfault",
+      "web-cwt2",
+      "web-fineweb",
+      "weibo"
+    ],
+    "n_domains": 23,
+    "min_len": 5,
+    "limit": null,
+    "annotation": {
+      "method": "G2PW (che_lm G2PWModel) per-character pinyin, no-tone mainland, then independent review of all differences vs original pypinyin",
+      "source_cases": "D:\\coding\\che_lm\\evals\\rime\\cases\\nova_full.json",
+      "raw_annotations": "D:\\coding\\che_lm\\reports\\nova_g2pw\\g2pw_raw_annotations.json",
+      "reviewed": "D:\\coding\\che_lm\\reports\\nova_g2pw\\g2pw_reviewed.json",
+      "diff_file": "D:\\coding\\che_lm\\reports\\nova_g2pw\\g2pw_diff_cases.json",
+      "reviewed_sha256": "7de9d3a312cf53b8a58c0cdb54831f51b3a4f249d93c7116eb1be25498d370f5",
+      "diff_sha256": "13e56e364286865fc53a8adf5796fbbfab60c8a86a84d1c73b83f5febe6632f3",
+      "review_summary": {
+        "keep_original": 178,
+        "accept_g2pw": 127,
+        "mixed": 10,
+        "uncertain": 1,
+        "uncertain_case_ids": [
+          "4055"
+        ]
+      },
+      "final_changed_sentences_vs_original": 137,
+      "final_changed_positions_vs_original": 140,
+      "final_differs_from_g2pw_positions": 195,
+      "final_kept_original_where_g2pw_differs": 195,
+      "generated_at": "2026-12-31 12:48:31",
+      "script": "scripts/eval/build_g2pw_cases.py"
+    }
+  },
+  "params": {
+    "device": "npu",
+    "use_context": true,
+    "beam": 8,
+    "seg_top_k": 3,
+    "seg_file": "evals\\chelm\\seg\\nova_full_g2pw_segmentations.json",
+    "seg_key": "gold",
+    "ckpt": "checkpoints\\v2\\best_e79.pt",
+    "ckpt_epoch": 79,
+    "limit": null
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.11",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+    "cpu_count_logical": 16,
+    "cpu_count_physical": 16,
+    "ram_total_gb": 31.4,
+    "onnxruntime": "1.32.0",
+    "ort_providers": [
+      "TensorrtExecutionProvider",
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "torch": "2.11.0+cu128",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "gpu_mem_gb": 8.0
+  },
+  "n_cases": 5725,
+  "elapsed_s": 32.02
+}
