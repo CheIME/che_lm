@@ -1,7 +1,7 @@
 """che_lm v1 推理器（评测用）：支持 cuda / cpu（PyTorch bf16 autocast）与 npu / igpu（OpenVINO bf16）。
 
 流程与 scripts/cli_ime.py 的 predict() 完全一致：
-    音节切分 Top-3 路径 → pack → embedder → **backbone（设备）** → lm_head → 同音 mask → 逐路径 beam → 合并去重
+    音节切分 Top-K 路径（默认 Top-1） → pack → embedder → **backbone（设备）** → lm_head → 同音 mask → 逐路径 beam → 合并去重
 只有 backbone 切到目标设备；embedder / lm_head / 同音 mask 留在 PyTorch fp32（查表 + 一次 matmul，非瓶颈，
 且避免同音边界在低精度下抖动）。所有设备 backbone 精度统一 bf16。
 """
@@ -211,7 +211,7 @@ class CheLMRunner:
         *,
         beam_size: int = 8,
         per_slot_k: int = 6,
-        seg_top_k: int = 3,
+        seg_top_k: int = 1,
     ):
         ckpt_d: dict[str, Any] = torch.load(ckpt, map_location="cpu", weights_only=True)
         self.cfg = CheLMConfig(**ckpt_d["config"])
@@ -289,7 +289,7 @@ def build_runner(
     *,
     export_dir: Path,
     beam: int = 8,
-    seg_top_k: int = 3,
+    seg_top_k: int = 1,
 ) -> tuple[CheLMRunner, dict]:
     """device: cuda | cpu | npu | igpu。返回 (runner, info)。"""
     ckpt_d: dict[str, Any] = torch.load(ckpt, map_location="cpu", weights_only=True)
@@ -308,7 +308,10 @@ def build_runner(
         ex = TorchBackbone(backbone, torch.device("cpu"), torch.bfloat16, threads=4)
     elif device in ("npu", "igpu"):
         ov_dev = "NPU" if device == "npu" else "GPU.0"
-        ex = OpenVINOBackbone(backbone, cfg, ov_dev, export_dir / "ov_cache", export_dir)
+        batch_sizes = tuple(range(1, max(1, seg_top_k) + 1))
+        ex = OpenVINOBackbone(
+            backbone, cfg, ov_dev, export_dir / "ov_cache", export_dir, batch_sizes=batch_sizes
+        )
     else:
         raise ValueError(f"unknown device {device!r}")
 

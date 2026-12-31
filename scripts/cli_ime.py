@@ -112,8 +112,9 @@ def predict(
     cfg: CheLMConfig,
     device: torch.device,
     top_k: int = 5,
+    seg_top_k: int = 1,
 ) -> tuple[list[Candidate], float]:
-    paths = segmenter.segment(raw_pinyin, top_k=3)
+    paths = segmenter.segment(raw_pinyin, top_k=seg_top_k)
     if not paths:
         return [], 0.0
 
@@ -196,6 +197,9 @@ def main() -> None:
     parser.add_argument("--vocab", default="data/vocab.json")
     parser.add_argument("--device", default="auto", choices=["auto", "cpu", "cuda"])
     parser.add_argument(
+        "--seg-top-k", type=int, default=1, help="音节切分路径数（默认 1）"
+    )
+    parser.add_argument(
         "--untrained", action="store_true", help="用随机权重先体验交互与切分"
     )
     args = parser.parse_args()
@@ -268,7 +272,16 @@ def main() -> None:
 
         # 拼音推理
         cands, ms = predict(
-            context, line, model, criterion, packer, segmenter, vocab, cfg, device
+            context,
+            line,
+            model,
+            criterion,
+            packer,
+            segmenter,
+            vocab,
+            cfg,
+            device,
+            seg_top_k=args.seg_top_k,
         )
         if not cands:
             print("  无法切分为合法拼音音节，请检查拼写（或用空格隔开音节）。")

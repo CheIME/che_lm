@@ -14,7 +14,7 @@
     --ckpt PATH           默认 checkpoints/best.pt
     --vocab PATH          默认 data/vocab.json
     --use-context         把 Nova 的 context 当上文（默认无上文，与 Rime / 知意对齐）
-    --beam / --seg-top-k  束宽 / 音节切分路径数，默认 8 / 3（cli_ime.py 默认）
+    --beam / --seg-top-k  束宽 / 音节切分路径数，默认 8 / 1（cli_ime.py 默认）
     --seg-file PATH       可选：显式音节切分 JSON（build_chelm_segmentations.py 的产物）
     --seg-key NAME        与 --seg-file 配合：使用其中哪个切分（rime / ours_top1 / gold）
     --limit N
@@ -60,7 +60,7 @@ def main() -> None:
     ap.add_argument("--vocab", type=Path, default=ROOT / "data" / "vocab.json")
     ap.add_argument("--use-context", action="store_true")
     ap.add_argument("--beam", type=int, default=8)
-    ap.add_argument("--seg-top-k", type=int, default=3)
+    ap.add_argument("--seg-top-k", type=int, default=1)
     ap.add_argument(
         "--seg-file",
         type=Path,
