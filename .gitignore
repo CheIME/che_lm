@@ -42,3 +42,22 @@ evals/zhiyi/harness/_vcvars.bat
 
 evals/chelm/artifacts/
 exports/eval/
+
+# 研读论文 PDF（由 scripts/download_papers.py 拉取）
+papers/*.pdf
+papers/*.part
+
+# 未公开的论文材料与内部文档（仅本地保留；有价值的整理后再移入 paper/）
+/paper/
+/docs/
+
+# 评测/审计报告与过程数据暂不入库（有价值的整理后再移入 paper/）
+/reports/
+
+# 评测中间产物（可由脚本重建）
+/evals/chelm/seg/
+/evals/zhiyi/g2pw_changed_cases.json
+/evals/zhiyi/g2pw_unchanged_sample.json
+
+# 本机编辑器配置
+/.vscode/
