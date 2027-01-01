@@ -13,7 +13,7 @@ KW  - theme:A
 KW  - priority:2
 KW  - component:verify
 KW  - component:deploy
-N1  - [★★ 拼音输入法 / 端侧 IME] 直接撞题：候选池 + 因果字级 LM 重排，INT8 mmap，每字一次量化行点积替代全词表 softmax，0.14ms/键。与 docs/01 的 CPU 切片打分、docs/03 的 Verify 路线 A 几乎同题（差异：ARM NEON、无 NPU）。
+N1  - [★★ 拼音输入法 / 端侧 IME] 直接撞题：候选池 + 因果字级 LM 重排，INT8 mmap，每字一次量化行点积替代全词表 softmax，0.14ms/键。与本项目的 CPU 切片打分、NPU 因果验证路线几乎同题（差异：ARM NEON、无 NPU）。
 ER  - 
 
 TY  - UNPD
@@ -33,7 +33,7 @@ KW  - theme:A
 KW  - priority:2
 KW  - component:personal
 KW  - component:system
-N1  - [★★ 拼音输入法 / 端侧 IME] 端侧 LLM 驱动的个人化输入法 HUOZIIME：后训练注入个性化数据 + 本地向量记忆库（Retrieval@4）。与 docs/04 的个人记忆库、docs/01 的动态学习目标重叠，需正面对比。
+N1  - [★★ 拼音输入法 / 端侧 IME] 端侧 LLM 驱动的个人化输入法 HUOZIIME：后训练注入个性化数据 + 本地向量记忆库（Retrieval@4）。与本项目的个人记忆库、动态学习目标重叠，需正面对比。
 ER  - 
 
 TY  - CONF
@@ -107,7 +107,7 @@ KW  - theme:A
 KW  - priority:1
 KW  - component:draft
 KW  - component:system
-N1  - [● 拼音输入法 / 端侧 IME] EMNLP 2024 Industry：Gboard 解码器把 NN-LM 输出在运行时转成 FST 搜索空间（Neural Search Space）。产业界的『神经 LM + lattice 搜索』范式，对应 docs/01 的 N-gram Beam Search 重排设计。
+N1  - [● 拼音输入法 / 端侧 IME] EMNLP 2024 Industry：Gboard 解码器把 NN-LM 输出在运行时转成 FST 搜索空间（Neural Search Space）。产业界的『神经 LM + lattice 搜索』范式，对应本项目的 N-gram Beam Search 重排设计。
 ER  - 
 
 TY  - CONF
@@ -132,7 +132,7 @@ KW  - che_lm
 KW  - theme:A
 KW  - priority:1
 KW  - component:verify
-N1  - [● 拼音输入法 / 端侧 IME] ACL 2022：把中文 GPT 改造为拼音输入法（PinyinGPT），系统研究冻结/微调、拼接入方式的精度-延迟权衡。自回归 Verify LM（docs/03 路线 A）最直接的中文先例。
+N1  - [● 拼音输入法 / 端侧 IME] ACL 2022：把中文 GPT 改造为拼音输入法（PinyinGPT），系统研究冻结/微调、拼接入方式的精度-延迟权衡。自回归 Verify LM 最直接的中文先例。
 ER  - 
 
 TY  - UNPD
@@ -156,7 +156,7 @@ KW  - theme:A
 KW  - priority:1
 KW  - component:personal
 KW  - component:system
-N1  - [● 拼音输入法 / 端侧 IME] 『Generative Input』范式：不假设拼音正确、利用用户反馈做个性化。与 docs/04 的反馈驱动个性化目标一致。
+N1  - [● 拼音输入法 / 端侧 IME] 『Generative Input』范式：不假设拼音正确、利用用户反馈做个性化。与本项目的反馈驱动个性化目标一致。
 ER  - 
 
 TY  - UNPD
@@ -175,7 +175,7 @@ KW  - che_lm
 KW  - theme:A
 KW  - priority:0
 KW  - component:draft
-N1  - [○ 拼音输入法 / 端侧 IME] 为输入法定义『松散词界』（loose wordhood）以缓解词组割裂——对应 docs/01 第四.1 节的『词组割裂』问题。
+N1  - [○ 拼音输入法 / 端侧 IME] 为输入法定义『松散词界』（loose wordhood）以缓解词组割裂——对应本项目的『词组割裂』问题。
 ER  - 
 
 TY  - UNPD
@@ -284,7 +284,7 @@ KW  - theme:A
 KW  - priority:1
 KW  - component:verify
 KW  - component:model
-N1  - [● 拼音输入法 / 端侧 IME] OpenReview 预印本（Q3ypqU89Js）：AttnInput，用参数高效侧网络把拼音特征接入 LM 推理做上下文感知拼音输入，含约束训练/推理保证音节对齐。与 docs/03 路线 B / 侧网络思路相关。作者与发表状态未核实。
+N1  - [● 拼音输入法 / 端侧 IME] OpenReview 预印本（Q3ypqU89Js）：AttnInput，用参数高效侧网络把拼音特征接入 LM 推理做上下文感知拼音输入，含约束训练/推理保证音节对齐。与本项目的侧网络重排思路相关。作者与发表状态未核实。
 ER  - 
 
 TY  - UNPD
@@ -443,7 +443,7 @@ KW  - che_lm
 KW  - theme:B
 KW  - priority:1
 KW  - component:eval
-N1  - [● 中文拼写纠错 / 字音字形预训练 / G2P] Interspeech 2022：g2pW，条件加权 softmax BERT 做多音字消歧——docs/01 指定的离线注音工具，必引。
+N1  - [● 中文拼写纠错 / 字音字形预训练 / G2P] Interspeech 2022：g2pW，条件加权 softmax BERT 做多音字消歧——本项目规划的离线注音工具，必引。
 ER  - 
 
 TY  - UNPD
@@ -607,7 +607,7 @@ KW  - che_lm
 KW  - theme:D
 KW  - priority:2
 KW  - component:verify
-N1  - [★★ 投机解码：通用机制] EMNLP 2024：EAGLE-2，上下文感知的动态草稿树——与 docs/03 的静态 Tree-Mask 多候选并行验证思路直接相关。
+N1  - [★★ 投机解码：通用机制] EMNLP 2024：EAGLE-2，上下文感知的动态草稿树——与本项目的静态 Tree-Mask 多候选并行验证思路直接相关。
 ER  - 
 
 TY  - UNPD
@@ -681,7 +681,7 @@ KW  - che_lm
 KW  - theme:D
 KW  - priority:2
 KW  - component:verify
-N1  - [★★ 投机解码：通用机制] ASPLOS 2024：SpecInfer，小模型草稿组成 token 树、一次前向树状验证。docs/03 的 Tree-Mask 验证机制源头。
+N1  - [★★ 投机解码：通用机制] ASPLOS 2024：SpecInfer，小模型草稿组成 token 树、一次前向树状验证。本项目 Tree-Mask 验证机制的源头。
 ER  - 
 
 TY  - CONF
@@ -843,7 +843,7 @@ KW  - theme:E
 KW  - priority:2
 KW  - component:deploy
 KW  - component:system
-N1  - [★★ 投机解码 × NPU / 端侧异构] sd.npu：商用手机 NPU 上的投机解码 + 流水线 chunked prefill（面向端侧 RAG）。『把空闲 NPU 周期转化为有效 token 吞吐』与 docs/03 的功耗/利用率论证同题。
+N1  - [★★ 投机解码 × NPU / 端侧异构] sd.npu：商用手机 NPU 上的投机解码 + 流水线 chunked prefill（面向端侧 RAG）。『把空闲 NPU 周期转化为有效 token 吞吐』与本项目的功耗/利用率论证同题。
 ER  - 
 
 TY  - UNPD
@@ -862,7 +862,7 @@ KW  - theme:E
 KW  - priority:2
 KW  - component:verify
 KW  - component:deploy
-N1  - [★★ 投机解码 × NPU / 端侧异构] 2026-11：在商用静态图 NPU 上做树状投机解码 + 调用内 KV 修复。与 docs/03『静态图 Tree-Mask 单次并行验证』直接撞题，必须正面引用。
+N1  - [★★ 投机解码 × NPU / 端侧异构] 2026-11：在商用静态图 NPU 上做树状投机解码 + 调用内 KV 修复。与本项目的『静态图 Tree-Mask 单次并行验证』直接撞题，必须正面引用。
 ER  - 
 
 TY  - UNPD
@@ -1080,7 +1080,7 @@ KW  - che_lm
 KW  - theme:F
 KW  - priority:1
 KW  - component:deploy
-N1  - [● 量化 QAT / 端侧小模型 / NPU 推理系统] Qualcomm 量化白皮书：PTQ/QAT 流水线与 8-bit 实践。docs/01『BF16 + 尾段 QAT』配方的直接参考。
+N1  - [● 量化 QAT / 端侧小模型 / NPU 推理系统] Qualcomm 量化白皮书：PTQ/QAT 流水线与 8-bit 实践。本项目『BF16 + 尾段 QAT』配方的直接参考。
 ER  - 
 
 TY  - CHAP
@@ -1150,7 +1150,7 @@ KW  - che_lm
 KW  - theme:F
 KW  - priority:0
 KW  - component:deploy
-N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] BitNet b1.58：三值权重。docs/01『为何不上 INT2』论证的对照对象。
+N1  - [○ 量化 QAT / 端侧小模型 / NPU 推理系统] BitNet b1.58：三值权重。本项目『为何不上 INT2』论证的对照对象。
 ER  - 
 
 TY  - CONF
@@ -1266,7 +1266,7 @@ KW  - che_lm
 KW  - theme:F
 KW  - priority:1
 KW  - component:deploy
-N1  - [● 量化 QAT / 端侧小模型 / NPU 推理系统] mllm-NPU：首个利用端侧 NPU 卸载的 LLM 推理系统，提示/模型三级重构以适配静态图。与 docs/01 三段式切分（CPU 嵌入 + NPU 主干 + CPU 输出头）的动机一致。
+N1  - [● 量化 QAT / 端侧小模型 / NPU 推理系统] mllm-NPU：首个利用端侧 NPU 卸载的 LLM 推理系统，提示/模型三级重构以适配静态图。与本项目三段式切分（CPU 嵌入 + NPU 主干 + CPU 输出头）的动机一致。
 ER  - 
 
 TY  - CONF
@@ -1332,7 +1332,7 @@ KW  - che_lm
 KW  - theme:F
 KW  - priority:2
 KW  - component:deploy
-N1  - [★★ 量化 QAT / 端侧小模型 / NPU 推理系统] BIDENT（2026-06）：Intel Core Ultra（Lunar Lake）上 CPU/iGPU/NPU 算子级异构映射，OpenVINO + NNCF INT8。与 docs/01『CPU 算两端、NPU 算主干』在同一硬件栈上撞题，需引用并说明差异。
+N1  - [★★ 量化 QAT / 端侧小模型 / NPU 推理系统] BIDENT（2026-06）：Intel Core Ultra（Lunar Lake）上 CPU/iGPU/NPU 算子级异构映射，OpenVINO + NNCF INT8。与本项目『CPU 算两端、NPU 算主干』在同一硬件栈上撞题，需引用并说明差异。
 ER  - 
 
 TY  - CONF
@@ -1399,7 +1399,7 @@ KW  - che_lm
 KW  - theme:F
 KW  - priority:1
 KW  - component:model
-N1  - [● 量化 QAT / 端侧小模型 / NPU 推理系统] MiniRBT：两阶段蒸馏的小中文预训练模型——docs/01 指定的 V1/V2 热启动权重，必引。
+N1  - [● 量化 QAT / 端侧小模型 / NPU 推理系统] MiniRBT：两阶段蒸馏的小中文预训练模型——本项目规划的 V1/V2 热启动权重，必引。
 ER  - 
 
 TY  - UNPD
@@ -1477,7 +1477,7 @@ KW  - che_lm
 KW  - theme:G
 KW  - priority:2
 KW  - component:personal
-N1  - [★★ Logit 空间个性化 / 记忆表 / 平滑] NeurIPS 2026：用分解排序模型做测试时对齐，把隐藏空间方向投影到词表做 steering——与 docs/04 的『优势偏置投影到音节子集』同属 logit 空间测试时适配，需对比。
+N1  - [★★ Logit 空间个性化 / 记忆表 / 平滑] NeurIPS 2026：用分解排序模型做测试时对齐，把隐藏空间方向投影到词表做 steering——与本项目的『优势偏置投影到音节子集』同属 logit 空间测试时适配，需对比。
 ER  - 
 
 TY  - UNPD
@@ -1500,7 +1500,7 @@ KW  - che_lm
 KW  - theme:G
 KW  - priority:2
 KW  - component:personal
-N1  - [★★ Logit 空间个性化 / 记忆表 / 平滑] Cautious Context Steering（2026-08）：按历史条件 LM 相对基线的优势 A_t 决定在哪些位置、以多强 steering——与 docs/04 的『仅在正负候选分歧的首个字位写入』+ 硬截断信任域高度同构。
+N1  - [★★ Logit 空间个性化 / 记忆表 / 平滑] Cautious Context Steering（2026-08）：按历史条件 LM 相对基线的优势 A_t 决定在哪些位置、以多强 steering——与本项目的『仅在正负候选分歧的首个字位写入』+ 硬截断信任域高度同构。
 ER  - 
 
 TY  - UNPD

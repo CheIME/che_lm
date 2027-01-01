@@ -5,7 +5,7 @@ Inputs : arXiv API dump (title / authors / date / DOI / comment per id), saved n
          the outputs so the list can be regenerated offline.
 Outputs: papers/zotero_import_<DATE>.{ris,bib,md}
 
-Metadata discipline (same as paper/references.bib):
+Metadata discipline:
 - arXiv entries: title / authors / date come from the arXiv API; venue is set only
   when the arXiv comment / DOI / journal_ref states it.
 - ACL Anthology entries: title / authors / pages / DOI come from the official .bib.
@@ -120,10 +120,10 @@ EMNLP2024 = "Proceedings of the 2024 Conference on Empirical Methods in Natural 
 # --- A. 拼音输入法 / 端侧 IME -------------------------------------------------
 ax("2612.23074", "A", 2,
    "直接撞题：候选池 + 因果字级 LM 重排，INT8 mmap，每字一次量化行点积替代全词表 softmax，0.14ms/键。"
-   "与 docs/01 的 CPU 切片打分、docs/03 的 Verify 路线 A 几乎同题（差异：ARM NEON、无 NPU）。")
+   "与本项目的 CPU 切片打分、NPU 因果验证路线几乎同题（差异：ARM NEON、无 NPU）。")
 ax("2604.14159", "A", 2,
    "端侧 LLM 驱动的个人化输入法 HUOZIIME：后训练注入个性化数据 + 本地向量记忆库（Retrieval@4）。"
-   "与 docs/04 的个人记忆库、docs/01 的动态学习目标重叠，需正面对比。")
+   "与本项目的个人记忆库、动态学习目标重叠，需正面对比。")
 ax("2608.25343", "A", 2,
    "EMNLP 2026 Industry：生产环境输入法查询纠错（GUIDE），音形共享 ID 的生成式无监督方案，含在线 A/B。"
    "输入法产品侧纠错的最新产业基线。",
@@ -139,18 +139,18 @@ manual("sun-etal-2024-exploring", "CONF", "A", 1,
        url="https://aclanthology.org/2024.acl-short.56/")
 ax("2410.15575", "A", 1,
    "EMNLP 2024 Industry：Gboard 解码器把 NN-LM 输出在运行时转成 FST 搜索空间（Neural Search Space）。"
-   "产业界的『神经 LM + lattice 搜索』范式，对应 docs/01 的 N-gram Beam Search 重排设计。",
+   "产业界的『神经 LM + lattice 搜索』范式，对应本项目的 N-gram Beam Search 重排设计。",
    venue=EMNLP2024 + ": Industry Track", doi="10.18653/v1/2024.emnlp-industry.93",
    pages="1245--1254", publisher=ACL_PUB)
 ax("2203.00249", "A", 1,
    "ACL 2022：把中文 GPT 改造为拼音输入法（PinyinGPT），系统研究冻结/微调、拼接入方式的精度-延迟权衡。"
-   "自回归 Verify LM（docs/03 路线 A）最直接的中文先例。",
+   "自回归 Verify LM 最直接的中文先例。",
    venue="Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
    publisher=ACL_PUB)
 ax("2311.01166", "A", 1,
-   "『Generative Input』范式：不假设拼音正确、利用用户反馈做个性化。与 docs/04 的反馈驱动个性化目标一致。")
+   "『Generative Input』范式：不假设拼音正确、利用用户反馈做个性化。与本项目的反馈驱动个性化目标一致。")
 ax("1712.04158", "A", 0,
-   "为输入法定义『松散词界』（loose wordhood）以缓解词组割裂——对应 docs/01 第四.1 节的『词组割裂』问题。")
+   "为输入法定义『松散词界』（loose wordhood）以缓解词组割裂——对应本项目的『词组割裂』问题。")
 ax("1805.00741", "A", 0,
    "KNPTC：知识 + NMT 的中文拼音打字纠错，含模糊音/切分噪声建模，可参考其噪声注入策略。")
 ax("2302.07324", "A", 0,
@@ -163,7 +163,7 @@ ax("1812.02903", "A", 0,
    "Applied Federated Learning：Gboard 查询建议的联邦学习落地经验。")
 manual("attninput-openreview", "UNPD", "A", 1,
        "OpenReview 预印本（Q3ypqU89Js）：AttnInput，用参数高效侧网络把拼音特征接入 LM 推理做上下文感知拼音输入，"
-       "含约束训练/推理保证音节对齐。与 docs/03 路线 B / 侧网络思路相关。作者与发表状态未核实。",
+       "含约束训练/推理保证音节对齐。与本项目的侧网络重排思路相关。作者与发表状态未核实。",
        title="AttnInput: Advancing Context-Aware Pinyin Input with Efficient Language Model Integration",
        authors=[], year=2026, venue="OpenReview submission (venue unverified)",
        url="https://openreview.net/pdf?id=Q3ypqU89Js", publisher="OpenReview")
@@ -200,7 +200,7 @@ ax("2106.16038", "B", 1,
    "ACL 2021：ChineseBERT，把字形与拼音嵌入融合进预训练。V2 热启动候选（若要拼音感知初始化）。",
    venue=ACL59L, publisher=ACL_PUB)
 ax("2203.10430", "B", 1,
-   "Interspeech 2022：g2pW，条件加权 softmax BERT 做多音字消歧——docs/01 指定的离线注音工具，必引。",
+   "Interspeech 2022：g2pW，条件加权 softmax BERT 做多音字消歧——本项目规划的离线注音工具，必引。",
    venue="Proceedings of Interspeech 2022", publisher="ISCA")
 
 # --- C. 非自回归生成与解码搜索 ---------------------------------------------
@@ -224,12 +224,12 @@ ICML = "Proceedings of the {}th International Conference on Machine Learning (IC
 ax("2401.15077", "D", 1, "EAGLE：在特征层（倒数第二层）做自回归外推起草。Verify 隐状态复用的理论基础。",
    venue=ICML.format(41))
 ax("2406.16858", "D", 2,
-   "EMNLP 2024：EAGLE-2，上下文感知的动态草稿树——与 docs/03 的静态 Tree-Mask 多候选并行验证思路直接相关。",
+   "EMNLP 2024：EAGLE-2，上下文感知的动态草稿树——与本项目的静态 Tree-Mask 多候选并行验证思路直接相关。",
    venue=EMNLP2024, doi="10.18653/v1/2024.emnlp-main.422", publisher=ACL_PUB)
 ax("2503.01840", "D", 0, "EAGLE-3：放弃特征预测、直接做 token 预测 + 训练时测试扩展。")
 ax("2401.10774", "D", 1, "Medusa：多解码头 + 树状注意力，无需独立草稿模型。", venue=ICML.format(41))
 ax("2305.09781", "D", 2,
-   "ASPLOS 2024：SpecInfer，小模型草稿组成 token 树、一次前向树状验证。docs/03 的 Tree-Mask 验证机制源头。",
+   "ASPLOS 2024：SpecInfer，小模型草稿组成 token 树、一次前向树状验证。本项目 Tree-Mask 验证机制的源头。",
    venue="Proceedings of the 29th ACM Symposium on Operating Systems Principles (SOSP)",
    doi="10.1145/3620666.3651335")
 ax("2309.08168", "D", 0, "ACL 2024：Draft & Verify，跳层自投机解码，无需辅助模型。",
@@ -247,9 +247,9 @@ ax("2505.17052", "D", 0, "SpecEdge：边缘起草、云端验证的解耦式投�
 # --- E. 投机解码 × NPU / 端侧异构 ------------------------------------------
 ax("2510.15312", "E", 2,
    "sd.npu：商用手机 NPU 上的投机解码 + 流水线 chunked prefill（面向端侧 RAG）。"
-   "『把空闲 NPU 周期转化为有效 token 吞吐』与 docs/03 的功耗/利用率论证同题。")
+   "『把空闲 NPU 周期转化为有效 token 吞吐』与本项目的功耗/利用率论证同题。")
 ax("2611.35587", "E", 2,
-   "2026-11：在商用静态图 NPU 上做树状投机解码 + 调用内 KV 修复。与 docs/03『静态图 Tree-Mask 单次并行验证』直接撞题，必须正面引用。")
+   "2026-11：在商用静态图 NPU 上做树状投机解码 + 调用内 KV 修复。与本项目的『静态图 Tree-Mask 单次并行验证』直接撞题，必须正面引用。")
 ax("2612.40521", "E", 2,
    "2026-12：PlateauTree，按硬件 tile 对齐的草稿树投机解码（昇腾 NPU）。草稿树形状与 NPU 计算单元对齐——与 L=128 静态布局设计同题。")
 ax("2611.39994", "E", 1, "HPCA 2027：Glimpse，复用草稿阶段注意力做带宽高效验证（移动边缘投机解码）。",
@@ -267,28 +267,28 @@ ax("1712.05877", "F", 1, "CVPR 2018：整数-only 推理 + QAT 训练流程（ST
    doi="10.1109/CVPR.2018.00286", publisher="IEEE")
 ax("1902.08153", "F", 1, "ICLR 2020：LSQ，可学习的量化步长。尾段 QAT 调参（尤其输出头）的依据。",
    venue="International Conference on Learning Representations (ICLR)")
-ax("2106.08295", "F", 1, "Qualcomm 量化白皮书：PTQ/QAT 流水线与 8-bit 实践。docs/01『BF16 + 尾段 QAT』配方的直接参考。")
+ax("2106.08295", "F", 1, "Qualcomm 量化白皮书：PTQ/QAT 流水线与 8-bit 实践。本项目『BF16 + 尾段 QAT』配方的直接参考。")
 ax("2103.13630", "F", 0, "量化方法综述（书章）。", kind="CHAP",
    venue="Low-Power Computer Vision: Improving the Efficiency of Artificial Intelligence (book chapter)")
 ax("2211.10438", "F", 0, "ICML 2023：SmoothQuant，激活离群值迁移到权重以做 W8A8。规避 NPU INT8 掉点的对照方法。",
    venue=ICML.format(40))
-ax("2402.17764", "F", 0, "BitNet b1.58：三值权重。docs/01『为何不上 INT2』论证的对照对象。")
+ax("2402.17764", "F", 0, "BitNet b1.58：三值权重。本项目『为何不上 INT2』论证的对照对象。")
 ax("2402.14905", "F", 0, "ICML 2024：MobileLLM，深窄架构 + 嵌入共享。端侧亚十亿模型的架构经验。", venue=ICML.format(41))
 ax("2611.39870", "F", 0, "MobileLLM-R2：从推理到 Agent 的端侧小模型全链路训练配方（2026-11）。")
 ax("2404.06395", "F", 0, "MiniCPM：小模型可扩展训练策略（WSD 学习率）。V2 训练调度参考。")
 ax("2407.05858", "F", 1,
    "mllm-NPU：首个利用端侧 NPU 卸载的 LLM 推理系统，提示/模型三级重构以适配静态图。"
-   "与 docs/01 三段式切分（CPU 嵌入 + NPU 主干 + CPU 输出头）的动机一致。")
+   "与本项目三段式切分（CPU 嵌入 + NPU 主干 + CPU 输出头）的动机一致。")
 ax("2312.12456", "F", 0, "SOSP 2024：PowerInfer，激活稀疏驱动的 CPU/GPU 协同推理。",
    venue="Proceedings of the 29th ACM Symposium on Operating Systems Principles (SOSP)")
 ax("2312.11514", "F", 0, "ACL 2024：LLM in a flash，闪存按需加载推理。", venue=ACL62L, publisher=ACL_PUB)
 ax("2606.05271", "F", 2,
    "BIDENT（2026-06）：Intel Core Ultra（Lunar Lake）上 CPU/iGPU/NPU 算子级异构映射，OpenVINO + NNCF INT8。"
-   "与 docs/01『CPU 算两端、NPU 算主干』在同一硬件栈上撞题，需引用并说明差异。")
+   "与本项目『CPU 算两端、NPU 算主干』在同一硬件栈上撞题，需引用并说明差异。")
 ax("1909.10351", "F", 0, "Findings EMNLP 2020：TinyBERT，两阶段 Transformer 蒸馏。",
    venue="Findings of the Association for Computational Linguistics: EMNLP 2020", publisher=ACL_PUB)
 ax("2002.10957", "F", 0, "MiniLM：深层自注意力蒸馏。")
-ax("2304.00717", "F", 1, "MiniRBT：两阶段蒸馏的小中文预训练模型——docs/01 指定的 V1/V2 热启动权重，必引。")
+ax("2304.00717", "F", 1, "MiniRBT：两阶段蒸馏的小中文预训练模型——本项目规划的 V1/V2 热启动权重，必引。")
 
 # --- G. Logit 空间个性化 / 记忆表 / 平滑 -------------------------------------
 ax("2306.17806", "G", 1, "Classifier-Free Guidance 用于纯语言建模的推理时技术。logit 空间加性调制的最简形式之一。")
@@ -296,11 +296,11 @@ ax("2411.00027", "G", 0, "个性化 LLM 综述（TMLR）：术语与分类，写
    venue="Transactions on Machine Learning Research (TMLR)")
 ax("2609.35695", "G", 2,
    "NeurIPS 2026：用分解排序模型做测试时对齐，把隐藏空间方向投影到词表做 steering——"
-   "与 docs/04 的『优势偏置投影到音节子集』同属 logit 空间测试时适配，需对比。",
+   "与本项目的『优势偏置投影到音节子集』同属 logit 空间测试时适配，需对比。",
    venue="Advances in Neural Information Processing Systems 39 (NeurIPS)")
 ax("2608.05813", "G", 2,
    "Cautious Context Steering（2026-08）：按历史条件 LM 相对基线的优势 A_t 决定在哪些位置、以多强 steering——"
-   "与 docs/04 的『仅在正负候选分歧的首个字位写入』+ 硬截断信任域高度同构。")
+   "与本项目的『仅在正负候选分歧的首个字位写入』+ 硬截断信任域高度同构。")
 ax("2610.31646", "G", 1,
    "低比特 n-gram 嵌入表（2026-10）：哈希 n-gram 表压缩到 1–2 bit 仍保留大部分收益。若引入哈希记忆表时的压缩参考。")
 manual("chen-goodman-1996-empirical", "CONF", "G", 1,
@@ -416,7 +416,7 @@ def write_bib(path: Path) -> None:
     header = ("% ============================================================\n"
               f"% che_lm related-work reading list, generated {DATE}\n"
               "% Metadata verified against arXiv API / ACL Anthology / CVF / PMLR.\n"
-              f"% {len(E)} entries; deduplicated against paper/references.bib.\n"
+              f"% {len(E)} entries.\n"
               "% ============================================================\n\n")
     path.write_text(header + "\n\n".join(entries) + "\n", encoding="utf-8")
 
@@ -435,7 +435,7 @@ def short_venue(v: str) -> str:
 
 def write_md(path: Path) -> None:
     out = [f"# che_lm 相关工作阅读清单（{DATE}）", "",
-           f"共 **{len(E)}** 篇，已与 [paper/references.bib](../paper/references.bib)（23 条）去重。",
+           f"共 **{len(E)}** 篇。",
            "元数据来源：arXiv API、ACL Anthology 官方 .bib、CVF / PMLR / ACM 官方页。会议信息仅在上述来源明确给出时填写；"
            "arXiv 预印本按 `arXiv preprint` 记录。",
            "",
